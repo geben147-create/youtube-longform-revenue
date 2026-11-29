@@ -27,7 +27,7 @@
     const na = '<span class="v15-na">미확인</span>';
     const cell = (lab, val, tip, cls) => '<span class="v15-c' + (cls ? ' ' + cls : '') + '"><i>' + lab + '</i><b' + (tip ? ' title="' + esc(tip) + '"' : '') + '>' + (val == null ? na : val) + '</b></span>';
     const tag = [];
-    for (const t of v.src || []) { if (t === 'GPT 선정 42편 · 1차') tag.push('GPT 최초 선정'); else if (/^GPT 선정 42편/.test(t)) tag.push('GPT 추가 선정'); else if (/디포라이즈 유사/.test(t)) tag.push('디포라이즈 유사'); else if (/천만뷰 유사/.test(t)) tag.push('GPT 천만뷰 유사'); else if (/V14 신규 발굴/.test(t)) tag.push('AISDE 추가 선정'); }
+    for (const t of v.src || []) { if (t === '사용자 최초 선정') tag.push('사용자 최초 선정'); else if (t === 'GPT 선정 42편 · 1차') tag.push('GPT 최초 선정'); else if (/^GPT 선정 42편/.test(t)) tag.push('GPT 추가 선정'); else if (/디포라이즈 유사/.test(t)) tag.push('디포라이즈 유사'); else if (/천만뷰 유사/.test(t)) tag.push('GPT 천만뷰 유사'); else if (/V14 신규 발굴/.test(t)) tag.push('AISDE 추가 선정'); }
     return '<div class="v15" data-v15="' + esc(v.id) + '" data-sig="' + (r == null ? 'x' : Math.floor(r)) + '|' + (monthly == null ? 'x' : 1) + '">'
       + '<div class="v15-r1">' + cell('낮음', short(est[0] == null ? null : est[0]), '조회 × 1,000원 ÷ 1,000 (추정)') + cell('기준', short(est[1]), '조회 × 2,000원 ÷ 1,000 (추정)', 'v15-mid') + cell('높음', short(est[2]), '조회 × 4,000원 ÷ 1,000 (추정)') + cell('월', short(monthly), '채널 월 추정(중): 표본 중앙값 × 월 업로드 × 2,000원 ÷ 1,000 · 영상 수익과 별개', 'v15-mo') + '</div>'
       + '<div class="v15-r2">' + (g ? '<span class="v15-g" style="color:' + g[2] + ';border-color:' + g[2] + '" title="잠정 등급(기회 점수 ' + r.toFixed(1) + ' 기준 S≥70 A≥55 B≥40 C≥25) · 근거 ' + Math.round(s.coverage * 100) + '%">' + g[1] + '</span> <span class="v15-sc">' + Math.floor(r) + '점</span>' : '<span class="v15-na">점수 미산정</span>')
@@ -39,7 +39,7 @@
   }
   const css = `
 .v15{font-size:11px;line-height:1.3;margin:2px 0 0}.v15 i{font-size:10px}.v15-g{min-width:16px;font-size:11px!important;border-width:1.5px!important}.v15 b{font-weight:700}.v15 i{font-style:normal;color:#8a93a6;font-size:11px;display:block}
-.v15-r1{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:left}.v15-r1 b{color:#7dff7a;font-size:12px}.v15-r1 .v15-mid b{color:#FFD400!important}.v15-r1 .v15-mo b{color:#FF3B3B!important}
+.v15-r1{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:left}.v15-r1 b{color:#7dff7a;font-size:12px}.v15-r1 .v15-mid b{color:#FFEB00!important}.v15-r1 .v15-mo b{color:#ff4d4d!important}
 .v15-r2,.v15-r3,.v15-r4{display:flex;flex-wrap:wrap;gap:0 6px;align-items:center;margin-top:1px;white-space:nowrap}.v15-r1{gap:2px}
 .v15-g{display:inline-block;min-width:20px;text-align:center;border:2px solid;border-radius:3px;padding:0 4px;font-weight:900;font-size:12px;line-height:1.35;background:transparent}
 .v15-sc{font-weight:700}.v15-ol,.v15-ol b{color:#FFEB00!important;font-weight:800}
