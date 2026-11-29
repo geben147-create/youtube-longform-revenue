@@ -38,9 +38,9 @@
       + (tag.length ? '<div class="v15-tags">' + [...new Set(tag)].map(t => '<em>' + esc(t) + '</em>').join('') + '</div>' : '') + '</div>';
   }
   const css = `
-.v15{font-size:12px;line-height:1.35;margin:2px 0 0}.v15 b{font-weight:700}.v15 i{font-style:normal;color:#8a93a6;font-size:11px;display:block}
-.v15-r1{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:left}.v15-r1 b{color:#7dff7a;font-size:13px}.v15-r1 .v15-mid b{color:#FFEB00!important}.v15-r1 .v15-mo b{color:#ff4d4d!important}
-.v15-r2,.v15-r3,.v15-r4{display:flex;flex-wrap:wrap;gap:1px 8px;align-items:center;margin-top:1px;white-space:nowrap}.v15-r1{gap:2px}
+.v15{font-size:11px;line-height:1.3;margin:2px 0 0}.v15 i{font-size:10px}.v15-g{min-width:16px;font-size:11px!important;border-width:1.5px!important}.v15 b{font-weight:700}.v15 i{font-style:normal;color:#8a93a6;font-size:11px;display:block}
+.v15-r1{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:left}.v15-r1 b{color:#7dff7a;font-size:12px}.v15-r1 .v15-mid b{color:#FFEB00!important}.v15-r1 .v15-mo b{color:#ff4d4d!important}
+.v15-r2,.v15-r3,.v15-r4{display:flex;flex-wrap:wrap;gap:0 6px;align-items:center;margin-top:1px;white-space:nowrap}.v15-r1{gap:2px}
 .v15-g{display:inline-block;min-width:20px;text-align:center;border:2px solid;border-radius:3px;padding:0 4px;font-weight:900;font-size:12px;line-height:1.35;background:transparent}
 .v15-sc{font-weight:700}.v15-ol,.v15-ol b{color:#FFEB00!important;font-weight:800}
 .v15-x,.v15-x b{color:#ff4d4d!important;font-weight:800}
