@@ -19,7 +19,7 @@ const dd=s=>s?s.slice(2,10).replace(/-/g,'.'):'미확인';
 let D=[],F={tier:'',sec:''};
 fetch('it-longform-r1.json').then(r=>r.json()).then(j=>{D=j.records;D.forEach(r=>{r.pubD=Math.round((Date.parse(j.observedAt)-Date.parse(r.pubAt))/864e5);r.base=r.est.base;r.pub=Date.parse(r.pubAt)});menu();draw()});
 function menu(){const m=document.getElementById('menu');const cnt=f=>D.filter(f).length;let h='';const it=(k,v,l,n)=>'<div class="mi'+(F[k]===v?' on':'')+'" data-k="'+k+'" data-v="'+v+'"><span>'+l+'</span><b>'+n+'</b></div>';
-h+=it('tier','','전체 영상',D.length)+'<div class="sec">채널 국가</div>';for(const t of ['A','B','C'])h+=it('tier',t,{A:'이탈리아 채널',B:'이탈리아어·국가 미표기',C:'이탈리아어·타국가 채널'}[t],cnt(r=>r.tier[0]===t));
+h+=it('tier','','전체 영상',D.length)+'<div class="sec">구독자 구간</div>';for(const t of ['A','B','C'])h+=it('tier',t,{A:'구독 3만 이하',B:'구독 3만~10만',C:'기타'}[t],cnt(r=>r.tier[0]===t));
 h+='<div class="sec">섹터</div>'+it('sec','','전체 섹터','');const S={};D.forEach(r=>S[r.sectorKo]=(S[r.sectorKo]||0)+1);Object.entries(S).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>h+=it('sec',k,k,v));
 h+='<div class="sec">등급</div>';for(const g of ['S','A','B','C'])h+=it('g',g,g+' 등급',cnt(r=>r.grade===g));m.innerHTML=h;m.onclick=e=>{const d=e.target.closest('.mi');if(!d)return;F[d.dataset.k]=F[d.dataset.k]===d.dataset.v?'':d.dataset.v;menu();draw()}}
 function draw(){const q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('sort').value;let L=D.filter(r=>(!F.tier||r.tier[0]===F.tier)&&(!F.sec||r.sectorKo===F.sec)&&(!F.g||r.grade===F.g)&&(!q||(r.title+r.ch).toLowerCase().includes(q)));
