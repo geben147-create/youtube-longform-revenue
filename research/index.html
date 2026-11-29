@@ -14,7 +14,7 @@
 <div id="bar"><input id="q" placeholder="제목·채널 검색 (예: Aktien, Rente, storia)"><select id="sort"><option value="base">기준 수익</option><option value="mon">월 수익(추정)</option><option value="views">조회수</option><option value="subsX">구독자 대비 ×</option><option value="outlier">아웃라이어 ×</option><option value="opp">기회점수</option><option value="age">개설 최신</option><option value="pub">게시 최신</option></select><span id="cnt" style="align-self:center;color:#8b949e"></span></div><div id="grid"></div></div>
 <script>
 // 국가별 데이터 파일 목록: 새 파일이 생기면 여기에 한 줄만 추가(통합 담당). 없는 파일은 자동 무시.
-const DATA={'독일':['dach-longform/de-longform-r3.json','dach-longform/de-longform-r4.json'],'이탈리아':['europe-longform/it-longform-r1.json'],'사우디':['saudi-longform/sa-longform-r1.json'],'두바이':['dubai-longform/ae-longform-r1.json']};
+const DATA={'독일':['dach-longform/de-longform-r3.json','dach-longform/de-longform-r4.json','dach-longform/de-longform-r5.json'],'이탈리아':['europe-longform/it-longform-r1.json'],'사우디':['saudi-longform/sa-longform-r1.json'],'두바이':['dubai-longform/ae-longform-r1.json']};
 let D=[],F={country:'독일',tier:'',g:''};const NOW=Date.now();
 const man=n=>n==null?'미확인':Math.round(n/1e4).toLocaleString()+'만';const dd=s=>s?s.slice(2,10).replace(/-/g,'.'):'미확인';
 async function load(){for(const [c,fs] of Object.entries(DATA))for(const f of fs){try{const j=await (await fetch(f)).json();(j.records||[]).forEach(r=>{r.country2=c;r.base=r.est?.base;r.mon=r.ch30dEstBase;r.pub=Date.parse(r.pubAt);r.pubD=Math.round((NOW-r.pub)/864e5);if(!D.find(x=>x.id===r.id&&x.country2===c))D.push(r)})}catch(e){}}menu();draw()}
