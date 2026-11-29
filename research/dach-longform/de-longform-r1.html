@@ -1,0 +1,33 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>독일 롱폼 r1 · 카드형</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;font:12px/1.35 system-ui,'Malgun Gothic',sans-serif;display:flex;height:100vh}
+#side{width:200px;flex:none;overflow:auto;background:#0b0f14;border-right:1px solid #222;padding:8px}#side h1{font-size:14px;margin:2px 0 4px;color:#f0c040}#side p{margin:0 0 8px;color:#8b949e;font-size:11px}
+.mi{display:flex;justify-content:space-between;padding:6px 8px;border-radius:6px;cursor:pointer;color:#c9d1d9}.mi:hover{background:#161b22}.mi.on{background:#1f3350;color:#fff;border:1px solid #2f4f7f}.mi b{color:#8b949e;font-weight:400}.sec{margin:10px 4px 2px;color:#58a6ff;font-size:11px}
+#main{flex:1;overflow:auto;padding:8px}#bar{display:flex;gap:6px;margin-bottom:8px;position:sticky;top:-8px;background:#0d1117;padding:4px 0;z-index:2}#bar input,#bar select{background:#161b22;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:5px 8px}#bar input{flex:1}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px}
+.c{background:#111821;border:1px solid #243040;border-radius:8px;overflow:hidden;position:relative}.c img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#222}
+.t{position:absolute;right:4px;top:calc(56.25% * 1 - 22px);}.tag{position:absolute;left:4px;top:4px;background:#f0a500;color:#000;font-weight:700;font-size:10px;padding:1px 5px;border-radius:3px}
+.dur{position:absolute;right:4px;background:#000c;padding:0 4px;border-radius:3px;font-size:11px;margin-top:-22px}
+.b{padding:4px 6px}.ti{font-weight:600;font-size:12px;height:32px;overflow:hidden;color:#fff}.ch{color:#8b949e;font-size:11px;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rv{display:grid;grid-template-columns:repeat(4,1fr);font-size:10px;color:#8b949e;margin-top:3px}.rv2{display:grid;grid-template-columns:repeat(4,1fr);font-weight:700;font-size:13px;color:#3fb950}.rv2 .m{color:#ff4d4d}.rv2 .k{color:#ffd400}
+.l2{display:flex;gap:6px;align-items:center;margin-top:3px;font-size:11px;flex-wrap:nowrap;white-space:nowrap}.g{border:1px solid #f85149;color:#f85149;border-radius:3px;padding:0 4px;font-weight:700}.g.A{border-color:#d29922;color:#d29922}.g.B{border-color:#58a6ff;color:#58a6ff}.g.C,.g.U{border-color:#8b949e;color:#8b949e}.x{color:#f85149}
+.l3{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px;color:#8b949e}.l3 u{text-decoration:none;color:#ff6b6b}.l3 i{font-style:normal;color:#5cc8ff}.tg{display:inline-block;margin-top:3px;border:1px solid #d29922;color:#d29922;font-size:10px;padding:0 4px;border-radius:3px;margin-right:3px}
+</style></head><body><div id="side"><h1>독일 롱폼 r1</h1><p>독일어 콘텐츠 · 추정 수익(실제 정산 아님) · 단위 만원</p><div id="menu"></div></div>
+<div id="main"><div id="bar"><input id="q" placeholder="제목·채널 검색"><select id="sort"><option value="opp">기회점수</option><option value="base">기준 수익</option><option value="views">조회수</option><option value="subsX">구독자 대비 ×</option><option value="outlier">아웃라이어 ×</option><option value="age">개설 최신</option><option value="pub">게시 최신</option></select><span id="cnt" style="align-self:center;color:#8b949e"></span></div><div id="grid"></div></div>
+<script>
+const man=n=>n==null?'미확인':Math.round(n/1e4).toLocaleString()+'만';
+const dd=s=>s?s.slice(2,10).replace(/-/g,'.'):'미확인';
+let D=[],F={tier:'',sec:''};
+fetch('de-longform-r1.json').then(r=>r.json()).then(j=>{D=j.records;D.forEach(r=>{r.pubD=Math.round((Date.parse(j.observedAt)-Date.parse(r.pubAt))/864e5);r.base=r.est.base;r.pub=Date.parse(r.pubAt)});menu();draw()});
+function menu(){const m=document.getElementById('menu');const cnt=f=>D.filter(f).length;let h='';const it=(k,v,l,n)=>'<div class="mi'+(F[k]===v?' on':'')+'" data-k="'+k+'" data-v="'+v+'"><span>'+l+'</span><b>'+n+'</b></div>';
+h+=it('tier','','전체 영상',D.length)+'<div class="sec">채널 국가</div>';for(const t of ['A','B','C'])h+=it('tier',t,{A:'독일 채널',B:'독일어·국가 미표기',C:'독일어·타국가 채널'}[t],cnt(r=>r.tier[0]===t));
+h+='<div class="sec">섹터</div>'+it('sec','','전체 섹터','');const S={};D.forEach(r=>S[r.sectorKo]=(S[r.sectorKo]||0)+1);Object.entries(S).sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>h+=it('sec',k,k,v));
+h+='<div class="sec">등급</div>';for(const g of ['S','A','B','C'])h+=it('g',g,g+' 등급',cnt(r=>r.grade===g));m.innerHTML=h;m.onclick=e=>{const d=e.target.closest('.mi');if(!d)return;F[d.dataset.k]=F[d.dataset.k]===d.dataset.v?'':d.dataset.v;menu();draw()}}
+function draw(){const q=document.getElementById('q').value.toLowerCase(),s=document.getElementById('sort').value;let L=D.filter(r=>(!F.tier||r.tier[0]===F.tier)&&(!F.sec||r.sectorKo===F.sec)&&(!F.g||r.grade===F.g)&&(!q||(r.title+r.ch).toLowerCase().includes(q)));
+L.sort((a,b)=>s==='age'?a.age-b.age:(b[s]??-1)-(a[s]??-1));document.getElementById('cnt').textContent=L.length+'편';
+document.getElementById('grid').innerHTML=L.map(r=>{const m=r.ch30dEstBase;return '<div class="c"><a href="'+r.url+'" target="_blank"><img loading="lazy" src="https://i.ytimg.com/vi/'+r.id+'/hqdefault.jpg"></a><span class="tag">'+(r.tier[0]==='A'?'DE 채널':'DE 어')+'</span><span class="dur" style="position:absolute;right:4px;top:calc(100% * 0)"></span><div class="b"><div class="ti">'+r.title.replace(/</g,'&lt;')+'</div><div class="ch">'+r.ch.replace(/</g,'&lt;')+' · '+r.pubAt.slice(0,10)+'</div>'
++'<div class="rv"><span>낮음</span><span>기준</span><span>높음</span><span>월</span></div><div class="rv2"><span>'+man(r.est.low)+'</span><span class="k">'+man(r.est.base)+'</span><span>'+man(r.est.high)+'</span><span class="m">'+man(m)+'</span></div>'
++'<div class="l2"><span class="g '+r.grade+'">'+r.grade+'</span><b>'+(r.opp??'-')+'점</b><b>'+(r.outlier==null?'-':r.outlier+'배')+'</b><span>조회 '+r.views.toLocaleString()+'</span><span class="x">X'+(r.subsX??'-')+'</span></div>'
++'<div class="l3">구독 '+r.subs.toLocaleString()+' · 영상 '+r.vcount+' · 일평균 '+r.dpv.toLocaleString()+'</div>'
++'<div class="l3"><u>개설 '+dd(r.joined)+'('+r.age+'일)</u> <i>게시 '+dd(r.pubAt.slice(0,10))+'('+r.pubD+'일)</i></div><span class="tg">AISDE 추가 선정</span><span class="tg" style="color:#8b949e;border-color:#444">'+r.sectorKo+'</span></div></div>'}).join('')}
+document.getElementById('q').oninput=draw;document.getElementById('sort').onchange=draw;
+</script></body></html>
