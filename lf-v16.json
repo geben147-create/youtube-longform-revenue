@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-04T14:47:05.236Z",
+  "asOf": "2026-12-04T23:47:21.208Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -23926,6 +23926,1658 @@
       "monthly": 0,
       "longN": 30,
       "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCIKsKd0SLfPy3-QJghyj_rg",
+      "name": "주식아빠",
+      "url": "https://www.youtube.com/channel/UCIKsKd0SLfPy3-QJghyj_rg",
+      "subs": 134,
+      "band": "0~1천",
+      "median": 566,
+      "mean": 2050.625,
+      "over10k": 1,
+      "best": {
+        "id": "Umd7lb1vW7g",
+        "t": "나스닥 -20.2% 하락!, 환율 1,333원! 미국장+환율 '더블 세일' 지금 담아야 할 ETF 3가지",
+        "v": 10000
+      },
+      "outlier": 5.865102639296188,
+      "outlierConf": "OK",
+      "n30": 17,
+      "perVideo": [
+        566,
+        1132,
+        2264
+      ],
+      "monthly": 19244,
+      "longN": 24,
+      "newcomer": true
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCgcc54CW3e2VLsuFaf0jSVg",
+      "name": "富むトム【会社員のお金の増やし方】",
+      "url": "https://www.youtube.com/channel/UCgcc54CW3e2VLsuFaf0jSVg",
+      "subs": 9,
+      "band": "0~1천",
+      "median": 135.5,
+      "mean": 269.2857142857143,
+      "over10k": 0,
+      "best": {
+        "id": "UN8zG0YqMCU",
+        "t": "【ここが分かれ道】29歳、資産1000万円で人生勝ち組！1円も足さずに1億円になる理由",
+        "v": 920
+      },
+      "outlier": 4.196491228070175,
+      "outlierConf": "LOW",
+      "n30": 12,
+      "perVideo": [
+        136,
+        271,
+        542
+      ],
+      "monthly": 3252,
+      "longN": 14,
+      "newcomer": true
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCIY5cgTZR3IRcX3TwfNGzsQ",
+      "name": "월급쟁이TV",
+      "url": "https://www.youtube.com/channel/UCIY5cgTZR3IRcX3TwfNGzsQ",
+      "subs": 29,
+      "band": "0~1천",
+      "median": 96.5,
+      "mean": 1560.6666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "MgBriWSQbRI",
+        "t": "SCHD 투자자 대부분 놓치는 사실 1가지",
+        "v": 7900
+      },
+      "outlier": 8.025489471739933,
+      "outlierConf": "LOW",
+      "n30": 12,
+      "perVideo": [
+        97,
+        193,
+        386
+      ],
+      "monthly": 2316,
+      "longN": 12,
+      "newcomer": true
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCf_Qh6xO3g-R-B6BBqaMg3Q",
+      "name": "FIREを夢見る40代会社員 エル",
+      "url": "https://www.youtube.com/channel/UCf_Qh6xO3g-R-B6BBqaMg3Q",
+      "subs": 14,
+      "band": "0~1천",
+      "median": 185,
+      "mean": 763.2222222222222,
+      "over10k": 0,
+      "best": {
+        "id": "iL_b-VMc3nQ",
+        "t": "【新NISA投資記録】オルカンから始めた私がFANG＋を買い続けた理由｜暴落で感じたこと",
+        "v": 4900
+      },
+      "outlier": 19.908583037074656,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        185,
+        370,
+        740
+      ],
+      "monthly": 1480,
+      "longN": 9,
+      "newcomer": true
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCz2-LmjeIsvvmCpku-1w0Qg",
+      "name": "배당주로 부자되기ㅣ배부",
+      "url": "https://www.youtube.com/channel/UCz2-LmjeIsvvmCpku-1w0Qg",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 20.5,
+      "mean": 20.5,
+      "over10k": 0,
+      "best": {
+        "id": "D7X00Ud01hc",
+        "t": "주가 3배 뛰고 배당까지 많이 준 국내 배당성장주 10선",
+        "v": 33
+      },
+      "outlier": 4.125,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        21,
+        41,
+        82
+      ],
+      "monthly": 82,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCj1MyHx61GTeIgIgZsoHDfw",
+      "name": "初心者でもわかる個別株投資のはじめかた はる先生",
+      "url": "https://www.youtube.com/channel/UCj1MyHx61GTeIgIgZsoHDfw",
+      "subs": 70700,
+      "band": "3만~10만",
+      "median": 53000,
+      "mean": 147437.5,
+      "over10k": 16,
+      "best": {
+        "id": "bEir5rCd0B0",
+        "t": "【株 初心者】上がる株は四季報のココ3つだけ見れば見抜けます",
+        "v": 551000
+      },
+      "outlier": 4.571349557522124,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        53000,
+        106000,
+        212000
+      ],
+      "monthly": 106000,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC9Qalq_Mh1GLKv5W2W3_n-A",
+      "name": "주식쇼퍼 - 투자도 쇼핑처럼",
+      "url": "https://www.youtube.com/channel/UC9Qalq_Mh1GLKv5W2W3_n-A",
+      "subs": 94300,
+      "band": "3만~10만",
+      "median": 16000,
+      "mean": 31956.666666666668,
+      "over10k": 20,
+      "best": {
+        "id": "6GCfo4MIYp8",
+        "t": "\"250조 벌었다\" 주식 치트키 국민연금 포트폴리오를 살펴보자",
+        "v": 181000
+      },
+      "outlier": 6.749389224636749,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        16000,
+        32000,
+        64000
+      ],
+      "monthly": 96000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCvyoC6JvbzMhv23L0O1C7-Q",
+      "name": "うめ子の株投資日記",
+      "url": "https://www.youtube.com/channel/UCvyoC6JvbzMhv23L0O1C7-Q",
+      "subs": 5710,
+      "band": "1천~1만",
+      "median": 12000,
+      "mean": 13203.333333333334,
+      "over10k": 25,
+      "best": {
+        "id": "lehKLG2LmHs",
+        "t": "総合利回り8.4%！優待年6万円の圧倒的魅力銘柄をナンピンしてみた！/Olive開設ってこんなに難しいの？！😱",
+        "v": 26000
+      },
+      "outlier": 2.0372872196703593,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        12000,
+        24000,
+        48000
+      ],
+      "monthly": 96000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCedNzJ_2ilOFepcDA01Bpcw",
+      "name": "元上場会社社長のゆるゆる株式投資日記",
+      "url": "https://www.youtube.com/channel/UCedNzJ_2ilOFepcDA01Bpcw",
+      "subs": 9170,
+      "band": "1천~1만",
+      "median": 2350,
+      "mean": 2530,
+      "over10k": 0,
+      "best": {
+        "id": "scQCm0a6wdw",
+        "t": "日本株大幅下落。含み益大台維持。NTTが描く成長戦略はNTTデータにあり。その全貌を読む。含み益169.3%、現金比率38.8%、実現益28.5%。",
+        "v": 4100
+      },
+      "outlier": 1.6559888579387188,
+      "outlierConf": "OK",
+      "n30": 19,
+      "perVideo": [
+        2350,
+        4700,
+        9400
+      ],
+      "monthly": 89300,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCwWuqPLtfvoXcOhRdfByieg",
+      "name": "Dividend Popcorn",
+      "url": "https://www.youtube.com/channel/UCwWuqPLtfvoXcOhRdfByieg",
+      "subs": 1040,
+      "band": "1천~1만",
+      "median": 2950,
+      "mean": 4893.928571428572,
+      "over10k": 5,
+      "best": {
+        "id": "hpLGTeui67w",
+        "t": "알바 알아볼 뻔한 파이어족의 10월 계좌 공개",
+        "v": 15000
+      },
+      "outlier": 3.3188560190117182,
+      "outlierConf": "OK",
+      "n30": 12,
+      "perVideo": [
+        2950,
+        5900,
+        11800
+      ],
+      "monthly": 70800,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCyQIge_hYpOrscaaOMtLsfg",
+      "name": "窓際│日本株でFIRE目指す",
+      "url": "https://www.youtube.com/channel/UCyQIge_hYpOrscaaOMtLsfg",
+      "subs": 8140,
+      "band": "1천~1만",
+      "median": 6350,
+      "mean": 15243.333333333334,
+      "over10k": 11,
+      "best": {
+        "id": "AhNC5wXVlFU",
+        "t": "　【日本株】ついに年間配当金120万円！30歳会社員の全銘柄公開【保存版】",
+        "v": 197000
+      },
+      "outlier": 21.947752593161738,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        6350,
+        12700,
+        25400
+      ],
+      "monthly": 63500,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC2f10-Z_LcwAH9QiTzAeplA",
+      "name": "주식해서직장퇴직하기",
+      "url": "https://www.youtube.com/channel/UC2f10-Z_LcwAH9QiTzAeplA",
+      "subs": 44700,
+      "band": "3만~10만",
+      "median": 1950,
+      "mean": 4288.25,
+      "over10k": 2,
+      "best": {
+        "id": "45xthuRAdWM",
+        "t": "나스닥 반도체 폭락 이제 시작입니다.",
+        "v": 12000
+      },
+      "outlier": 3.090896766759303,
+      "outlierConf": "OK",
+      "n30": 13,
+      "perVideo": [
+        1950,
+        3900,
+        7800
+      ],
+      "monthly": 50700,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCgXOtzh9yuKUA_ycFe2deaw",
+      "name": "Devoted Dividend Investing",
+      "url": "https://www.youtube.com/channel/UCgXOtzh9yuKUA_ycFe2deaw",
+      "subs": 21700,
+      "band": "1만~3만",
+      "median": 949.5,
+      "mean": 2001.4666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "CKPNJi2EPys",
+        "t": "Each Time You Buy 1 Share Of CHPY... THIS happens!",
+        "v": 8500
+      },
+      "outlier": 4.782321899736147,
+      "outlierConf": "OK",
+      "n30": 18,
+      "perVideo": [
+        950,
+        1899,
+        3798
+      ],
+      "monthly": 34182,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC6nS9twidZ8EPHbQ5gIT_AQ",
+      "name": "RG DIVIDENDS",
+      "url": "https://www.youtube.com/channel/UC6nS9twidZ8EPHbQ5gIT_AQ",
+      "subs": 1040,
+      "band": "1천~1만",
+      "median": 1400,
+      "mean": 1317.9565217391305,
+      "over10k": 0,
+      "best": {
+        "id": "4K33R-lHkGg",
+        "t": "🚨My £518K Dividend Portfolio Pays £25,335/Year — Here's What I Bought",
+        "v": 2800
+      },
+      "outlier": 2.238941591247774,
+      "outlierConf": "OK",
+      "n30": 6,
+      "perVideo": [
+        1400,
+        2800,
+        5600
+      ],
+      "monthly": 16800,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCmQrIUGRjxi5lvJ-dqMzDyA",
+      "name": "재테크곰돌",
+      "url": "https://www.youtube.com/channel/UCmQrIUGRjxi5lvJ-dqMzDyA",
+      "subs": 101,
+      "band": "0~1천",
+      "median": 1800,
+      "mean": 2304.4,
+      "over10k": 0,
+      "best": {
+        "id": "IbUV6YECyOs",
+        "t": "미국 ETF에 3억 넣으면 매달 얼마가 들어올까? 배당으로 월급 만들고 노후준비끝 / 매주 배당받는 미국 ETF 투자",
+        "v": 7200
+      },
+      "outlier": 3.6834027625520718,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        1800,
+        3600,
+        7200
+      ],
+      "monthly": 10800,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCu0btuirBELdvcIP3fb_73g",
+      "name": "배당꼬마",
+      "url": "https://www.youtube.com/channel/UCu0btuirBELdvcIP3fb_73g",
+      "subs": 217,
+      "band": "0~1천",
+      "median": 1100,
+      "mean": 2542.04,
+      "over10k": 2,
+      "best": {
+        "id": "0c_nb87BXA4",
+        "t": "3,200만원 투자해서 월 50만원 배당ㅣ커버드콜 ETF 5개월 투자 결과",
+        "v": 10000
+      },
+      "outlier": 4.481709025041549,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        1100,
+        2200,
+        4400
+      ],
+      "monthly": 8800,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCpZKn6ZE0IXrw81k-onG4kQ",
+      "name": "フルインベスト保健室 │ 新NISA・米国株と27歳の資産公開",
+      "url": "https://www.youtube.com/channel/UCpZKn6ZE0IXrw81k-onG4kQ",
+      "subs": 209,
+      "band": "0~1천",
+      "median": 128.5,
+      "mean": 152.1,
+      "over10k": 0,
+      "best": {
+        "id": "e44pWgB808c",
+        "t": "NISAの含み益が1週間で約99万円減。27歳会社員の口座にいくら残った？",
+        "v": 410
+      },
+      "outlier": 2.86299060919817,
+      "outlierConf": "OK",
+      "n30": 25,
+      "perVideo": [
+        129,
+        257,
+        514
+      ],
+      "monthly": 6425,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCdN1Kg8PtGF01m7ocxBpNkw",
+      "name": "低収入サラリーマンの全力投資日記",
+      "url": "https://www.youtube.com/channel/UCdN1Kg8PtGF01m7ocxBpNkw",
+      "subs": 2020,
+      "band": "1천~1만",
+      "median": 2950,
+      "mean": 3272.0666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "ciPSi0c9Sec",
+        "t": "【円安直撃！】FANG＋３６０万円投資結果について",
+        "v": 9300
+      },
+      "outlier": 3.0350431005379126,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        2950,
+        5900,
+        11800
+      ],
+      "monthly": 5900,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCUbTZ6UcrIj4vawwEypn9Aw",
+      "name": "会社員じゅん",
+      "url": "https://www.youtube.com/channel/UCUbTZ6UcrIj4vawwEypn9Aw",
+      "subs": 2510,
+      "band": "1천~1만",
+      "median": 512.5,
+      "mean": 737.625,
+      "over10k": 0,
+      "best": {
+        "id": "GYNeGmIMkfk",
+        "t": "【株でコツコツ月20万】2026年11月の含み損ワースト10銘柄紹介",
+        "v": 4200
+      },
+      "outlier": 7.153965785381026,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        513,
+        1025,
+        2050
+      ],
+      "monthly": 4100,
+      "longN": 24,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCgvZKK_sQYeJ0YWr28Mab3g",
+      "name": "승호의 반려주식",
+      "url": "https://www.youtube.com/channel/UCgvZKK_sQYeJ0YWr28Mab3g",
+      "subs": 554,
+      "band": "0~1천",
+      "median": 247,
+      "mean": 670.1379310344828,
+      "over10k": 0,
+      "best": {
+        "id": "EGiHCMnev7M",
+        "t": "토스 주식모으기-  적금 대신 ETF·미국주식에 조금씩 투자했더니... (초보자가 종목 고를 때 도움 되는 주식 책 추천)",
+        "v": 6800
+      },
+      "outlier": 15.070444831407313,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        247,
+        494,
+        988
+      ],
+      "monthly": 1976,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCXBlBXBzDMIggVVqrJXJoEw",
+      "name": "30代の独身サラリーマンが30年間で総資産1億円を目指す活動記録",
+      "url": "https://www.youtube.com/channel/UCXBlBXBzDMIggVVqrJXJoEw",
+      "subs": 159,
+      "band": "0~1천",
+      "median": 171.5,
+      "mean": 424.56666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "3l25cCJEu-4",
+        "t": "【総資産3,000万円達成記念】資産3,000万到達者が捨てた悪習慣5選！暴落に動じない「リスク予防接種」とメンタル管理術【手放して人生が変わった選択】",
+        "v": 3200
+      },
+      "outlier": 9.730523225332913,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        172,
+        343,
+        686
+      ],
+      "monthly": 1715,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCneVTthwyvGNZroWO25CDHA",
+      "name": "ニート志望者【株式投資日記】",
+      "url": "https://www.youtube.com/channel/UCneVTthwyvGNZroWO25CDHA",
+      "subs": 136,
+      "band": "0~1천",
+      "median": 852.5,
+      "mean": 1032.1875,
+      "over10k": 0,
+      "best": {
+        "id": "k6Nl-fqR024",
+        "t": "【配当金公開】富裕層サラリーマン 2026年9月に貰った配当金【資産公開】",
+        "v": 6300
+      },
+      "outlier": 9.251101321585903,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        853,
+        1705,
+        3410
+      ],
+      "monthly": 1705,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCAEZiLT3mj-OsJXbUBuhs9w",
+      "name": "주식회사원",
+      "url": "https://www.youtube.com/channel/UCAEZiLT3mj-OsJXbUBuhs9w",
+      "subs": 114,
+      "band": "0~1천",
+      "median": 84,
+      "mean": 179.8,
+      "over10k": 0,
+      "best": {
+        "id": "fnqIwZA-IWw",
+        "t": "'코스피 하락 아직 끝나지 않았다?' 미리 예고드렸습니다. 비이성적 하락장에서 살아남는 방법도 제시해 드립니다.",
+        "v": 930
+      },
+      "outlier": 6.041666666666667,
+      "outlierConf": "OK",
+      "n30": 8,
+      "perVideo": [
+        84,
+        168,
+        336
+      ],
+      "monthly": 1344,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCEKyq6J1JSsL7UewlaztB_A",
+      "name": "Financial journey",
+      "url": "https://www.youtube.com/channel/UCEKyq6J1JSsL7UewlaztB_A",
+      "subs": 283,
+      "band": "0~1천",
+      "median": 172.5,
+      "mean": 300.43333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "DfPiN5BwjRI",
+        "t": "7 month portfolio update #financialjourney #sipinindia#nifty#portfolioreview#mutualfunds ",
+        "v": 1100
+      },
+      "outlier": 4.03134083154303,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        173,
+        345,
+        690
+      ],
+      "monthly": 690,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCPHbPXmtKjNUyz44g3aWBwQ",
+      "name": "존허의 투자이야기 TV",
+      "url": "https://www.youtube.com/channel/UCPHbPXmtKjNUyz44g3aWBwQ",
+      "subs": 357,
+      "band": "0~1천",
+      "median": 93,
+      "mean": 183.44827586206895,
+      "over10k": 0,
+      "best": {
+        "id": "LfREGlRVcfo",
+        "t": "거래시간이 4시간 늘어나는 애프터마켓에서 누가 돈을 버나? 한국거래소 수익구조 #한국거래소 #KRX #애프터마켓 #넥스트레이드 #NXT #대체거래소 #코스피 #코스닥 #수수료수익",
+        "v": 2200
+      },
+      "outlier": 19.743589743589745,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        93,
+        186,
+        372
+      ],
+      "monthly": 558,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCbSYl-xTm-8ToI7tD1nuThA",
+      "name": "たかパパの投資日記",
+      "url": "https://www.youtube.com/channel/UCbSYl-xTm-8ToI7tD1nuThA",
+      "subs": 47,
+      "band": "0~1천",
+      "median": 40,
+      "mean": 529.0666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "Sh17nG8hMzM",
+        "t": "株で320万円負けた。投資歴7年の私が、それでも株を続ける理由",
+        "v": 3700
+      },
+      "outlier": 12.22851746931067,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        40,
+        80,
+        160
+      ],
+      "monthly": 160,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCwlFskOPj_DU5WOflUS5Srw",
+      "name": "투자하는 정대리",
+      "url": "https://www.youtube.com/channel/UCwlFskOPj_DU5WOflUS5Srw",
+      "subs": 98,
+      "band": "0~1천",
+      "median": 70.5,
+      "mean": 491,
+      "over10k": 0,
+      "best": {
+        "id": "92UQSHvxkXE",
+        "t": "3억을 모으면 인생의 난이도가 낮아지는 이유",
+        "v": 3400
+      },
+      "outlier": 9.07537903053598,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        71,
+        141,
+        282
+      ],
+      "monthly": 141,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCJ1KaFQ1OGwiEglhsOVD0Bw",
+      "name": "The Dividend Dad",
+      "url": "https://www.youtube.com/channel/UCJ1KaFQ1OGwiEglhsOVD0Bw",
+      "subs": 58,
+      "band": "0~1천",
+      "median": 47,
+      "mean": 62.266666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "jxso54QVKo0",
+        "t": "The Exact Moment Your Portfolio Stops Being Boring",
+        "v": 318
+      },
+      "outlier": 5.949677419354838,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        47,
+        94,
+        188
+      ],
+      "monthly": 94,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCwClEfZHIrEVcDaQ-Qv8AKQ",
+      "name": " Investing Journey - Sensei (Ross)",
+      "url": "https://www.youtube.com/channel/UCwClEfZHIrEVcDaQ-Qv8AKQ",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 24,
+      "mean": 47.69230769230769,
+      "over10k": 0,
+      "best": {
+        "id": "rCAcATKk09s",
+        "t": "Why I Chose These 5 Dividend Stocks | The Threefold Portfolio",
+        "v": 250
+      },
+      "outlier": 8.108108108108109,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        24,
+        48,
+        96
+      ],
+      "monthly": 48,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC46s7CEDGi1qL4pY-xAGlLw",
+      "name": "【投資家バク】高配当・増配株で目指せFIRE",
+      "url": "https://www.youtube.com/channel/UC46s7CEDGi1qL4pY-xAGlLw",
+      "subs": 100000,
+      "band": "3만~10만",
+      "median": 48000,
+      "mean": 57300,
+      "over10k": 30,
+      "best": {
+        "id": "Pd-0pk_aXmo",
+        "t": "持っている人はおめでとう！さらに買いたくなった高配当株！【厳選15社】",
+        "v": 174000
+      },
+      "outlier": 3.266019417475728,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        48000,
+        96000,
+        192000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCT78uzjiBS2M6kMiMi5jmZQ",
+      "name": "투배당",
+      "url": "https://www.youtube.com/channel/UCT78uzjiBS2M6kMiMi5jmZQ",
+      "subs": 589,
+      "band": "0~1천",
+      "median": 3400,
+      "mean": 4551.857142857143,
+      "over10k": 2,
+      "best": {
+        "id": "N8oc8L2EfdM",
+        "t": "SCHD 8600만원 투자, 2025년 예상 배당금",
+        "v": 31000
+      },
+      "outlier": 9.599157751319884,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3400,
+        6800,
+        13600
+      ],
+      "monthly": 0,
+      "longN": 21,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCSPtw9_BQYVwBiXOkXMZReg",
+      "name": "よっしーの資産運用日記",
+      "url": "https://www.youtube.com/channel/UCSPtw9_BQYVwBiXOkXMZReg",
+      "subs": 2340,
+      "band": "1천~1만",
+      "median": 3000,
+      "mean": 8286.133333333333,
+      "over10k": 4,
+      "best": {
+        "id": "vuTFvIJYcvE",
+        "t": "VYM/HDV/SPYDで月5万円の配当金を得るにはいくら必要か？それぞれのETFの特徴、メリット、デメリットを徹底解説！(米国高配当ETF/不労所得/FIRE)",
+        "v": 125000
+      },
+      "outlier": 29.33227602278612,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3000,
+        6000,
+        12000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCAuBDWiaJae1XIAaQe8zhVw",
+      "name": "로봇아빠TV - 매일 매수하는 미국주식 장기투자",
+      "url": "https://www.youtube.com/channel/UCAuBDWiaJae1XIAaQe8zhVw",
+      "subs": 3580,
+      "band": "1천~1만",
+      "median": 2500,
+      "mean": 2683.3333333333335,
+      "over10k": 0,
+      "best": {
+        "id": "y6Oc7A8BeHc",
+        "t": "레버리지는 진짜 위험할까? 드디어 1년동안 매일 매수한 계좌 공개합니다. [QLD TQQQ 장기투자]",
+        "v": 7200
+      },
+      "outlier": 2.848567530695771,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        2500,
+        5000,
+        10000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCz_cbgPiDFCMYqrJaRd1eNg",
+      "name": "광화문 다슬기의 부자 포트폴리오",
+      "url": "https://www.youtube.com/channel/UCz_cbgPiDFCMYqrJaRd1eNg",
+      "subs": 440,
+      "band": "0~1천",
+      "median": 1800,
+      "mean": 4815.545454545455,
+      "over10k": 3,
+      "best": {
+        "id": "sOpVjfEnNco",
+        "t": "노후 연금으로도 가능한 연 18.36%로 월배당 ETF (Feat. TLTW)",
+        "v": 17000
+      },
+      "outlier": 4.7260293013816685,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1800,
+        3600,
+        7200
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCIkJ4AZGIw6gAh3GmyTD8pA",
+      "name": "投資家やまたけ【資産形成Vlog】",
+      "url": "https://www.youtube.com/channel/UCIkJ4AZGIw6gAh3GmyTD8pA",
+      "subs": 7410,
+      "band": "1천~1만",
+      "median": 1700,
+      "mean": 7921.8,
+      "over10k": 2,
+      "best": {
+        "id": "XTpSD_b8Ao0",
+        "t": "2025年版！SBI証券アプリを経由して新NISAの成長投資枠240万円分一括購入注文してみた！",
+        "v": 104000
+      },
+      "outlier": 22.565729420743114,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1700,
+        3400,
+        6800
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCp1Ti_AXEhmfQhp5giYyL4A",
+      "name": "평범한 주식투자",
+      "url": "https://www.youtube.com/channel/UCp1Ti_AXEhmfQhp5giYyL4A",
+      "subs": 415,
+      "band": "0~1천",
+      "median": 1500,
+      "mean": 8880.666666666666,
+      "over10k": 1,
+      "best": {
+        "id": "lmOZiMkmpgs",
+        "t": "늦은 나이 40대 중반 금융 순 자산 1억 모으고 느낀점",
+        "v": 25000
+      },
+      "outlier": 30.450669914738125,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1500,
+        3000,
+        6000
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC1TrKj3qNOI-nLfTv0FfvPg",
+      "name": "サラリーマン投資家ヤマムー",
+      "url": "https://www.youtube.com/channel/UC1TrKj3qNOI-nLfTv0FfvPg",
+      "subs": 2840,
+      "band": "1천~1만",
+      "median": 1350,
+      "mean": 1929.3666666666666,
+      "over10k": 1,
+      "best": {
+        "id": "-6QOvRgL45k",
+        "t": "新nisa,NASDAQ100,FANG+どっちおすすめ？ニッセイ vs iFreeNEXT信託報酬(手数料)比較",
+        "v": 10000
+      },
+      "outlier": 6.056682191265846,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1350,
+        2700,
+        5400
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCrJS3vSBN6gtjLPft1y6ZQQ",
+      "name": "Silent Stocks",
+      "url": "https://www.youtube.com/channel/UCrJS3vSBN6gtjLPft1y6ZQQ",
+      "subs": 4520,
+      "band": "1천~1만",
+      "median": 1350,
+      "mean": 2146.8,
+      "over10k": 0,
+      "best": {
+        "id": "G8F9wnewsnI",
+        "t": "[ASMR] How I budget to save money and invest (Personal Finance)",
+        "v": 9100
+      },
+      "outlier": 4.771806740922899,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1350,
+        2700,
+        5400
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCPiFqDEBkyYe6694aZvRfxQ",
+      "name": "Suujish Dividends ",
+      "url": "https://www.youtube.com/channel/UCPiFqDEBkyYe6694aZvRfxQ",
+      "subs": 892,
+      "band": "0~1천",
+      "median": 1250,
+      "mean": 1133.25,
+      "over10k": 0,
+      "best": {
+        "id": "Uc0mfJJtzJQ",
+        "t": "How I Track My Dividend Income | Building My Passive Income Tracker | Dividend Diaries Ep. 13",
+        "v": 1900
+      },
+      "outlier": 1.755791030064071,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1250,
+        2500,
+        5000
+      ],
+      "monthly": 0,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCH5VGtEMo3Q6ThTdE3KMfrQ",
+      "name": "ライムの資産形成 【平凡会社員が40代から始める資産形成5000万円を目指す】",
+      "url": "https://www.youtube.com/channel/UCH5VGtEMo3Q6ThTdE3KMfrQ",
+      "subs": 940,
+      "band": "0~1천",
+      "median": 991,
+      "mean": 1378.2,
+      "over10k": 0,
+      "best": {
+        "id": "QDT_ZRjgVOg",
+        "t": "【運用38ヶ月】40代おっさんの投資／新NISAはこの3銘柄で決まり、評価額900万円に到達【インデックス投資×高配当株投資】",
+        "v": 4100
+      },
+      "outlier": 3.1922891048703215,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        991,
+        1982,
+        3964
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC7YcS9gKYDK8PngP7rkPV0g",
+      "name": "문스탁의 투자일기",
+      "url": "https://www.youtube.com/channel/UC7YcS9gKYDK8PngP7rkPV0g",
+      "subs": 2380,
+      "band": "1천~1만",
+      "median": 956,
+      "mean": 1032.5172413793102,
+      "over10k": 0,
+      "best": {
+        "id": "LqXbW5uaZqE",
+        "t": "문스탁 VIP는 무엇이 다른가",
+        "v": 3800
+      },
+      "outlier": 4.069923115174234,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        956,
+        1912,
+        3824
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC2NE4dW0ymyOdh-WdMQDAFQ",
+      "name": "해자주식",
+      "url": "https://www.youtube.com/channel/UC2NE4dW0ymyOdh-WdMQDAFQ",
+      "subs": 445,
+      "band": "0~1천",
+      "median": 955,
+      "mean": 2193,
+      "over10k": 1,
+      "best": {
+        "id": "WiCCpVQWPGQ",
+        "t": "신규 공모주 씨유테크 청약 공모가 실화입니까?",
+        "v": 17000
+      },
+      "outlier": 10.471204188481675,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        955,
+        1910,
+        3820
+      ],
+      "monthly": 0,
+      "longN": 27,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCZ9h2mns9aWsq3t-EJbxhXA",
+      "name": "배당주연구소",
+      "url": "https://www.youtube.com/channel/UCZ9h2mns9aWsq3t-EJbxhXA",
+      "subs": 324,
+      "band": "0~1천",
+      "median": 915,
+      "mean": 1134.45,
+      "over10k": 0,
+      "best": {
+        "id": "yq5AF0dsNJw",
+        "t": "[배당주연구소] 저랑 같이 2024년까지 'KODEX은행' 모아가실분을 구합니다.",
+        "v": 5100
+      },
+      "outlier": 5.509125021320143,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        915,
+        1830,
+        3660
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCWaxX_2qplBlBHSOlE-0g7g",
+      "name": "30代夫婦の毎月100万積立投資記録",
+      "url": "https://www.youtube.com/channel/UCWaxX_2qplBlBHSOlE-0g7g",
+      "subs": 278,
+      "band": "0~1천",
+      "median": 735.5,
+      "mean": 2504.25,
+      "over10k": 2,
+      "best": {
+        "id": "j0ZLm5CnR-I",
+        "t": "【Dyson】 Digtal slim か Micro 1.5kg どっち買う？【掃除機】",
+        "v": 29000
+      },
+      "outlier": 19.042291884530265,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        736,
+        1471,
+        2942
+      ],
+      "monthly": 0,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCE0SnEvrn2jMXpFtIzeiJJA",
+      "name": "30代ITエンジニアのインデックス投資日記",
+      "url": "https://www.youtube.com/channel/UCE0SnEvrn2jMXpFtIzeiJJA",
+      "subs": 209,
+      "band": "0~1천",
+      "median": 644,
+      "mean": 3677,
+      "over10k": 2,
+      "best": {
+        "id": "XvFOhwPoOAs",
+        "t": "SOX指数100万円投資 2023年運用実績",
+        "v": 11000
+      },
+      "outlier": 3.7355248412401942,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        644,
+        1288,
+        2576
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCBHmUTVt77QqCDeMAObC0eQ",
+      "name": "Stock Jin (진스탁의 주식공부해줘)",
+      "url": "https://www.youtube.com/channel/UCBHmUTVt77QqCDeMAObC0eQ",
+      "subs": 111,
+      "band": "0~1천",
+      "median": 543,
+      "mean": 535.8333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "bZGrRoEkuoU",
+        "t": "단타? 이거하나로 마스터시켜드립니다. 1편",
+        "v": 793
+      },
+      "outlier": 1.6370767960363337,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        543,
+        1086,
+        2172
+      ],
+      "monthly": 0,
+      "longN": 6,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCI03us9bdzAYu-S0UJu0VwA",
+      "name": "トッキー【個人投資家ch】",
+      "url": "https://www.youtube.com/channel/UCI03us9bdzAYu-S0UJu0VwA",
+      "subs": 788,
+      "band": "0~1천",
+      "median": 481.5,
+      "mean": 581.4333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "1wWq5mQQipk",
+        "t": "実質金利で暴落の予兆を見抜く",
+        "v": 2400
+      },
+      "outlier": 4.626736688160606,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        482,
+        963,
+        1926
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC_7UetyVllFis9ZOSvRANxg",
+      "name": "멘사개미의 주식일기",
+      "url": "https://www.youtube.com/channel/UC_7UetyVllFis9ZOSvRANxg",
+      "subs": 309,
+      "band": "0~1천",
+      "median": 367,
+      "mean": 1538.0588235294117,
+      "over10k": 1,
+      "best": {
+        "id": "cfFlukTEVzk",
+        "t": "개인이 공매도(대주매도)하는 방법",
+        "v": 11000
+      },
+      "outlier": 11.619462599854756,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        367,
+        734,
+        1468
+      ],
+      "monthly": 0,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCEfezZqPi79v6NARkDYMjxg",
+      "name": "イカ太郎の投資日記【凡人が20年で億り人になるまで】",
+      "url": "https://www.youtube.com/channel/UCEfezZqPi79v6NARkDYMjxg",
+      "subs": 43,
+      "band": "0~1천",
+      "median": 343.5,
+      "mean": 646.3,
+      "over10k": 0,
+      "best": {
+        "id": "4GWZ3DVCXN4",
+        "t": "【月1万から始める】大金不要で「年間100万円」の配当金を手に入れる現実的な積立術",
+        "v": 2200
+      },
+      "outlier": 4.644616467276566,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        344,
+        687,
+        1374
+      ],
+      "monthly": 0,
+      "longN": 10,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCDYOLgHyQQjqeECmSjOJJOg",
+      "name": "월급탈출 - ETF 10년 모으기",
+      "url": "https://www.youtube.com/channel/UCDYOLgHyQQjqeECmSjOJJOg",
+      "subs": 118,
+      "band": "0~1천",
+      "median": 307,
+      "mean": 481.8,
+      "over10k": 0,
+      "best": {
+        "id": "93LW_Ga9ndk",
+        "t": "복리 투자로 월급 만들기 / 복리의 마법 / 72의 법칙",
+        "v": 1300
+      },
+      "outlier": 4.6889089269612265,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        307,
+        614,
+        1228
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UChtO3d3eus2R1DsKH3vEAyw",
+      "name": "찐계좌 - 같이 버티는 투자",
+      "url": "https://www.youtube.com/channel/UChtO3d3eus2R1DsKH3vEAyw",
+      "subs": 194,
+      "band": "0~1천",
+      "median": 222,
+      "mean": 821.08,
+      "over10k": 0,
+      "best": {
+        "id": "QZsHXLsyIPI",
+        "t": "미국 중간 선거 다음해 나스닥100 승률 100%? 이상치를 제외하고 분석해도 평균 +27%인 이유 (30년 백테스트)",
+        "v": 3300
+      },
+      "outlier": 4.597434260172984,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        222,
+        444,
+        888
+      ],
+      "monthly": 0,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC-5kaAT2SB24J0N_SDspBew",
+      "name": "yuknoda投資ラボ",
+      "url": "https://www.youtube.com/channel/UC-5kaAT2SB24J0N_SDspBew",
+      "subs": 330,
+      "band": "0~1천",
+      "median": 207,
+      "mean": 672.9166666666666,
+      "over10k": 0,
+      "best": {
+        "id": "AkUadYshfoA",
+        "t": "毎月400円！？WCM世界成長株は今さら買いか？【1.5倍速おすすめ】",
+        "v": 2400
+      },
+      "outlier": 4.651982378854625,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        207,
+        414,
+        828
+      ],
+      "monthly": 0,
+      "longN": 12,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC6fQVTmbf_Yhud8vs6Un-8Q",
+      "name": "兼業主夫かぶこあらのサイドFIRE日記@高配当株大好きアラフォー",
+      "url": "https://www.youtube.com/channel/UC6fQVTmbf_Yhud8vs6Un-8Q",
+      "subs": 64,
+      "band": "0~1천",
+      "median": 198,
+      "mean": 715.0909090909091,
+      "over10k": 0,
+      "best": {
+        "id": "9MuHtKG6UDA",
+        "t": "年120万円配当金の内訳大公開！！",
+        "v": 4600
+      },
+      "outlier": 14.084507042253522,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        198,
+        396,
+        792
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC8ul9PPx7_od5Oq-CGMhM2w",
+      "name": "The Dividend Way",
+      "url": "https://www.youtube.com/channel/UC8ul9PPx7_od5Oq-CGMhM2w",
+      "subs": 102,
+      "band": "0~1천",
+      "median": 154,
+      "mean": 279.93333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "it0NMK0vkaA",
+        "t": "DIVIDEND INVESTING SUCCESS STORIES|SHORT 6MINS| EP.1 |AGNES PLUMB|THE KELLOGGS QUEEN!|",
+        "v": 1700
+      },
+      "outlier": 9.523809523809524,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        154,
+        308,
+        616
+      ],
+      "monthly": 0,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCkttXxxm5kp2uC1CasZtBAg",
+      "name": "초보 재테크 TV Mr Jo",
+      "url": "https://www.youtube.com/channel/UCkttXxxm5kp2uC1CasZtBAg",
+      "subs": 282,
+      "band": "0~1천",
+      "median": 138,
+      "mean": 419.73333333333335,
+      "over10k": 0,
+      "best": {
+        "id": "o-hSdtwWk8c",
+        "t": "[Vol 43] 미국 배당주 포트폴리오 월배당 109불 달성 #미국 배당주 #직장인 재테크",
+        "v": 3400
+      },
+      "outlier": 10.726718885987815,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        138,
+        276,
+        552
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC2c5u0PtI0WzqAh64iqdPPw",
+      "name": "정원의투자일기",
+      "url": "https://www.youtube.com/channel/UC2c5u0PtI0WzqAh64iqdPPw",
+      "subs": 285,
+      "band": "0~1천",
+      "median": 126.5,
+      "mean": 234.96666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "K4rlboHNX0c",
+        "t": "정원의 투자일기 74편 / 16.186% / 미친 종목 SD바이오센서 #코로나진단키트 #아시아나항공 #위드코로나 #금리인상 #파이어족#에스디바이오센서",
+        "v": 1200
+      },
+      "outlier": 5.949734997435459,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        127,
+        253,
+        506
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC3oHr8H1xQkZfNnsA9NPiKw",
+      "name": "JwPortfolio",
+      "url": "https://www.youtube.com/channel/UC3oHr8H1xQkZfNnsA9NPiKw",
+      "subs": 178,
+      "band": "0~1천",
+      "median": 126,
+      "mean": 265.88461538461536,
+      "over10k": 0,
+      "best": {
+        "id": "AedTqxUKUp4",
+        "t": "Last chance to get into the GTA 6 stock! Take-Two Interactive",
+        "v": 3100
+      },
+      "outlier": 20.32520325203252,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        126,
+        252,
+        504
+      ],
+      "monthly": 0,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UCzJ7rfO0HkcGnD4KWLtlXVw",
+      "name": "Dividends and Beyond",
+      "url": "https://www.youtube.com/channel/UCzJ7rfO0HkcGnD4KWLtlXVw",
+      "subs": 27,
+      "band": "0~1천",
+      "median": 100,
+      "mean": 105.44444444444444,
+      "over10k": 0,
+      "best": {
+        "id": "0M67Pxtx1ZQ",
+        "t": "Investing Mindset: Your Path to $3,000 Monthly Passive Income",
+        "v": 412
+      },
+      "outlier": 6.13780260707635,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        100,
+        200,
+        400
+      ],
+      "monthly": 0,
+      "longN": 9,
+      "newcomer": false
+    },
+    {
+      "group": "부자회사원 유사 (직장인 투자·복기)",
+      "gkey": "rich",
+      "id": "UC_99kPbWeBUqHL-3NQJtv0A",
+      "name": "머니프랜드TV - 주식,경제,재테크",
+      "url": "https://www.youtube.com/channel/UC_99kPbWeBUqHL-3NQJtv0A",
+      "subs": 31,
+      "band": "0~1천",
+      "median": 98.5,
+      "mean": 269.5,
+      "over10k": 0,
+      "best": {
+        "id": "wR6S-CD6IBw",
+        "t": "뇌동매매 뇌동매매 하지말자! 직장인 투자자 수익과 손실",
+        "v": 1800
+      },
+      "outlier": 18.100558659217878,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        99,
+        197,
+        394
+      ],
+      "monthly": 0,
+      "longN": 10,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -23958,12 +25610,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.009077155824508321
+        "pct": 0.008333333333333333
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.006051437216338881
+        "pct": 0.005555555555555556
       },
       {
         "t": 5000000,
@@ -24000,37 +25652,37 @@
       {
         "t": 500000,
         "n": 23,
-        "pct": 0.05145413870246085
+        "pct": 0.045454545454545456
       },
       {
         "t": 1000000,
         "n": 14,
-        "pct": 0.03131991051454139
+        "pct": 0.02766798418972332
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.011185682326621925
+        "pct": 0.009881422924901186
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.008948545861297539
+        "pct": 0.007905138339920948
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.0022371364653243847
+        "pct": 0.001976284584980237
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.0022371364653243847
+        "pct": 0.001976284584980237
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.0022371364653243847
+        "pct": 0.001976284584980237
       },
       {
         "t": 100000000,
@@ -24039,15 +25691,15 @@
       }
     ],
     "totals": {
-      "perKnown": 661,
-      "monthlyKnown": 447,
-      "all": 664
+      "perKnown": 720,
+      "monthlyKnown": 506,
+      "all": 723
     },
     "percentiles": {
       "perVideo": [
         {
           "top": 1,
-          "min": 475000
+          "min": 444613
         },
         {
           "top": 5,
@@ -24059,25 +25711,25 @@
         },
         {
           "top": 20,
-          "min": 2501
+          "min": 2800
         }
       ],
       "monthly": [
         {
           "top": 1,
-          "min": 5970000
+          "min": 2040000
         },
         {
           "top": 5,
-          "min": 560000
+          "min": 450000
         },
         {
           "top": 10,
-          "min": 190400
+          "min": 158000
         },
         {
           "top": 20,
-          "min": 34680
+          "min": 25280
         }
       ]
     }
@@ -24092,5 +25744,5 @@
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관."
 }
