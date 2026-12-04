@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-04T14:30:08.282Z",
+  "asOf": "2026-12-04T14:47:05.236Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -22162,6 +22162,1770 @@
       "monthly": 0,
       "longN": 2,
       "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCJ0JD8y_e4CVVw6hqVpNiQw",
+      "name": "Business Castle",
+      "url": "https://www.youtube.com/channel/UCJ0JD8y_e4CVVw6hqVpNiQw",
+      "subs": 22,
+      "band": "0~1천",
+      "median": 191,
+      "mean": 237.31578947368422,
+      "over10k": 0,
+      "best": {
+        "id": "t1dgCM93bjY",
+        "t": "The Fast-Food Giant That Accidentally Destroyed Itself",
+        "v": 822
+      },
+      "outlier": 4.0130187144019525,
+      "outlierConf": "LOW",
+      "n30": 9,
+      "perVideo": [
+        191,
+        382,
+        764
+      ],
+      "monthly": 3438,
+      "longN": 19,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCZF7AaeVvBDz667N-uNg-jw",
+      "name": "경제 탐구소",
+      "url": "https://www.youtube.com/channel/UCZF7AaeVvBDz667N-uNg-jw",
+      "subs": 183,
+      "band": "0~1천",
+      "median": 230,
+      "mean": 310.25,
+      "over10k": 0,
+      "best": {
+        "id": "m8UsHTTJNCU",
+        "t": "계약 4개월 만에 전차가 도착했다… 폴란드가 한국 무기를 쓸어 담은 진짜 이유",
+        "v": 890
+      },
+      "outlier": 3.276877761413844,
+      "outlierConf": "LOW",
+      "n30": 6,
+      "perVideo": [
+        230,
+        460,
+        920
+      ],
+      "monthly": 2760,
+      "longN": 16,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCeSaLm2IjAGyDq5AKsiStSw",
+      "name": "企業盛衰記",
+      "url": "https://www.youtube.com/channel/UCeSaLm2IjAGyDq5AKsiStSw",
+      "subs": 27,
+      "band": "0~1천",
+      "median": 84,
+      "mean": 145.4375,
+      "over10k": 0,
+      "best": {
+        "id": "x9q3JS4rh94",
+        "t": "売上高2兆5,050億円、経常利益はたった5億円｜ダイエーの衰退",
+        "v": 529
+      },
+      "outlier": 4.413236929922136,
+      "outlierConf": "LOW",
+      "n30": 15,
+      "perVideo": [
+        84,
+        168,
+        336
+      ],
+      "monthly": 2520,
+      "longN": 16,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCfd7Pnh5OcAYe8S9IidWTAg",
+      "name": "경제택시",
+      "url": "https://www.youtube.com/channel/UCfd7Pnh5OcAYe8S9IidWTAg",
+      "subs": 21,
+      "band": "0~1천",
+      "median": 120.5,
+      "mean": 276.75,
+      "over10k": 0,
+      "best": {
+        "id": "rJAp_RqGYmc",
+        "t": "\"이 가격 실화에요?\" 311만 원 패딩 가격표의 대부분은 옷값이 아니었다",
+        "v": 891
+      },
+      "outlier": 4.714285714285714,
+      "outlierConf": "LOW",
+      "n30": 8,
+      "perVideo": [
+        120,
+        241,
+        482
+      ],
+      "monthly": 1928,
+      "longN": 8,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC0ZLnvR9ell5YmiQuhRir1A",
+      "name": "看板のその後【消えた名品と企業の記憶】",
+      "url": "https://www.youtube.com/channel/UC0ZLnvR9ell5YmiQuhRir1A",
+      "subs": 7,
+      "band": "0~1천",
+      "median": 76,
+      "mean": 139.3,
+      "over10k": 0,
+      "best": {
+        "id": "GBKJ6cQnukA",
+        "t": "「インベーダー」で100円玉を消したタイトーはなぜ消えた？｜ゲーム帝国が選んだ転機の真実",
+        "v": 371
+      },
+      "outlier": 3.267123287671233,
+      "outlierConf": "LOW",
+      "n30": 10,
+      "perVideo": [
+        76,
+        152,
+        304
+      ],
+      "monthly": 1520,
+      "longN": 10,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC7Zux9UVGMyvoN2fwpUc9wQ",
+      "name": "경제영화관",
+      "url": "https://www.youtube.com/channel/UC7Zux9UVGMyvoN2fwpUc9wQ",
+      "subs": 194,
+      "band": "0~1천",
+      "median": 35,
+      "mean": 100.85714285714286,
+      "over10k": 0,
+      "best": {
+        "id": "kPEtYpNv8YI",
+        "t": "1조를 받고 작아졌다!? - 같은 날 삼성을 떠난 두 딸, 언니와 막내의 운명이 뒤집힌 진짜 이유 모션",
+        "v": 450
+      },
+      "outlier": 5.395683453237409,
+      "outlierConf": "OK",
+      "n30": 21,
+      "perVideo": [
+        35,
+        70,
+        140
+      ],
+      "monthly": 1470,
+      "longN": 21,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCrDs92DIro2AH5kCnlN68SA",
+      "name": "결국경제",
+      "url": "https://www.youtube.com/channel/UCrDs92DIro2AH5kCnlN68SA",
+      "subs": 200,
+      "band": "0~1천",
+      "median": 234,
+      "mean": 243.75,
+      "over10k": 0,
+      "best": {
+        "id": "mkpX-tD95QI",
+        "t": "일본 기술과 스위스 설비로 시작한 대한민국 국민 볼펜의 역사｜모나미 153 탄생 비화",
+        "v": 783
+      },
+      "outlier": 4.0210084033613445,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        234,
+        468,
+        936
+      ],
+      "monthly": 1404,
+      "longN": 12,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCZemhQ337cyXfE8GiN8CQww",
+      "name": "Brand Graveyard | Business History",
+      "url": "https://www.youtube.com/channel/UCZemhQ337cyXfE8GiN8CQww",
+      "subs": 11,
+      "band": "0~1천",
+      "median": 82,
+      "mean": 103.375,
+      "over10k": 0,
+      "best": {
+        "id": "ep31EC_g8dI",
+        "t": "Domino's Didn't Kill Pizza Hut. Its Roof Did.",
+        "v": 243
+      },
+      "outlier": 2.912671232876712,
+      "outlierConf": "LOW",
+      "n30": 8,
+      "perVideo": [
+        82,
+        164,
+        328
+      ],
+      "monthly": 1312,
+      "longN": 8,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCTrzYl1XD3sVqQbm2M3E6HA",
+      "name": "Corporate Origins",
+      "url": "https://www.youtube.com/channel/UCTrzYl1XD3sVqQbm2M3E6HA",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 55,
+      "mean": 98.18181818181819,
+      "over10k": 0,
+      "best": {
+        "id": "TgMBue8jnNc",
+        "t": "The ENTIRE History of GTA in 18 Minutes",
+        "v": 447
+      },
+      "outlier": 7.061611374407583,
+      "outlierConf": "LOW",
+      "n30": 9,
+      "perVideo": [
+        55,
+        110,
+        220
+      ],
+      "monthly": 990,
+      "longN": 11,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCYUY7SggsjgKgAcWI9ObcNQ",
+      "name": "자본의 기록",
+      "url": "https://www.youtube.com/channel/UCYUY7SggsjgKgAcWI9ObcNQ",
+      "subs": 7,
+      "band": "0~1천",
+      "median": 103.5,
+      "mean": 148.75,
+      "over10k": 0,
+      "best": {
+        "id": "1IyqQKwCIQQ",
+        "t": "삼성·애플과 맞붙던 팬택은 왜 흔적도 없이 사라졌을까",
+        "v": 384
+      },
+      "outlier": 5.459715639810427,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        103,
+        207,
+        414
+      ],
+      "monthly": 828,
+      "longN": 4,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCzHcC6a8emieTwvH-fx35Mg",
+      "name": "Brand Autopsy",
+      "url": "https://www.youtube.com/channel/UCzHcC6a8emieTwvH-fx35Mg",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 19,
+      "mean": 43.08,
+      "over10k": 0,
+      "best": {
+        "id": "sDkDadI3BB0",
+        "t": "SEGA vs NINTENDO The Console War That Changed Gaming Forever",
+        "v": 295
+      },
+      "outlier": 9.053708439897697,
+      "outlierConf": "OK",
+      "n30": 20,
+      "perVideo": [
+        19,
+        38,
+        76
+      ],
+      "monthly": 760,
+      "longN": 25,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC55yP6NZfDNMG_JIhKiGZgg",
+      "name": "현실경제",
+      "url": "https://www.youtube.com/channel/UC55yP6NZfDNMG_JIhKiGZgg",
+      "subs": 601,
+      "band": "0~1천",
+      "median": 351,
+      "mean": 317.6666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "k-3WO97M1Ps",
+        "t": "잘나가던 명품들이 무너졌다… 한국에서 3년 만에 매출 급감한 브랜드 TOP 10",
+        "v": 381
+      },
+      "outlier": 1.332167832167832,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        351,
+        702,
+        1404
+      ],
+      "monthly": 702,
+      "longN": 3,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCBbiXwFFhh6AdwQ3lsAX99Q",
+      "name": "Company Story",
+      "url": "https://www.youtube.com/channel/UCBbiXwFFhh6AdwQ3lsAX99Q",
+      "subs": 189,
+      "band": "0~1천",
+      "median": 70,
+      "mean": 245,
+      "over10k": 0,
+      "best": {
+        "id": "OYUiXEY4368",
+        "t": "The Decline of KFC... What Happened?",
+        "v": 718
+      },
+      "outlier": 4.320962888665998,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        70,
+        140,
+        280
+      ],
+      "monthly": 700,
+      "longN": 7,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCfIJzWGaklsjaPnRJz1CMAA",
+      "name": "企業しくじり劇場",
+      "url": "https://www.youtube.com/channel/UCfIJzWGaklsjaPnRJz1CMAA",
+      "subs": 3,
+      "band": "0~1천",
+      "median": 14.5,
+      "mean": 96.77777777777777,
+      "over10k": 0,
+      "best": {
+        "id": "5Ab7Donsp1s",
+        "t": "【韓国経済史】最貧国から先進国へ駆け上がった国はなぜ通貨危機と超少子化に直面したのか？",
+        "v": 637
+      },
+      "outlier": 9.8,
+      "outlierConf": "LOW",
+      "n30": 16,
+      "perVideo": [
+        14,
+        29,
+        58
+      ],
+      "monthly": 464,
+      "longN": 18,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCRd7AL1thDqUc79Yz-EqAqg",
+      "name": "경제한바구니",
+      "url": "https://www.youtube.com/channel/UCRd7AL1thDqUc79Yz-EqAqg",
+      "subs": 377,
+      "band": "0~1천",
+      "median": 10.5,
+      "mean": 94.64285714285714,
+      "over10k": 0,
+      "best": {
+        "id": "3Bsz6q9jZ64",
+        "t": "10조 국제도시 꿈이 무산된 도시, 구리 인구가 20만에서 18만으로 줄어든 진짜 이유",
+        "v": 612
+      },
+      "outlier": 11.158485273492285,
+      "outlierConf": "LOW",
+      "n30": 14,
+      "perVideo": [
+        10,
+        21,
+        42
+      ],
+      "monthly": 294,
+      "longN": 14,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCMGtQm8u9gwtksJ2xUbRotw",
+      "name": "企業興亡録",
+      "url": "https://www.youtube.com/channel/UCMGtQm8u9gwtksJ2xUbRotw",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 8,
+      "mean": 75.05882352941177,
+      "over10k": 0,
+      "best": {
+        "id": "U2fMeQsn29g",
+        "t": "なぜ20年も1,000億円の損失を隠せたのか？～オリンパス損失隠し事件～【調査報告書を読もう】",
+        "v": 433
+      },
+      "outlier": 8.218268090154211,
+      "outlierConf": "LOW",
+      "n30": 17,
+      "perVideo": [
+        8,
+        16,
+        32
+      ],
+      "monthly": 272,
+      "longN": 17,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCIt7qpPmMZh0MJNSzL74yww",
+      "name": "Business Documentary",
+      "url": "https://www.youtube.com/channel/UCIt7qpPmMZh0MJNSzL74yww",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 11,
+      "mean": 16.857142857142858,
+      "over10k": 0,
+      "best": {
+        "id": "M7a34S1GKqw",
+        "t": "The Rise and Fall of Toys 'R' Us: How the Toy Giant Lost Everything",
+        "v": 41
+      },
+      "outlier": 3.1948051948051948,
+      "outlierConf": "LOW",
+      "n30": 7,
+      "perVideo": [
+        11,
+        22,
+        44
+      ],
+      "monthly": 154,
+      "longN": 7,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCKYJmgh3fk7E7jWtGlJjHRw",
+      "name": "Inside The Business",
+      "url": "https://www.youtube.com/channel/UCKYJmgh3fk7E7jWtGlJjHRw",
+      "subs": 3,
+      "band": "0~1천",
+      "median": 18,
+      "mean": 18,
+      "over10k": 0,
+      "best": {
+        "id": "VY9iUxeB8gs",
+        "t": "How a Car Wash Business Success Story Turned $4M Into Profit",
+        "v": 24
+      },
+      "outlier": 2,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        18,
+        36,
+        72
+      ],
+      "monthly": 72,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCJzcp6VujXPtRU6oWMvdXUg",
+      "name": "らくがき経済史",
+      "url": "https://www.youtube.com/channel/UCJzcp6VujXPtRU6oWMvdXUg",
+      "subs": 4,
+      "band": "0~1천",
+      "median": 5.5,
+      "mean": 19.166666666666668,
+      "over10k": 0,
+      "best": {
+        "id": "dtDGElKzx9g",
+        "t": "孫正義は本当はどうやってソフトバンクを作ったのか",
+        "v": 84
+      },
+      "outlier": 13.548387096774194,
+      "outlierConf": "LOW",
+      "n30": 6,
+      "perVideo": [
+        5,
+        11,
+        22
+      ],
+      "monthly": 66,
+      "longN": 6,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCSP-MwUDrZ5b6qHaRL4Y__w",
+      "name": "머니앤다큐",
+      "url": "https://www.youtube.com/channel/UCSP-MwUDrZ5b6qHaRL4Y__w",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 3,
+      "mean": 9.428571428571429,
+      "over10k": 0,
+      "best": {
+        "id": "obrsrVKy2zQ",
+        "t": "📉 How 60 trillion won evaporated in just 48 hours! Mathematical structure of Luna/Terra collapse…",
+        "v": 28
+      },
+      "outlier": 4.421052631578948,
+      "outlierConf": "LOW",
+      "n30": 7,
+      "perVideo": [
+        3,
+        6,
+        12
+      ],
+      "monthly": 42,
+      "longN": 7,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCwdZH5sUvYK_ZSZPVQPsPCg",
+      "name": "History Of Bankruptcy",
+      "url": "https://www.youtube.com/channel/UCwdZH5sUvYK_ZSZPVQPsPCg",
+      "subs": 4,
+      "band": "0~1천",
+      "median": 7,
+      "mean": 7,
+      "over10k": 0,
+      "best": {
+        "id": "Sa86hCn1e34",
+        "t": "The AI Boom Has a Money Problem",
+        "v": 13
+      },
+      "outlier": 13,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        7,
+        14,
+        28
+      ],
+      "monthly": 28,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC3Qo1pxYeQvceamTFKZbesQ",
+      "name": "経済マップ解説",
+      "url": "https://www.youtube.com/channel/UC3Qo1pxYeQvceamTFKZbesQ",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 6,
+      "mean": 6,
+      "over10k": 0,
+      "best": {
+        "id": "2byZCNqjIGc",
+        "t": "なぜノキアはタッチの未来を逃したか？世界シェア49.2%がたった6年で3.0%に消えた真因【経済マップ解説】",
+        "v": 10
+      },
+      "outlier": 5,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        6,
+        12,
+        24
+      ],
+      "monthly": 24,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCikt5unbHtVQBNe0rEMH9Tw",
+      "name": "消えた日本企業",
+      "url": "https://www.youtube.com/channel/UCikt5unbHtVQBNe0rEMH9Tw",
+      "subs": 45,
+      "band": "0~1천",
+      "median": 3.5,
+      "mean": 67.5,
+      "over10k": 0,
+      "best": {
+        "id": "gDt7XRdppe0",
+        "t": "日本最大の企業・国鉄はなぜ消えた？｜37兆円の借金と、JRが生まれるまで",
+        "v": 390
+      },
+      "outlier": 130,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        3,
+        7,
+        14
+      ],
+      "monthly": 21,
+      "longN": 6,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCq_wyEsDZkLIEFcVoImtyIg",
+      "name": "蘇る昭和経済",
+      "url": "https://www.youtube.com/channel/UCq_wyEsDZkLIEFcVoImtyIg",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 11,
+      "mean": 98.6,
+      "over10k": 0,
+      "best": {
+        "id": "XbYpux3cA1g",
+        "t": "物価と給料の「2本のものさし」で測る、昭和と平成・令和の残酷な差",
+        "v": 300
+      },
+      "outlier": 6.217616580310881,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        11,
+        22,
+        44
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCvAf3soro2dKrTQou8Qaj1A",
+      "name": "OAM Finance",
+      "url": "https://www.youtube.com/channel/UCvAf3soro2dKrTQou8Qaj1A",
+      "subs": 4,
+      "band": "0~1천",
+      "median": 99.5,
+      "mean": 99.5,
+      "over10k": 0,
+      "best": {
+        "id": "-cYAdx47Jm4",
+        "t": "How A Billionaire Ghost Secretly Built Zara ($100B Empire)",
+        "v": 119
+      },
+      "outlier": 1.4875,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        99,
+        199,
+        398
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC38q55fPz1FkOncLRkCOa8Q",
+      "name": "The Company Files",
+      "url": "https://www.youtube.com/channel/UC38q55fPz1FkOncLRkCOa8Q",
+      "subs": 2,
+      "band": "0~1천",
+      "median": 38,
+      "mean": 38,
+      "over10k": 0,
+      "best": {
+        "id": "f5RIePCYABQ",
+        "t": "The Decline of Pizza Hut...What Happened?",
+        "v": 53
+      },
+      "outlier": 2.3043478260869565,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        38,
+        76,
+        152
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCkZFy4ef8AsrGS2T2g8AVyA",
+      "name": "사라진 재벌들",
+      "url": "https://www.youtube.com/channel/UCkZFy4ef8AsrGS2T2g8AVyA",
+      "subs": 2020,
+      "band": "1천~1만",
+      "median": 214,
+      "mean": 167.6,
+      "over10k": 0,
+      "best": {
+        "id": "so7YyiWI-DY",
+        "t": "소득세 전국 1위·삼미그룹은 왜 사라졌나?｜포스코·세아는 살고 특수강 개척자만 무너진 이유",
+        "v": 302
+      },
+      "outlier": 2.253731343283582,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        214,
+        428,
+        856
+      ],
+      "monthly": 2140,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC4bD11c8Jasp7xbW9IFuTDw",
+      "name": "브랜드 비하인드",
+      "url": "https://www.youtube.com/channel/UC4bD11c8Jasp7xbW9IFuTDw",
+      "subs": 107,
+      "band": "0~1천",
+      "median": 62,
+      "mean": 124,
+      "over10k": 0,
+      "best": {
+        "id": "QH3rg67fC4M",
+        "t": "같은 박카스인데 왜 D와 F일까? 2011년 여름의 선택 #박카스 #동아제약 #브랜드비하인드 #박카스F #브랜드역사",
+        "v": 554
+      },
+      "outlier": 5.155332856120258,
+      "outlierConf": "OK",
+      "n30": 13,
+      "perVideo": [
+        62,
+        124,
+        248
+      ],
+      "monthly": 1612,
+      "longN": 27,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCXdu_xyoUfIyxGQqW8CmLcg",
+      "name": "昭和・平成・令和　企業の裏側検証チャンネル",
+      "url": "https://www.youtube.com/channel/UCXdu_xyoUfIyxGQqW8CmLcg",
+      "subs": 110,
+      "band": "0~1천",
+      "median": 80.5,
+      "mean": 100.36666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "CQTcTJ4koF0",
+        "t": "【世界のFUNAIの成長と転落】船井電機はなぜ破綻？｜給料・退職金のその後【第38弾企業の】#ビジネスモデル #しくじり企業 #船井電機 #ドキュメンタリー ＠ビジネスの裏側",
+        "v": 406
+      },
+      "outlier": 4.519769673704414,
+      "outlierConf": "OK",
+      "n30": 9,
+      "perVideo": [
+        80,
+        161,
+        322
+      ],
+      "monthly": 1449,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCoeTYgb_DYoyvPrKm-j_VCA",
+      "name": "Built Economy",
+      "url": "https://www.youtube.com/channel/UCoeTYgb_DYoyvPrKm-j_VCA",
+      "subs": 3,
+      "band": "0~1천",
+      "median": 197,
+      "mean": 206,
+      "over10k": 0,
+      "best": {
+        "id": "VEhb7VUzyto",
+        "t": "Why Tokyo Has No Housing Crisis (Until Now)",
+        "v": 379
+      },
+      "outlier": 3.1715481171548117,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        197,
+        394,
+        788
+      ],
+      "monthly": 1182,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCdd_ttZseOl0OERW61BizmQ",
+      "name": "Economy Station",
+      "url": "https://www.youtube.com/channel/UCdd_ttZseOl0OERW61BizmQ",
+      "subs": 92,
+      "band": "0~1천",
+      "median": 136,
+      "mean": 194.64705882352942,
+      "over10k": 0,
+      "best": {
+        "id": "4CySKwEDRW0",
+        "t": "なぜAI半導体は「味の素」に頼るのか？",
+        "v": 609
+      },
+      "outlier": 3.608888888888889,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        136,
+        272,
+        544
+      ],
+      "monthly": 1088,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCEg4bYIJerwHm6ImCxzaxFw",
+      "name": "경제한입",
+      "url": "https://www.youtube.com/channel/UCEg4bYIJerwHm6ImCxzaxFw",
+      "subs": 7,
+      "band": "0~1천",
+      "median": 38,
+      "mean": 197.16666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "yE5ooKOHL74",
+        "t": "24시간 불 켜둘수록 마이너스… 영수증엔 절대 안 찍히는 편의점 돈의 구조",
+        "v": 976
+      },
+      "outlier": 7.723741007194245,
+      "outlierConf": "LOW",
+      "n30": 12,
+      "perVideo": [
+        38,
+        76,
+        152
+      ],
+      "monthly": 912,
+      "longN": 12,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCuE6_H9DMdc4_xx5UXzvb1w",
+      "name": "ゆっくり経済学",
+      "url": "https://www.youtube.com/channel/UCuE6_H9DMdc4_xx5UXzvb1w",
+      "subs": 619,
+      "band": "0~1천",
+      "median": 193,
+      "mean": 262.43333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "uiUjIh78Dbo",
+        "t": "【多死社会の闇】なぜ死亡者が過去最多なのに葬儀場が相次いで廃業するのか？45歳から知っておくべき終活の残酷なリアル【ゆっくり解説】",
+        "v": 930
+      },
+      "outlier": 3.8844879734984876,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        193,
+        386,
+        772
+      ],
+      "monthly": 772,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCBOF_dbbxvVG9orgHpcXaLg",
+      "name": "歴ビズ【歴史deビジネス】",
+      "url": "https://www.youtube.com/channel/UCBOF_dbbxvVG9orgHpcXaLg",
+      "subs": 1230,
+      "band": "1천~1만",
+      "median": 53,
+      "mean": 220.2608695652174,
+      "over10k": 0,
+      "best": {
+        "id": "7YurhdmgQJ8",
+        "t": "ナイキはなぜ失速したのか？定番スニーカーと直販戦略はどう響いたのか…",
+        "v": 988
+      },
+      "outlier": 5.330063756743502,
+      "outlierConf": "OK",
+      "n30": 6,
+      "perVideo": [
+        53,
+        106,
+        212
+      ],
+      "monthly": 636,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC9wnjiVLHIWLwpFkunGFgQQ",
+      "name": "Company Killers",
+      "url": "https://www.youtube.com/channel/UC9wnjiVLHIWLwpFkunGFgQQ",
+      "subs": 820,
+      "band": "0~1천",
+      "median": 98.5,
+      "mean": 269.95,
+      "over10k": 0,
+      "best": {
+        "id": "6BVHiTztEIw",
+        "t": "From $800M in Debt to the World's Biggest Toy Company",
+        "v": 848
+      },
+      "outlier": 3.5403208086134916,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        98,
+        197,
+        394
+      ],
+      "monthly": 591,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCW3z-uhzcmfHt0BTd2A457A",
+      "name": "America’s Factory Years",
+      "url": "https://www.youtube.com/channel/UCW3z-uhzcmfHt0BTd2A457A",
+      "subs": 790,
+      "band": "0~1천",
+      "median": 53,
+      "mean": 151.3125,
+      "over10k": 0,
+      "best": {
+        "id": "KUNwS1KbWoY",
+        "t": "40 American Factories That Closed — and What Happened to the Machinery Left Inside",
+        "v": 587
+      },
+      "outlier": 4.8009814612868045,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        53,
+        106,
+        212
+      ],
+      "monthly": 530,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC5y-M_JEV23gzDZAdzg-K2g",
+      "name": "Economic Atlas",
+      "url": "https://www.youtube.com/channel/UC5y-M_JEV23gzDZAdzg-K2g",
+      "subs": 3,
+      "band": "0~1천",
+      "median": 227.5,
+      "mean": 227.5,
+      "over10k": 0,
+      "best": {
+        "id": "WL8F5m42Tdo",
+        "t": "Singapore Should Be Poor. Here's Why It Isn't.",
+        "v": 436
+      },
+      "outlier": 22.94736842105263,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        227,
+        455,
+        910
+      ],
+      "monthly": 455,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCYm5cR_Ldx3aGq4LPlg_dHg",
+      "name": "ビジネス戦記 -企業盛衰録-",
+      "url": "https://www.youtube.com/channel/UCYm5cR_Ldx3aGq4LPlg_dHg",
+      "subs": 2920,
+      "band": "1천~1만",
+      "median": 36.5,
+      "mean": 139.7,
+      "over10k": 0,
+      "best": {
+        "id": "qMbDMXS8ROo",
+        "t": "【衝撃】世界中のサーバーが止まる恐怖。超巨大IT企業が絶対に逆らえない「ある日本企業」の正体",
+        "v": 796
+      },
+      "outlier": 6.79941089837997,
+      "outlierConf": "OK",
+      "n30": 6,
+      "perVideo": [
+        36,
+        73,
+        146
+      ],
+      "monthly": 438,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCVhfrE43TR__kMnE_KRUxbw",
+      "name": "戦略で読む企業史",
+      "url": "https://www.youtube.com/channel/UCVhfrE43TR__kMnE_KRUxbw",
+      "subs": 13,
+      "band": "0~1천",
+      "median": 7,
+      "mean": 50.46153846153846,
+      "over10k": 0,
+      "best": {
+        "id": "qPwV2NCu_jY",
+        "t": "なぜ日本製鉄は、国内を削りながら2兆円でUSスチールを買いにいけたのか",
+        "v": 443
+      },
+      "outlier": 24.95774647887324,
+      "outlierConf": "LOW",
+      "n30": 13,
+      "perVideo": [
+        7,
+        14,
+        28
+      ],
+      "monthly": 182,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCQUgJS9Jm2xZkCoMgDkRDKw",
+      "name": "경제코드",
+      "url": "https://www.youtube.com/channel/UCQUgJS9Jm2xZkCoMgDkRDKw",
+      "subs": 282,
+      "band": "0~1천",
+      "median": 11,
+      "mean": 17.5,
+      "over10k": 0,
+      "best": {
+        "id": "JYzhFLuGvp8",
+        "t": "한국 경제가 가장 먼저 흔들리는 이유 원인은 중동에 있었다",
+        "v": 41
+      },
+      "outlier": 4.241379310344827,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        11,
+        22,
+        44
+      ],
+      "monthly": 88,
+      "longN": 4,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCiBb9WSbO1r8BIN6J_VsIug",
+      "name": "기업 읽어주는 남자 ",
+      "url": "https://www.youtube.com/channel/UCiBb9WSbO1r8BIN6J_VsIug",
+      "subs": 4,
+      "band": "0~1천",
+      "median": 6,
+      "mean": 13.6,
+      "over10k": 0,
+      "best": {
+        "id": "9-t1Tv_zowI",
+        "t": "땅콩회항 그 누나는 왜 동생과 전쟁을 벌였을까?",
+        "v": 47
+      },
+      "outlier": 8.952380952380953,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        6,
+        12,
+        24
+      ],
+      "monthly": 60,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCbSMzdHCa0ejUDw-KHDfohg",
+      "name": "Downfall — Business Collapse Files",
+      "url": "https://www.youtube.com/channel/UCbSMzdHCa0ejUDw-KHDfohg",
+      "subs": 4,
+      "band": "0~1천",
+      "median": 6,
+      "mean": 13.066666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "TQdusPNrjSU",
+        "t": "Anglo Irish Bank: €87 Million In Hidden Loans, Then Nationalised",
+        "v": 73
+      },
+      "outlier": 8.308943089430894,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        6,
+        12,
+        24
+      ],
+      "monthly": 48,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCbiY8iIeZxN0eNgLBFo8-HA",
+      "name": "シンジの政治経済ch",
+      "url": "https://www.youtube.com/channel/UCbiY8iIeZxN0eNgLBFo8-HA",
+      "subs": 19100,
+      "band": "1만~3만",
+      "median": 3,
+      "mean": 36.53333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "X2bzZfZCFbY",
+        "t": "インドネシアで中国に敗れた新幹線は、なぜインドで選ばれたのか？",
+        "v": 972
+      },
+      "outlier": 227.3225806451613,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        3,
+        6,
+        12
+      ],
+      "monthly": 18,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCZjvSKOP5I0NwVEWmmyuWFA",
+      "name": "Bankrupt Backlot ",
+      "url": "https://www.youtube.com/channel/UCZjvSKOP5I0NwVEWmmyuWFA",
+      "subs": 2,
+      "band": "0~1천",
+      "median": 9,
+      "mean": 6.333333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "ejYbkVzYQxI",
+        "t": "Why Blockbuster Really Collapsed (It Wasn't Just Netflix)",
+        "v": 10
+      },
+      "outlier": 2.2222222222222223,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        9,
+        18,
+        36
+      ],
+      "monthly": 18,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCqKyTXjlOzZyfIqbyevOYnQ",
+      "name": "Chapter 11",
+      "url": "https://www.youtube.com/channel/UCqKyTXjlOzZyfIqbyevOYnQ",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 2,
+      "mean": 3.6666666666666665,
+      "over10k": 0,
+      "best": {
+        "id": "OGp97MehCUo",
+        "t": "Why Kodak Really Died",
+        "v": 7
+      },
+      "outlier": 3.5,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        2,
+        4,
+        8
+      ],
+      "monthly": 4,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCPTlN9nVQPyn5kfqNe7zH_Q",
+      "name": "しくじり企業列伝【ゆっくり解説】",
+      "url": "https://www.youtube.com/channel/UCPTlN9nVQPyn5kfqNe7zH_Q",
+      "subs": 37900,
+      "band": "3만~10만",
+      "median": 3,
+      "mean": 6.366666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "D9M3ylwiYRo",
+        "t": "【ゆっくり解説】もう本が売れません⋯大量閉店でヤバい状況！？『ブックオフ』が悲惨過ぎる。。。",
+        "v": 55
+      },
+      "outlier": 11.727941176470589,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3,
+        6,
+        12
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCG1WPZtiCDGIY4KfOqpTXpw",
+      "name": "Roots of Industry",
+      "url": "https://www.youtube.com/channel/UCG1WPZtiCDGIY4KfOqpTXpw",
+      "subs": 3230,
+      "band": "1천~1만",
+      "median": 264,
+      "mean": 313,
+      "over10k": 0,
+      "best": {
+        "id": "mpZodgaGSNk",
+        "t": "From America’s No.1 Ohio Soda to Ruins: Faygo Detroit Plant",
+        "v": 971
+      },
+      "outlier": 3.3446965197766954,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        264,
+        528,
+        1056
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCypoG2fwl-U7z_JrDwn_rKA",
+      "name": "Vanished American Brands",
+      "url": "https://www.youtube.com/channel/UCypoG2fwl-U7z_JrDwn_rKA",
+      "subs": 2200,
+      "band": "1천~1만",
+      "median": 7.5,
+      "mean": 172.53333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "kYiqC6ZHdiU",
+        "t": "Highland Park: Why Chrysler Abandoned the Factory That Made It Famous ?",
+        "v": 931
+      },
+      "outlier": 6.3601884570082445,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        7,
+        15,
+        30
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCaQnU2lMVq3SrRc-Fu9DYvw",
+      "name": "경제의참견",
+      "url": "https://www.youtube.com/channel/UCaQnU2lMVq3SrRc-Fu9DYvw",
+      "subs": 1620,
+      "band": "1천~1만",
+      "median": 45.5,
+      "mean": 165,
+      "over10k": 0,
+      "best": {
+        "id": "udg0dKNpffQ",
+        "t": "왜 다시 주목받나? 130조 비만 시장 뒤흔들 차세대 치료제의 비밀",
+        "v": 891
+      },
+      "outlier": 6.365853658536586,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        45,
+        91,
+        182
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCYmclLbBoZau0kcP4chtcpw",
+      "name": "Fallen Factories",
+      "url": "https://www.youtube.com/channel/UCYmclLbBoZau0kcP4chtcpw",
+      "subs": 1150,
+      "band": "1천~1만",
+      "median": 8.5,
+      "mean": 132.26923076923077,
+      "over10k": 0,
+      "best": {
+        "id": "C9nunqXVxA0",
+        "t": "How One Mistake Destroyed Bi-LO Australia's Favourite Super Market",
+        "v": 900
+      },
+      "outlier": 8.861756597085467,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        8,
+        17,
+        34
+      ],
+      "monthly": 0,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC3ea-0XqNY06Z1VuRSjXMxA",
+      "name": "Business Insights",
+      "url": "https://www.youtube.com/channel/UC3ea-0XqNY06Z1VuRSjXMxA",
+      "subs": 761,
+      "band": "0~1천",
+      "median": 151,
+      "mean": 260.8333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "BAyY_SqgsDk",
+        "t": "The Fall of 99 Cents only stores... What Actually Happened?",
+        "v": 960
+      },
+      "outlier": 4.055353241077932,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        151,
+        302,
+        604
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCdB2WtuwRxaVwzt_8ZC0Qjw",
+      "name": "경제학 걸리버",
+      "url": "https://www.youtube.com/channel/UCdB2WtuwRxaVwzt_8ZC0Qjw",
+      "subs": 760,
+      "band": "0~1천",
+      "median": 185,
+      "mean": 220.3,
+      "over10k": 0,
+      "best": {
+        "id": "JmOJiYxM-GI",
+        "t": "복지국가 프랑스가 \"빚으로 빚 갚는\" 악순환에 빠진 아무도 몰랐던 진실",
+        "v": 920
+      },
+      "outlier": 4.689752153278256,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        185,
+        370,
+        740
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC9fPGhZfvSW1OInLbqZCe5w",
+      "name": "【会社の歴史】ずんだもん解説",
+      "url": "https://www.youtube.com/channel/UC9fPGhZfvSW1OInLbqZCe5w",
+      "subs": 93,
+      "band": "0~1천",
+      "median": 8,
+      "mean": 215.8,
+      "over10k": 0,
+      "best": {
+        "id": "8AUFbuDk3b0",
+        "t": "【１００店舗以上閉店！】ブックオフの業績が低迷している理由と新戦略について解説【ゆっくり解説&ずんだもん】",
+        "v": 687
+      },
+      "outlier": 7.010204081632653,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        8,
+        16,
+        32
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCt3-ttyo-XaN8MlbFquxiRw",
+      "name": "Fallen Industry",
+      "url": "https://www.youtube.com/channel/UCt3-ttyo-XaN8MlbFquxiRw",
+      "subs": 92,
+      "band": "0~1천",
+      "median": 197.5,
+      "mean": 239,
+      "over10k": 0,
+      "best": {
+        "id": "DGTcsS6OKJQ",
+        "t": "TWA's Rise and Fall: What Howard Hughes' Obsession Cost an Airline",
+        "v": 675
+      },
+      "outlier": 3.0138568129330254,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        197,
+        395,
+        790
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCt4j3_HL-ri0izSucmn5rvQ",
+      "name": "경제해부학",
+      "url": "https://www.youtube.com/channel/UCt4j3_HL-ri0izSucmn5rvQ",
+      "subs": 79,
+      "band": "0~1천",
+      "median": 5,
+      "mean": 8.555555555555555,
+      "over10k": 0,
+      "best": {
+        "id": "Ze7_HeTEftI",
+        "t": "145% 관세 폭탄! 테무가 숨겨왔던 진짜 청구서의 정체 #테무 #초저가이커머스 #관세폭탄 #테무몰락 #유통트렌드 #경제이슈",
+        "v": 28
+      },
+      "outlier": 4.571428571428571,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        5,
+        10,
+        20
+      ],
+      "monthly": 0,
+      "longN": 9,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCQv92SPmcDkLn8s-4J4rj3g",
+      "name": "The Economic Machine",
+      "url": "https://www.youtube.com/channel/UCQv92SPmcDkLn8s-4J4rj3g",
+      "subs": 70,
+      "band": "0~1천",
+      "median": 104,
+      "mean": 234.4,
+      "over10k": 0,
+      "best": {
+        "id": "HRjLQlDvUl0",
+        "t": "Sony Doesn't Want Your $650, It Wants Your Next $650",
+        "v": 958
+      },
+      "outlier": 5.243158717748241,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        104,
+        208,
+        416
+      ],
+      "monthly": 0,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC935Q9d3bTmWebtEIZg27kQ",
+      "name": "경제의 숲 : 돈 · 기업 · 사람· 역사의 뒷면",
+      "url": "https://www.youtube.com/channel/UC935Q9d3bTmWebtEIZg27kQ",
+      "subs": 61,
+      "band": "0~1천",
+      "median": 8,
+      "mean": 20.571428571428573,
+      "over10k": 0,
+      "best": {
+        "id": "Amam_AFgoyc",
+        "t": "롤스로이스가 늦었습니다\" 매장 0곳에서 시작한 제네시스가 GV90까지 미국에서 10년간 산 것의 정체",
+        "v": 88
+      },
+      "outlier": 9.428571428571429,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        8,
+        16,
+        32
+      ],
+      "monthly": 0,
+      "longN": 7,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCNvQ2T1QnfFUDPcL3UG8zEQ",
+      "name": "The Business Archive",
+      "url": "https://www.youtube.com/channel/UCNvQ2T1QnfFUDPcL3UG8zEQ",
+      "subs": 43,
+      "band": "0~1천",
+      "median": 22,
+      "mean": 54.8,
+      "over10k": 0,
+      "best": {
+        "id": "CXjiJhTbsl4",
+        "t": "How China Controls Global Manufacturing | Global Manufacturing Explained | The Business Archive",
+        "v": 282
+      },
+      "outlier": 6.582309582309582,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        22,
+        44,
+        88
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC_sJFXSjig8ihm9Bqx2eQ0g",
+      "name": "브랜드 디코드",
+      "url": "https://www.youtube.com/channel/UC_sJFXSjig8ihm9Bqx2eQ0g",
+      "subs": 29,
+      "band": "0~1천",
+      "median": 66,
+      "mean": 178.1578947368421,
+      "over10k": 0,
+      "best": {
+        "id": "TZ8bhoWcly8",
+        "t": "가난한 두 사람이 어떻게 폭탄의 폐허에서 소니 제국을 건설했는가?",
+        "v": 907
+      },
+      "outlier": 6.588377723970945,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        66,
+        132,
+        264
+      ],
+      "monthly": 0,
+      "longN": 19,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UC0RzD5GwMEraAq9oAuj9r-Q",
+      "name": "경제 이즈 머니",
+      "url": "https://www.youtube.com/channel/UC0RzD5GwMEraAq9oAuj9r-Q",
+      "subs": 26,
+      "band": "0~1천",
+      "median": 28.5,
+      "mean": 132,
+      "over10k": 0,
+      "best": {
+        "id": "pARP0cwWHbk",
+        "t": "누적 510억 개, 왜 초코파이만 세계를 정복했나? 오리온 50년 생존 원칙 4가지.",
+        "v": 878
+      },
+      "outlier": 34.528089887640455,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        28,
+        57,
+        114
+      ],
+      "monthly": 0,
+      "longN": 8,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCL7nGyG5enYjb0zsSaTzlWw",
+      "name": "Economic Lens",
+      "url": "https://www.youtube.com/channel/UCL7nGyG5enYjb0zsSaTzlWw",
+      "subs": 25,
+      "band": "0~1천",
+      "median": 22,
+      "mean": 19.8,
+      "over10k": 0,
+      "best": {
+        "id": "VtauoOdpl3w",
+        "t": "The Birth of BlackBerry (1984–1998) | How a Small Canadian Startup Changed Mobile Communication",
+        "v": 29
+      },
+      "outlier": 1.6571428571428573,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        22,
+        44,
+        88
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCiidP0S1kJD58BwHC2yasxw",
+      "name": "Business Breakdown",
+      "url": "https://www.youtube.com/channel/UCiidP0S1kJD58BwHC2yasxw",
+      "subs": 22,
+      "band": "0~1천",
+      "median": 47,
+      "mean": 118.13333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "AsTDmwkhL_U",
+        "t": "PetSmart vs Petco – The Pet Store Battle Explained",
+        "v": 607
+      },
+      "outlier": 7.29442060085837,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        47,
+        94,
+        188
+      ],
+      "monthly": 0,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "크랩 유사 (경제 다큐·스토리)",
+      "gkey": "klab",
+      "id": "UCrZ5469Fm3OrN7sJ83aI0Aw",
+      "name": "Brand Empire Stories",
+      "url": "https://www.youtube.com/channel/UCrZ5469Fm3OrN7sJ83aI0Aw",
+      "subs": 18,
+      "band": "0~1천",
+      "median": 8,
+      "mean": 17.1,
+      "over10k": 0,
+      "best": {
+        "id": "s5hFEQv2yZg",
+        "t": "The Antitrust Breakup of AT&T",
+        "v": 83
+      },
+      "outlier": 5.597674418604651,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        8,
+        16,
+        32
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -22194,12 +23958,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.010033444816053512
+        "pct": 0.009077155824508321
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.006688963210702341
+        "pct": 0.006051437216338881
       },
       {
         "t": 5000000,
@@ -22236,37 +24000,37 @@
       {
         "t": 500000,
         "n": 23,
-        "pct": 0.059895833333333336
+        "pct": 0.05145413870246085
       },
       {
         "t": 1000000,
         "n": 14,
-        "pct": 0.036458333333333336
+        "pct": 0.03131991051454139
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.013020833333333334
+        "pct": 0.011185682326621925
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.010416666666666666
+        "pct": 0.008948545861297539
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.0026041666666666665
+        "pct": 0.0022371364653243847
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.0026041666666666665
+        "pct": 0.0022371364653243847
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.0026041666666666665
+        "pct": 0.0022371364653243847
       },
       {
         "t": 100000000,
@@ -22275,45 +24039,45 @@
       }
     ],
     "totals": {
-      "perKnown": 598,
-      "monthlyKnown": 384,
-      "all": 601
+      "perKnown": 661,
+      "monthlyKnown": 447,
+      "all": 664
     },
     "percentiles": {
       "perVideo": [
         {
           "top": 1,
-          "min": 680000
+          "min": 475000
         },
         {
           "top": 5,
-          "min": 30000
+          "min": 28000
         },
         {
           "top": 10,
-          "min": 11200
+          "min": 10300
         },
         {
           "top": 20,
-          "min": 3600
+          "min": 2501
         }
       ],
       "monthly": [
         {
           "top": 1,
-          "min": 10360000
+          "min": 5970000
         },
         {
           "top": 5,
-          "min": 581000
+          "min": 560000
         },
         {
           "top": 10,
-          "min": 254400
+          "min": 190400
         },
         {
           "top": 20,
-          "min": 54000
+          "min": 34680
         }
       ]
     }
@@ -22328,5 +24092,5 @@
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함."
 }
