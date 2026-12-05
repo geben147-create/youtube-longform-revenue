@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-05T00:21:31.594Z",
+  "asOf": "2026-12-05T00:41:51.362Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -28742,6 +28742,1518 @@
       "monthly": 0,
       "longN": 4,
       "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCLgFqTlLRzfa2JF0FDsYzRg",
+      "name": "hanipman",
+      "url": "https://www.youtube.com/channel/UCLgFqTlLRzfa2JF0FDsYzRg",
+      "subs": 136,
+      "band": "0~1천",
+      "median": 40.5,
+      "mean": 55.96666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "GiaZEOe1e1k",
+        "t": "[코스피·코스닥 초비상] 개인들 다 털리기 전 내일 아침 9시 '이 가격'부터 보세요 (양대 지수 최종 방어선)",
+        "v": 192
+      },
+      "outlier": 3.7444519166106254,
+      "outlierConf": "OK",
+      "n30": 28,
+      "perVideo": [
+        40.5,
+        81,
+        162
+      ],
+      "monthly": 2268,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC8QztKow6zXrIwZT0nBL9Wg",
+      "name": "차트읽어주는 서원장",
+      "url": "https://www.youtube.com/channel/UC8QztKow6zXrIwZT0nBL9Wg",
+      "subs": 558,
+      "band": "0~1천",
+      "median": 28,
+      "mean": 30.103448275862068,
+      "over10k": 0,
+      "best": {
+        "id": "pGiUxsq_G1A",
+        "t": "존 J. 머피의 기술적 분석  ㅣ제1강 ㅣ  다우이론 완벽 정리｜주식시장의 추세를 읽는 6가지 기본원리",
+        "v": 71
+      },
+      "outlier": 2.478802992518703,
+      "outlierConf": "OK",
+      "n30": 15,
+      "perVideo": [
+        28,
+        56,
+        112
+      ],
+      "monthly": 840,
+      "longN": 29,
+      "newcomer": true
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCDcweVoUf1_xzZU7XLTk3dQ",
+      "name": "시황 킹",
+      "url": "https://www.youtube.com/channel/UCDcweVoUf1_xzZU7XLTk3dQ",
+      "subs": 37,
+      "band": "0~1천",
+      "median": 11,
+      "mean": 28.733333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "z4qI08_kp40",
+        "t": "20261110 오늘의 주식 시황#시황킹#반도체#젠슨황",
+        "v": 185
+      },
+      "outlier": 7.92466765140325,
+      "outlierConf": "OK",
+      "n30": 20,
+      "perVideo": [
+        11,
+        22,
+        44
+      ],
+      "monthly": 440,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UChg--BAfHDoNYjg98Z5QY0A",
+      "name": "불장단타왕",
+      "url": "https://www.youtube.com/channel/UChg--BAfHDoNYjg98Z5QY0A",
+      "subs": 83300,
+      "band": "3만~10만",
+      "median": 40000,
+      "mean": 45551.724137931036,
+      "over10k": 29,
+      "best": {
+        "id": "l4W3JsM5Sas",
+        "t": "이 선 하나로 SOXL 미국 반도체 후둘겨 팼습니다",
+        "v": 97000
+      },
+      "outlier": 2.2189542483660127,
+      "outlierConf": "OK",
+      "n30": 9,
+      "perVideo": [
+        40000,
+        80000,
+        160000
+      ],
+      "monthly": 720000,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCMQV7Vc9mIY1gIdR91qNdlg",
+      "name": "차트슈타인",
+      "url": "https://www.youtube.com/channel/UCMQV7Vc9mIY1gIdR91qNdlg",
+      "subs": 61600,
+      "band": "3만~10만",
+      "median": 19000,
+      "mean": 36973.333333333336,
+      "over10k": 22,
+      "best": {
+        "id": "PgVNhywf--s",
+        "t": "소액으로 따라하는 피라미드 매매법(주식으로 2조를 번 개인 투자자 제시 리버모어)",
+        "v": 206000
+      },
+      "outlier": 6.614260407440213,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        19000,
+        38000,
+        76000
+      ],
+      "monthly": 190000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCWCqRJzW8VNeXxq4UCxEkLw",
+      "name": "차트고릴라",
+      "url": "https://www.youtube.com/channel/UCWCqRJzW8VNeXxq4UCxEkLw",
+      "subs": 29100,
+      "band": "1만~3만",
+      "median": 9450,
+      "mean": 14586.666666666666,
+      "over10k": 15,
+      "best": {
+        "id": "t7IAZZ4OuY4",
+        "t": "세상에 나와서는 안되는 이동평균선 매매법, 승률 90%의 비밀이 숨겨져 있습니다.",
+        "v": 64000
+      },
+      "outlier": 4.967880085653105,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        9450,
+        18900,
+        37800
+      ],
+      "monthly": 94500,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCAUvHU1iGMvuM_Y8VSNIEzQ",
+      "name": "급등주연구소 - 미라클 주식",
+      "url": "https://www.youtube.com/channel/UCAUvHU1iGMvuM_Y8VSNIEzQ",
+      "subs": 972,
+      "band": "0~1천",
+      "median": 2600,
+      "mean": 2900,
+      "over10k": 0,
+      "best": {
+        "id": "z2ZAvyqwAkk",
+        "t": "[급등주] 긴급! 지금 안 보면 후회!🔥미친 급등 임박 3종목 공개! 🔴 AI 반도체 로봇 광통신 주식 [ 11/12 미라클 ]",
+        "v": 5400
+      },
+      "outlier": 1.9615384615384615,
+      "outlierConf": "LOW",
+      "n30": 15,
+      "perVideo": [
+        2600,
+        5200,
+        10400
+      ],
+      "monthly": 78000,
+      "longN": 18,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC0V85wxIIXYdeuoM5Fj0fXQ",
+      "name": "청담동 차트킹",
+      "url": "https://www.youtube.com/channel/UC0V85wxIIXYdeuoM5Fj0fXQ",
+      "subs": 4210,
+      "band": "1천~1만",
+      "median": 6000,
+      "mean": 10886.333333333334,
+      "over10k": 7,
+      "best": {
+        "id": "22Ps0JFFsm0",
+        "t": "볼린저밴드 딱 하나로 완성한 평생 써먹는 초간단 5분봉 매매법(설정값, 차트 보는 법)",
+        "v": 64000
+      },
+      "outlier": 7.7758135748695425,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        6000,
+        12000,
+        24000
+      ],
+      "monthly": 48000,
+      "longN": 21,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCuV5ZoimeLhHEUYyivpRIow",
+      "name": "혁별이 주식TV",
+      "url": "https://www.youtube.com/channel/UCuV5ZoimeLhHEUYyivpRIow",
+      "subs": 4810,
+      "band": "1천~1만",
+      "median": 988.5,
+      "mean": 1561.1,
+      "over10k": 0,
+      "best": {
+        "id": "tH5-824LneY",
+        "t": "삼전·닉스 다 팔았다! 급락했는데도 다시 안 사는 이유 (10월 30일 방송 요약본)",
+        "v": 5400
+      },
+      "outlier": 3.779595974223445,
+      "outlierConf": "OK",
+      "n30": 22,
+      "perVideo": [
+        988.5,
+        1977,
+        3954
+      ],
+      "monthly": 43494,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCOXKlc-sPLWTPG1AyRHlVeA",
+      "name": "디에스경제급등주",
+      "url": "https://www.youtube.com/channel/UCOXKlc-sPLWTPG1AyRHlVeA",
+      "subs": 62500,
+      "band": "3만~10만",
+      "median": 4150,
+      "mean": 4397.166666666667,
+      "over10k": 1,
+      "best": {
+        "id": "UcSGVe0BBpc",
+        "t": "바이오 대장주 주가전망) 10월 대박 터질 바이오 내일 아침 상한가 급등 BEST 2 딱 '두 종목' 신고가 돌파 임박! | 급등주 주식전망 관련주 주도주 디에스경제급등주 광수",
+        "v": 11000
+      },
+      "outlier": 2.638216929247819,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        4150,
+        8300,
+        16600
+      ],
+      "monthly": 33200,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC9ynmh8BH2Dry9NtM_3PL6g",
+      "name": "킵고잉1000",
+      "url": "https://www.youtube.com/channel/UC9ynmh8BH2Dry9NtM_3PL6g",
+      "subs": 83,
+      "band": "0~1천",
+      "median": 316.5,
+      "mean": 500.65384615384613,
+      "over10k": 0,
+      "best": {
+        "id": "nd01uyX4MC4",
+        "t": "\"수렴에 사서 정배열에 홀딩한다\" [이평의 비밀은 이격도에 있다. 이평 #2-2]",
+        "v": 2600
+      },
+      "outlier": 6.239800326389555,
+      "outlierConf": "OK",
+      "n30": 14,
+      "perVideo": [
+        316.5,
+        633,
+        1266
+      ],
+      "monthly": 8862,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC2dt4lbXzq0Afg5g5SvzCWg",
+      "name": "김우식 ㅣ 파워추세매매",
+      "url": "https://www.youtube.com/channel/UC2dt4lbXzq0Afg5g5SvzCWg",
+      "subs": 2210,
+      "band": "1천~1만",
+      "median": 408,
+      "mean": 594.4333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "lz5hfb3syZ8",
+        "t": "증안펀드 론칭 가시권, 강력한 위력 발휘하며 증시 급등  #증안펀드 #낙폭과대주 #코스닥",
+        "v": 2000
+      },
+      "outlier": 3.66323501547401,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        408,
+        816,
+        1632
+      ],
+      "monthly": 4080,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCQZu80gC7IAxpAbhmF-LWKg",
+      "name": "차트멘토",
+      "url": "https://www.youtube.com/channel/UCQZu80gC7IAxpAbhmF-LWKg",
+      "subs": 306,
+      "band": "0~1천",
+      "median": 228,
+      "mean": 366.94117647058823,
+      "over10k": 0,
+      "best": {
+        "id": "nOry2vRhJBY",
+        "t": "청산맵 보고 매매하면 100% 털리는 소름 돋는 이유",
+        "v": 1900
+      },
+      "outlier": 7.007837713231904,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        228,
+        456,
+        912
+      ],
+      "monthly": 1824,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCxrwOTm0nsuRtBlI2JD13mw",
+      "name": "InBestStock",
+      "url": "https://www.youtube.com/channel/UCxrwOTm0nsuRtBlI2JD13mw",
+      "subs": 92,
+      "band": "0~1천",
+      "median": 117,
+      "mean": 172.93103448275863,
+      "over10k": 0,
+      "best": {
+        "id": "siphmj7xKN8",
+        "t": "[종목분석] 스페이스X 수혜주! 통신장비주 중 가장 큰 상승여력! 케이엠더블유 진짜 상승은 내년부터?! #국내주식 #주식추천 #종목분석 #종목추천 #케이엠더블유 #KMW #통신장비",
+        "v": 620
+      },
+      "outlier": 3.949943117178612,
+      "outlierConf": "OK",
+      "n30": 6,
+      "perVideo": [
+        117,
+        234,
+        468
+      ],
+      "monthly": 1404,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCprtsUg7MVEoq8Buvdr3hyg",
+      "name": "주학타 차트매니져",
+      "url": "https://www.youtube.com/channel/UCprtsUg7MVEoq8Buvdr3hyg",
+      "subs": 1730,
+      "band": "1천~1만",
+      "median": 105.5,
+      "mean": 187.4,
+      "over10k": 0,
+      "best": {
+        "id": "kXsUHRUI7Ic",
+        "t": "[제이엘케이 주가전망]제이엘케이, 세력 매집 끝났나? 지지선 붕괴 위험 vs 50% 반등 구간 차트 완벽 분석!#제이엘케이 #제이엘케이주가 #제이엘케이주가전망",
+        "v": 591
+      },
+      "outlier": 3.4066785927251044,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        105.5,
+        211,
+        422
+      ],
+      "monthly": 633,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC547-8EVubhi1sazBHJe2rA",
+      "name": "차트에미친남자(27년연구개미)",
+      "url": "https://www.youtube.com/channel/UC547-8EVubhi1sazBHJe2rA",
+      "subs": 544,
+      "band": "0~1천",
+      "median": 93,
+      "mean": 198.35294117647058,
+      "over10k": 0,
+      "best": {
+        "id": "wMQKmgmssEs",
+        "t": "9.6[이번주분석]🚨SK하이닉스📈차트분석 도착했습니다🎈 #sk하이닉스 #sk하이닉스주가 #sk하이닉스주식 #차트에미친남자",
+        "v": 1300
+      },
+      "outlier": 10.038610038610038,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        93,
+        186,
+        372
+      ],
+      "monthly": 558,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCvNHTIC7cr1Fud3jxDEbugw",
+      "name": "전병훈대표 수익나는주식 방송TV",
+      "url": "https://www.youtube.com/channel/UCvNHTIC7cr1Fud3jxDEbugw",
+      "subs": 1460,
+      "band": "1천~1만",
+      "median": 124,
+      "mean": 200.76666666666668,
+      "over10k": 0,
+      "best": {
+        "id": "DSv-m9hPobI",
+        "t": "2026년 10월 16일 국내주식 핵심은 단 하나!",
+        "v": 668
+      },
+      "outlier": 3.6175536881419235,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        124,
+        248,
+        496
+      ],
+      "monthly": 496,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCqs9WNkKlDWudMYIVnc_6xw",
+      "name": "한량주식TV",
+      "url": "https://www.youtube.com/channel/UCqs9WNkKlDWudMYIVnc_6xw",
+      "subs": 140,
+      "band": "0~1천",
+      "median": 92,
+      "mean": 128.03333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "T5lEngYvKeQ",
+        "t": "단타종목선정 방법",
+        "v": 561
+      },
+      "outlier": 4.960060975609756,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        92,
+        184,
+        368
+      ],
+      "monthly": 368,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC2WN7u8vZ7RUpj0p2xhd7wA",
+      "name": "오후차트 홍사부",
+      "url": "https://www.youtube.com/channel/UC2WN7u8vZ7RUpj0p2xhd7wA",
+      "subs": 74,
+      "band": "0~1천",
+      "median": 36.5,
+      "mean": 112.20833333333333,
+      "over10k": 0,
+      "best": {
+        "id": "NZFynYixi40",
+        "t": "10월18일 / 몇천만원 짜리 강의 ( 매수 구간 & 매도 구간)",
+        "v": 1100
+      },
+      "outlier": 15.881983678593848,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        36.5,
+        73,
+        146
+      ],
+      "monthly": 219,
+      "longN": 24,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCPSpr0-PqX-ZauaqM0YuKqg",
+      "name": "차트진맥",
+      "url": "https://www.youtube.com/channel/UCPSpr0-PqX-ZauaqM0YuKqg",
+      "subs": 206,
+      "band": "0~1천",
+      "median": 109,
+      "mean": 262.23333333333335,
+      "over10k": 0,
+      "best": {
+        "id": "l7sbwtxMc-M",
+        "t": "Ep.5 차트진맥의 투자이야기",
+        "v": 1700
+      },
+      "outlier": 7.994162477703908,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        109,
+        218,
+        436
+      ],
+      "monthly": 218,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC5_9Av47X3DDirziooCtxPw",
+      "name": "반딧불 주식 검색기",
+      "url": "https://www.youtube.com/channel/UC5_9Av47X3DDirziooCtxPw",
+      "subs": 230,
+      "band": "0~1천",
+      "median": 51,
+      "mean": 106.52173913043478,
+      "over10k": 0,
+      "best": {
+        "id": "gEsL_9Ry-_M",
+        "t": "돈버는 기계[매수매도 타점이 한종목에서도 반복 됩니다]",
+        "v": 1200
+      },
+      "outlier": 21.12,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        51,
+        102,
+        204
+      ],
+      "monthly": 204,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCbTJeF_YcwJOPeRM7WwSJBg",
+      "name": "1퍼센트 주식",
+      "url": "https://www.youtube.com/channel/UCbTJeF_YcwJOPeRM7WwSJBg",
+      "subs": 494,
+      "band": "0~1천",
+      "median": 30.5,
+      "mean": 38.766666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "DNJ1H4A3MUo",
+        "t": "[주식투자]🚨 9시 시초가에 무조건 '이것'만 하세요! 저만 쓰고있었던 시초가 단타매매법 신호검색식 + 조건검색식 공개! #상위1%매매법 조건검색식 공개합니다! #주식매매기법",
+        "v": 291
+      },
+      "outlier": 9.677752293577981,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        30.5,
+        61,
+        122
+      ],
+      "monthly": 61,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCcRGsSSMZS1iqCdpUNxDRGA",
+      "name": "LeenoTV",
+      "url": "https://www.youtube.com/channel/UCcRGsSSMZS1iqCdpUNxDRGA",
+      "subs": 97100,
+      "band": "3만~10만",
+      "median": 191000,
+      "mean": 246068.9655172414,
+      "over10k": 29,
+      "best": {
+        "id": "4GcyYNVy6g4",
+        "t": "주식 호가창 보는법 공개",
+        "v": 856000
+      },
+      "outlier": 3.81656050955414,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        191000,
+        382000,
+        764000
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCsqZINpVRcN6fbgNN0iK1qQ",
+      "name": "상한가아카이브",
+      "url": "https://www.youtube.com/channel/UCsqZINpVRcN6fbgNN0iK1qQ",
+      "subs": 19400,
+      "band": "1만~3만",
+      "median": 23,
+      "mean": 112.38461538461539,
+      "over10k": 0,
+      "best": {
+        "id": "6bGNgj14Q14",
+        "t": "[주성엔지니어링 주가 전망] ⚠️ -7% 폭락! 큰일났습니다.. 17만원까지 하락할 수 있다고?",
+        "v": 1100
+      },
+      "outlier": 15.093304061470912,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        23,
+        46,
+        92
+      ],
+      "monthly": 0,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCcFej65E5SLKX94XXrW4L-w",
+      "name": "아프니까 국장이다",
+      "url": "https://www.youtube.com/channel/UCcFej65E5SLKX94XXrW4L-w",
+      "subs": 10700,
+      "band": "1만~3만",
+      "median": 495,
+      "mean": 653.9629629629629,
+      "over10k": 0,
+      "best": {
+        "id": "3oJWygpV1gU",
+        "t": "#직장인검색식 #3분봉단타 #돌파매매 #검색기 (당일단타용)",
+        "v": 3600
+      },
+      "outlier": 6.658604254108273,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        495,
+        990,
+        1980
+      ],
+      "monthly": 0,
+      "longN": 27,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC9yHqL4ucs_icYLIpQE8wWQ",
+      "name": "미라클 주식",
+      "url": "https://www.youtube.com/channel/UC9yHqL4ucs_icYLIpQE8wWQ",
+      "subs": 7430,
+      "band": "1천~1만",
+      "median": 645.5,
+      "mean": 794.875,
+      "over10k": 0,
+      "best": {
+        "id": "tFBoeXcEri8",
+        "t": "오전 단타 여유있게 매매 (종목선정이 중요!)",
+        "v": 2700
+      },
+      "outlier": 5.165345722875103,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        645.5,
+        1291,
+        2582
+      ],
+      "monthly": 0,
+      "longN": 8,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCPQZSOoqS6SYSuhaLFf3UnA",
+      "name": "주식차트예언자",
+      "url": "https://www.youtube.com/channel/UCPQZSOoqS6SYSuhaLFf3UnA",
+      "subs": 6820,
+      "band": "1천~1만",
+      "median": 343,
+      "mean": 756.6,
+      "over10k": 0,
+      "best": {
+        "id": "RBjCbSHlJDw",
+        "t": "주도주 단타고 나발이고 간단하고 엄청난 기법을 능가하는 5분봉 매매법은 앞으로도 없을 겁니다. 제가 욕먹을 각오로 상한가 차트패턴 공하겠습니다! 1주가지고 소액으로 따라해보세요",
+        "v": 8800
+      },
+      "outlier": 18.362354295582097,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        343,
+        686,
+        1372
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCW9mALayIN0hzjqw0clCGQg",
+      "name": "김승관의 실전주식",
+      "url": "https://www.youtube.com/channel/UCW9mALayIN0hzjqw0clCGQg",
+      "subs": 6100,
+      "band": "1천~1만",
+      "median": 3600,
+      "mean": 9861.923076923076,
+      "over10k": 6,
+      "best": {
+        "id": "405kn-8ISnQ",
+        "t": "8282 호가주문 설정!!! - 200% 완벽한 스캘핑과 단타를 위한 8282 주식호가주문 영상!",
+        "v": 59000
+      },
+      "outlier": 7.471759282711109,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3600,
+        7200,
+        14400
+      ],
+      "monthly": 0,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCnnJtz9p5_AmJNEUHxG519g",
+      "name": "초트 - 차트를 보는 눈",
+      "url": "https://www.youtube.com/channel/UCnnJtz9p5_AmJNEUHxG519g",
+      "subs": 4390,
+      "band": "1천~1만",
+      "median": 1200,
+      "mean": 2730.5862068965516,
+      "over10k": 2,
+      "best": {
+        "id": "Sfl2fG-0J_c",
+        "t": "지금 당장 수익 내주는 무한 ABC 파동 찾기 - (2) 리플레이 실전연습",
+        "v": 15000
+      },
+      "outlier": 6.543381058469783,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1200,
+        2400,
+        4800
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCPxRgzJeZu9RN82uvN3hScQ",
+      "name": "라씨AI주식연구소",
+      "url": "https://www.youtube.com/channel/UCPxRgzJeZu9RN82uvN3hScQ",
+      "subs": 2850,
+      "band": "1천~1만",
+      "median": 266.5,
+      "mean": 364.45,
+      "over10k": 0,
+      "best": {
+        "id": "kp6pCcJwRMQ",
+        "t": "매도 시점 정확히 잡기? 20주 이동평균선이 중요하다",
+        "v": 2400
+      },
+      "outlier": 9.327060748619349,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        266.5,
+        533,
+        1066
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC7HthGFpICbrh5ZqaanhnUw",
+      "name": "중수돌이주식공부(중수돌이)",
+      "url": "https://www.youtube.com/channel/UC7HthGFpICbrh5ZqaanhnUw",
+      "subs": 2750,
+      "band": "1천~1만",
+      "median": 237.5,
+      "mean": 301.3,
+      "over10k": 0,
+      "best": {
+        "id": "gGxZ43iBSsk",
+        "t": "케이피엠테크, 텔콘RF제약, 한일진공, 비보존제약_ 어디까지 갈까요?비마약성진통제3상성공? 시판여부? 내일의 국내증시시황분석(코스피, 코스닥흐름) 주린이 주식초보 차트공부방.",
+        "v": 1500
+      },
+      "outlier": 5.7699960206924,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        237.5,
+        475,
+        950
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCxOHE0vzQmfFXb7dOn0TzgA",
+      "name": "우도비 주식강의",
+      "url": "https://www.youtube.com/channel/UCxOHE0vzQmfFXb7dOn0TzgA",
+      "subs": 2670,
+      "band": "1천~1만",
+      "median": 1850,
+      "mean": 18301.875,
+      "over10k": 4,
+      "best": {
+        "id": "V92AELo3SZk",
+        "t": "주식호가창보는법 주식초보가 꼭 알아야할 분석법과 매매 활용방법",
+        "v": 141000
+      },
+      "outlier": 13.930053349140486,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1850,
+        3700,
+        7400
+      ],
+      "monthly": 0,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCPytc80XlUGXjrvLe3IRTGg",
+      "name": "주식공장",
+      "url": "https://www.youtube.com/channel/UCPytc80XlUGXjrvLe3IRTGg",
+      "subs": 2190,
+      "band": "1천~1만",
+      "median": 31,
+      "mean": 65.24,
+      "over10k": 0,
+      "best": {
+        "id": "6iWru0RXoGs",
+        "t": "[5분특징주: 미래나노텍] 상한가의 비밀: 꿈의 건식 공정과 831억 CB 리스크",
+        "v": 408
+      },
+      "outlier": 8.006541291905151,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        31,
+        62,
+        124
+      ],
+      "monthly": 0,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC6o1lesYTiPPXsPV1Z3JIGA",
+      "name": "주식폭행",
+      "url": "https://www.youtube.com/channel/UC6o1lesYTiPPXsPV1Z3JIGA",
+      "subs": 1720,
+      "band": "1천~1만",
+      "median": 7,
+      "mean": 10,
+      "over10k": 0,
+      "best": {
+        "id": "7Pgcpi1nVj4",
+        "t": "「주식 처음인데 종목부터 찾는다고요?｜주식폭행 기초강의 1~5편 몰아보기」",
+        "v": 22
+      },
+      "outlier": 5.5,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        7,
+        14,
+        28
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCGO9yr0NUnmOcXp0lOXT2jQ",
+      "name": "트트남 | 주식 차트 보는법",
+      "url": "https://www.youtube.com/channel/UCGO9yr0NUnmOcXp0lOXT2jQ",
+      "subs": 1410,
+      "band": "1천~1만",
+      "median": 641.5,
+      "mean": 1869.3181818181818,
+      "over10k": 1,
+      "best": {
+        "id": "KwvGol5A8m4",
+        "t": "와..미친.. 캔들 차트 보는 법 핵심을 공개한다고? (주식 강의 추천, 주식 초보 매매 방법)",
+        "v": 12000
+      },
+      "outlier": 8.65236051502146,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        641.5,
+        1283,
+        2566
+      ],
+      "monthly": 0,
+      "longN": 22,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCOojoXVcsB0q6nuIQ4q7N0w",
+      "name": "호가플레이 x JADOO시스템",
+      "url": "https://www.youtube.com/channel/UCOojoXVcsB0q6nuIQ4q7N0w",
+      "subs": 1410,
+      "band": "1천~1만",
+      "median": 1000,
+      "mean": 2678.3846153846152,
+      "over10k": 1,
+      "best": {
+        "id": "7_cACzMOI3o",
+        "t": "지나간 주식호가창 다시보기 / 호가플레이 사용설명 #호가창 #호가주짤 #호가플레이 #주식공부 #주린이탈출 #주식 #주식기초 #주식복기 #주식연구 #주식초보탈출 #주식연구 #매매기법",
+        "v": 14000
+      },
+      "outlier": 8.069551851673952,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1000,
+        2000,
+        4000
+      ],
+      "monthly": 0,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCR8zMJ5OYCXmBnvldSgKy7Q",
+      "name": "전업투자자 오단테",
+      "url": "https://www.youtube.com/channel/UCR8zMJ5OYCXmBnvldSgKy7Q",
+      "subs": 1160,
+      "band": "1천~1만",
+      "median": 4800,
+      "mean": 4288,
+      "over10k": 0,
+      "best": {
+        "id": "zuGyMUOVnZ4",
+        "t": "3주간 6개 종목 수익실현한 전업투자자의 매매강의",
+        "v": 6700
+      },
+      "outlier": 1.6,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        4800,
+        9600,
+        19200
+      ],
+      "monthly": 0,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCpZIWocD-w2OGDNkRzFM8BA",
+      "name": "오늘의 매수차트",
+      "url": "https://www.youtube.com/channel/UCpZIWocD-w2OGDNkRzFM8BA",
+      "subs": 1110,
+      "band": "1천~1만",
+      "median": 203,
+      "mean": 287.93333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "cGNprMITLnA",
+        "t": "긴장되는 월요일, sk솔리다임 미국 상장 확정(sk하이닉스 시황과 시장 분위기 살펴보기)",
+        "v": 869
+      },
+      "outlier": 3.2437894194877077,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        203,
+        406,
+        812
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCbxQLtV2G3qLAMGfIeEipmg",
+      "name": "차트너스",
+      "url": "https://www.youtube.com/channel/UCbxQLtV2G3qLAMGfIeEipmg",
+      "subs": 1060,
+      "band": "1천~1만",
+      "median": 21.5,
+      "mean": 241.13333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "vVdPkV2gvGE",
+        "t": "[차트너스] 파미셀 집중분석: 4개월 하락 늪 탈출! 첨생법 통과 & RNA 표적치료제 글로벌 수주 본격화!",
+        "v": 1200
+      },
+      "outlier": 5.76731852833941,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        21.5,
+        43,
+        86
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCzXRSvWoxcr4BlL4pxrSdkA",
+      "name": "주식차트분석강의전문TV",
+      "url": "https://www.youtube.com/channel/UCzXRSvWoxcr4BlL4pxrSdkA",
+      "subs": 927,
+      "band": "0~1천",
+      "median": 42.5,
+      "mean": 102.73333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "GR-y4ElktOo",
+        "t": "한국조선해양, 삼성중공업, 대우조선해양 조선 3사 종목 분석('21.10.04) - 조선 3사 주가 흐름은 앞으로 어떻게 될 것인가...",
+        "v": 1000
+      },
+      "outlier": 13.928914505283382,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        42.5,
+        85,
+        170
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCI2l4B4YBMwNjnMJ-sB-1jQ",
+      "name": "주식몽키매직",
+      "url": "https://www.youtube.com/channel/UCI2l4B4YBMwNjnMJ-sB-1jQ",
+      "subs": 769,
+      "band": "0~1천",
+      "median": 510,
+      "mean": 512,
+      "over10k": 0,
+      "best": {
+        "id": "KUgpFRP_WHE",
+        "t": "크리스마스 이벤트 즉석 256 검색기 제작 #크리스마스 #특별이벤트 #256검색기",
+        "v": 686
+      },
+      "outlier": 1.6141176470588234,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        510,
+        1020,
+        2040
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCdWQsvZN091yR04DNruYEbg",
+      "name": "StockAlphago",
+      "url": "https://www.youtube.com/channel/UCdWQsvZN091yR04DNruYEbg",
+      "subs": 537,
+      "band": "0~1천",
+      "median": 57,
+      "mean": 132.1153846153846,
+      "over10k": 0,
+      "best": {
+        "id": "VExqRcd9-gY",
+        "t": "테슬라 사이버캡 수혜주 찾기, 삼성전기, LG이노텍, 그리고 숨어있는 수혜주는? #삼성전기 #LG이노텍#테슬라사이버",
+        "v": 918
+      },
+      "outlier": 9.117997616209774,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        57,
+        114,
+        228
+      ],
+      "monthly": 0,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCgpxmT_WY2FEu0NuBDdT4CA",
+      "name": "ChartReadingBrother",
+      "url": "https://www.youtube.com/channel/UCgpxmT_WY2FEu0NuBDdT4CA",
+      "subs": 431,
+      "band": "0~1천",
+      "median": 91,
+      "mean": 120.2,
+      "over10k": 0,
+      "best": {
+        "id": "MzEp5RMahJg",
+        "t": "4분만에 차트보는 눈을 한단계 업그레이드 해드리겠습니다. #차트분석 #주식초보 #주식초보자강의  #지지와저항",
+        "v": 241
+      },
+      "outlier": 2.6777777777777776,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        91,
+        182,
+        364
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCaa2kr8eH9zdTa3x87F7oKg",
+      "name": "차트읽는올리버",
+      "url": "https://www.youtube.com/channel/UCaa2kr8eH9zdTa3x87F7oKg",
+      "subs": 393,
+      "band": "0~1천",
+      "median": 259,
+      "mean": 327.77777777777777,
+      "over10k": 0,
+      "best": {
+        "id": "jC91lP_UNSw",
+        "t": "[OCI-차트분석]실리콘 음극재 + 흑연 음극재두 축을 모두 보유한 소재기업#OCI#차트분석#주식투자",
+        "v": 959
+      },
+      "outlier": 3.1598023064250413,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        259,
+        518,
+        1036
+      ],
+      "monthly": 0,
+      "longN": 27,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC8fSQHA1bXdbO0uHGvsegjg",
+      "name": "주식올리버",
+      "url": "https://www.youtube.com/channel/UC8fSQHA1bXdbO0uHGvsegjg",
+      "subs": 358,
+      "band": "0~1천",
+      "median": 251.5,
+      "mean": 286.8333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "7HqMY8U7VW8",
+        "t": "256기법",
+        "v": 715
+      },
+      "outlier": 3.553677932405567,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        251.5,
+        503,
+        1006
+      ],
+      "monthly": 0,
+      "longN": 6,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCRccdTW_vihjdE5rBg7aJDg",
+      "name": "QH TV",
+      "url": "https://www.youtube.com/channel/UCRccdTW_vihjdE5rBg7aJDg",
+      "subs": 332,
+      "band": "0~1천",
+      "median": 353,
+      "mean": 517.3103448275862,
+      "over10k": 0,
+      "best": {
+        "id": "kLGwz8gfwiw",
+        "t": "[집중!이종목!] 두산솔루스, 아이스크림에듀 #한국판뉴딜 #원격교육 #정책수혜주 #QH #두산 #매각 #SKC",
+        "v": 2700
+      },
+      "outlier": 6.14534222077711,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        353,
+        706,
+        1412
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCrnxeZzFFoQBniK4IIOTgIg",
+      "name": "조여사와주식 한잔",
+      "url": "https://www.youtube.com/channel/UCrnxeZzFFoQBniK4IIOTgIg",
+      "subs": 307,
+      "band": "0~1천",
+      "median": 152,
+      "mean": 377.1111111111111,
+      "over10k": 0,
+      "best": {
+        "id": "uIzEaF8CrPs",
+        "t": "나만 빼고 다 버는 것 같을 때... 주식 포모(FOMO) 극복하는 법(feat이선균) #개미가타고있어요 #주린이 #주식공부 #현금도종목이다  #투자원칙  #주식격언 #매매일지",
+        "v": 1500
+      },
+      "outlier": 6.335797254487856,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        152,
+        304,
+        608
+      ],
+      "monthly": 0,
+      "longN": 9,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC5vuKl0LSAAVJ3JkcN6GqJA",
+      "name": "주식배부른사자",
+      "url": "https://www.youtube.com/channel/UC5vuKl0LSAAVJ3JkcN6GqJA",
+      "subs": 298,
+      "band": "0~1천",
+      "median": 78.5,
+      "mean": 87.58333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "GCc9P5XDHYM",
+        "t": "12월14일스윙종목#뉴인텍#싸이토젠 #스윙종목#종가베팅#중장기종목#주식투자#종가분석#주식배부른사자#급등주#눌림목#차트#차트분석#조건검색식#조건검색기#일목균형표#볼린저밴드#신호검색기",
+        "v": 224
+      },
+      "outlier": 2.7433439829605963,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        78.5,
+        157,
+        314
+      ],
+      "monthly": 0,
+      "longN": 24,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCUgM5jbyMCnb29nzyP7eUsA",
+      "name": "바다상어의 주식 플로우",
+      "url": "https://www.youtube.com/channel/UCUgM5jbyMCnb29nzyP7eUsA",
+      "subs": 163,
+      "band": "0~1천",
+      "median": 17.5,
+      "mean": 20.1875,
+      "over10k": 0,
+      "best": {
+        "id": "TwblIOn-woM",
+        "t": "25/04/18 성신양회, 엑스페릭스, 핑거스토리, 대진첨단소재 매매일지",
+        "v": 76
+      },
+      "outlier": 4.615384615384616,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        17.5,
+        35,
+        70
+      ],
+      "monthly": 0,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCzO4zVRYhiiL8k5y60daEwg",
+      "name": "C-PRQ trading with \"Run!StoCKS!\"presented by ARETE",
+      "url": "https://www.youtube.com/channel/UCzO4zVRYhiiL8k5y60daEwg",
+      "subs": 134,
+      "band": "0~1천",
+      "median": 24,
+      "mean": 27.5,
+      "over10k": 0,
+      "best": {
+        "id": "t5KqgXkGua4",
+        "t": "#한화 #인텔리안테크",
+        "v": 98
+      },
+      "outlier": 3.9092159559834934,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        24,
+        48,
+        96
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCE28blbFJk2S9nd7wbi_lMw",
+      "name": "불도저의 트레이딩룸",
+      "url": "https://www.youtube.com/channel/UCE28blbFJk2S9nd7wbi_lMw",
+      "subs": 122,
+      "band": "0~1천",
+      "median": 30,
+      "mean": 52.54545454545455,
+      "over10k": 0,
+      "best": {
+        "id": "gYyczCFHMwU",
+        "t": "졸업지표 교육영상 9편. 신규지표 불도저MACD 활용법.",
+        "v": 140
+      },
+      "outlier": 3.1963470319634704,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        30,
+        60,
+        120
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCXf6mKbHWUhpbn_C6bTlYAA",
+      "name": "실시간정보 데일리주식",
+      "url": "https://www.youtube.com/channel/UCXf6mKbHWUhpbn_C6bTlYAA",
+      "subs": 67,
+      "band": "0~1천",
+      "median": 31,
+      "mean": 77.51724137931035,
+      "over10k": 0,
+      "best": {
+        "id": "qO1lfRlADwY",
+        "t": "8월4주 수익을 안겨줄 추천종목은? 멜파스,한솔제지 / 지수반등은언제할까? 대형주의 흐름을 주목하라! 삼성전자, 하이닉스",
+        "v": 986
+      },
+      "outlier": 21.876386687797147,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        31,
+        62,
+        124
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UCOBQOAXRMDmMhLqcSnpY1Yg",
+      "name": "고니의주식스쿨",
+      "url": "https://www.youtube.com/channel/UCOBQOAXRMDmMhLqcSnpY1Yg",
+      "subs": 58,
+      "band": "0~1천",
+      "median": 77,
+      "mean": 153.25,
+      "over10k": 0,
+      "best": {
+        "id": "ZNn0tNi_JjM",
+        "t": "코오롱모빌리티그룹 완벽분석",
+        "v": 654
+      },
+      "outlier": 8.003496503496503,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        77,
+        154,
+        308
+      ],
+      "monthly": 0,
+      "longN": 8,
+      "newcomer": false
+    },
+    {
+      "group": "하승훈 주식투자 유사 (국내 주식 강의)",
+      "gkey": "ha",
+      "id": "UC9Oa9DahWI8CQsYZ68Yg11A",
+      "name": "주식불개미 - 특징주 급등주 포착",
+      "url": "https://www.youtube.com/channel/UC9Oa9DahWI8CQsYZ68Yg11A",
+      "subs": 37,
+      "band": "0~1천",
+      "median": 158,
+      "mean": 167,
+      "over10k": 0,
+      "best": {
+        "id": "fSMK_D82nxg",
+        "t": "[주식]🔥내일 미친급등 시작될 BEST 3 특징주🔥놓치면 후회한다! [8/26 불개미 특징주] #급등주 #주식추천 #급등주추천",
+        "v": 211
+      },
+      "outlier": 1.3525641025641026,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        158,
+        316,
+        632
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -28774,12 +30286,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.007202881152460984
+        "pct": 0.006764374295377677
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.004801920768307323
+        "pct": 0.004509582863585118
       },
       {
         "t": 5000000,
@@ -28815,38 +30327,38 @@
     "monthly": [
       {
         "t": 500000,
-        "n": 27,
-        "pct": 0.04361873990306947
+        "n": 28,
+        "pct": 0.041604754829123326
       },
       {
         "t": 1000000,
         "n": 18,
-        "pct": 0.029079159935379646
+        "pct": 0.02674591381872214
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.008077544426494346
+        "pct": 0.007429420505200594
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.006462035541195477
+        "pct": 0.005943536404160475
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.0016155088852988692
+        "pct": 0.0014858841010401188
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.0016155088852988692
+        "pct": 0.0014858841010401188
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.0016155088852988692
+        "pct": 0.0014858841010401188
       },
       {
         "t": 100000000,
@@ -28855,15 +30367,15 @@
       }
     ],
     "totals": {
-      "perKnown": 833,
-      "monthlyKnown": 619,
-      "all": 836
+      "perKnown": 887,
+      "monthlyKnown": 673,
+      "all": 890
     },
     "percentiles": {
       "perVideo": [
         {
           "top": 1,
-          "min": 354000
+          "min": 382000
         },
         {
           "top": 5,
@@ -28875,7 +30387,7 @@
         },
         {
           "top": 20,
-          "min": 3600
+          "min": 3500
         }
       ],
       "monthly": [
@@ -28885,15 +30397,15 @@
         },
         {
           "top": 5,
-          "min": 444613
+          "min": 440000
         },
         {
           "top": 10,
-          "min": 152000
+          "min": 122000
         },
         {
           "top": 20,
-          "min": 21000
+          "min": 20000
         }
       ]
     }
@@ -28901,12 +30413,12 @@
   "unverified": [
     {
       "name": "하승훈 주식투자",
-      "note": "검색에서 같은 이름의 공식 채널을 확인하지 못했습니다(하승훈 주식TV는 구독자 126명으로 동일 채널 여부 불명). 유사 그룹은 국내 주식 강의 키워드로 대신 진행"
+      "note": "기존 기준 채널 ID UC7YLvjJf3lDJUQ-TsbWyBjg는 운영자 공식 사이트의 YouTube 링크와 일치. 2026-12-05 YouTube Videos 탭이 채널 삭제 안내를 표시해 기존 참조만 보존하고 현재 통계는 미확인으로 유지함."
     }
   ],
   "target": {
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외. 2026-12-05 하승훈 추가분: 국내 주식 차트·매매 교육과 실전 시황 중심. 공개 구독자 10만 이하, Videos 최신순 첫 페이지 181초 이상 영상 2편 이상, 30일 경계 Watch 게시일 확인. About 개설 90일 이내가 우선이며 집단별 월 추정 내림차순. Shorts 표본은 별도 수집하고 롱폼 지표에서 제외."
 }
