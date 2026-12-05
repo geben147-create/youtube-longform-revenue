@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-05T00:41:51.362Z",
+  "asOf": "2026-12-05T04:49:12.326Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -30254,6 +30254,1406 @@
       "monthly": 0,
       "longN": 5,
       "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCyKPhYf6NbGgZM0SpNNFLkQ",
+      "name": "経済ものがたり",
+      "url": "https://www.youtube.com/channel/UCyKPhYf6NbGgZM0SpNNFLkQ",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 152,
+      "mean": 211,
+      "over10k": 0,
+      "best": {
+        "id": "GJCnKKa-FZ4",
+        "t": "日本のバブル崩壊｜土地も株も、なぜ下落が長引いたのか？5歳でもわかる経済の話",
+        "v": 486
+      },
+      "outlier": 2.751592356687898,
+      "outlierConf": "LOW",
+      "n30": 9,
+      "perVideo": [
+        152,
+        304,
+        608
+      ],
+      "monthly": 2736,
+      "longN": 9,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC8MT4GlNXXxOYpsjj6eEq0w",
+      "name": "おかね昔ばなし",
+      "url": "https://www.youtube.com/channel/UC8MT4GlNXXxOYpsjj6eEq0w",
+      "subs": 22,
+      "band": "0~1천",
+      "median": 93,
+      "mean": 139,
+      "over10k": 0,
+      "best": {
+        "id": "9lwMA7ZBefg",
+        "t": "北海道拓殖銀行、最後の頭取はなぜ刑務所へ？",
+        "v": 280
+      },
+      "outlier": 2.4242424242424243,
+      "outlierConf": "LOW",
+      "n30": 7,
+      "perVideo": [
+        93,
+        186,
+        372
+      ],
+      "monthly": 1302,
+      "longN": 7,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCAXrDrJJQ0Zb5zHq_TsmWmw",
+      "name": "黒にゃんこ先生 | お得な経済ニュース",
+      "url": "https://www.youtube.com/channel/UCAXrDrJJQ0Zb5zHq_TsmWmw",
+      "subs": 433,
+      "band": "0~1천",
+      "median": 70,
+      "mean": 174.65217391304347,
+      "over10k": 0,
+      "best": {
+        "id": "nJC7uh4q2Lo",
+        "t": "ゆうちょ金利 通常貯金0 5パーセント 利息早見表",
+        "v": 876
+      },
+      "outlier": 6.135625596943648,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        70,
+        140,
+        280
+      ],
+      "monthly": 560,
+      "longN": 23,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCe4LJ7xdD5MkPfRD8ZtWezg",
+      "name": "5分でわかるお金と経済のしくみ",
+      "url": "https://www.youtube.com/channel/UCe4LJ7xdD5MkPfRD8ZtWezg",
+      "subs": 11,
+      "band": "0~1천",
+      "median": 55.5,
+      "mean": 105.25,
+      "over10k": 0,
+      "best": {
+        "id": "zYC4VFHEkyQ",
+        "t": "【物価のしくみ】なぜ、同じ1万円で買えるものが減るの？｜インフレとお金の買う力",
+        "v": 420
+      },
+      "outlier": 4.984177215189874,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        55.5,
+        111,
+        222
+      ],
+      "monthly": 555,
+      "longN": 16,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCNVzSsHvYQ2aNXTXAQ85W2g",
+      "name": "Econovella",
+      "url": "https://www.youtube.com/channel/UCNVzSsHvYQ2aNXTXAQ85W2g",
+      "subs": 3,
+      "band": "0~1천",
+      "median": 26.5,
+      "mean": 27,
+      "over10k": 0,
+      "best": {
+        "id": "yyvBMumx3n4",
+        "t": "How Iceland's 3 Biggest Banks Collapsed",
+        "v": 49
+      },
+      "outlier": 2.168141592920354,
+      "outlierConf": "LOW",
+      "n30": 6,
+      "perVideo": [
+        26.5,
+        53,
+        106
+      ],
+      "monthly": 318,
+      "longN": 6,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCk4CJVUlPivVZbKjpRoYC0w",
+      "name": "EconoWithEco",
+      "url": "https://www.youtube.com/channel/UCk4CJVUlPivVZbKjpRoYC0w",
+      "subs": 15,
+      "band": "0~1천",
+      "median": 142,
+      "mean": 142,
+      "over10k": 0,
+      "best": {
+        "id": "PeYA-SbEB6c",
+        "t": "Why Some Currencies Are Worth More Than Others#economics #money #inflation #currency",
+        "v": 274
+      },
+      "outlier": 27.4,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        142,
+        284,
+        568
+      ],
+      "monthly": 284,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCuSASItZgVoE6D25B2uP0Dg",
+      "name": "The Economy Loop",
+      "url": "https://www.youtube.com/channel/UCuSASItZgVoE6D25B2uP0Dg",
+      "subs": 6,
+      "band": "0~1천",
+      "median": 28,
+      "mean": 49,
+      "over10k": 0,
+      "best": {
+        "id": "tVb1W-dSHWY",
+        "t": "How Banks Create Money Out of Nothing (Explained Simply)",
+        "v": 184
+      },
+      "outlier": 6.1923076923076925,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        28,
+        56,
+        112
+      ],
+      "monthly": 224,
+      "longN": 8,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCbB6Xic2w0VNK7p4Rfdvm1w",
+      "name": "Daily Animated News",
+      "url": "https://www.youtube.com/channel/UCbB6Xic2w0VNK7p4Rfdvm1w",
+      "subs": 22,
+      "band": "0~1천",
+      "median": 34,
+      "mean": 37.666666666666664,
+      "over10k": 0,
+      "best": {
+        "id": "GJtrqHWUFeA",
+        "t": "Why A.I. Stocks Crashed: Nasdaq's Worst Day Since 2025 | News Nov 6, 2026",
+        "v": 51
+      },
+      "outlier": 1.6451612903225807,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        34,
+        68,
+        136
+      ],
+      "monthly": 136,
+      "longN": 3,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCdOK323Qg9Wvd9mARTu6Utg",
+      "name": "Stick Figure Economy",
+      "url": "https://www.youtube.com/channel/UCdOK323Qg9Wvd9mARTu6Utg",
+      "subs": 2,
+      "band": "0~1천",
+      "median": 5,
+      "mean": 35.714285714285715,
+      "over10k": 0,
+      "best": {
+        "id": "4pY0lDCxnzE",
+        "t": "Why Prices Are Rising Again (And What the Fed Is Doing About It)",
+        "v": 140
+      },
+      "outlier": 7.636363636363637,
+      "outlierConf": "LOW",
+      "n30": 7,
+      "perVideo": [
+        5,
+        10,
+        20
+      ],
+      "monthly": 70,
+      "longN": 7,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCOwu0ZYvnF2E8e_V0wS4NRw",
+      "name": "経済のたねあかし",
+      "url": "https://www.youtube.com/channel/UCOwu0ZYvnF2E8e_V0wS4NRw",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 2.5,
+      "mean": 2.642857142857143,
+      "over10k": 0,
+      "best": {
+        "id": "_VTvpgHM3Oc",
+        "t": "赤字なのに、なぜ813億ドル分も売れた？アンソロピック上場のたねあかし",
+        "v": 7
+      },
+      "outlier": 3.0333333333333337,
+      "outlierConf": "LOW",
+      "n30": 14,
+      "perVideo": [
+        2.5,
+        5,
+        10
+      ],
+      "monthly": 70,
+      "longN": 14,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCKvT81qky2O2Z34ol70Jo3Q",
+      "name": "EGI Finance Korea",
+      "url": "https://www.youtube.com/channel/UCKvT81qky2O2Z34ol70Jo3Q",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 11,
+      "mean": 11,
+      "over10k": 0,
+      "best": {
+        "id": "xJFr-90TGMM",
+        "t": "2008년 금융위기, 리먼 브라더스는 왜 무너졌을까?",
+        "v": 22
+      },
+      "outlier": null,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        11,
+        22,
+        44
+      ],
+      "monthly": 44,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCxqFOSPFqLZQWMLiMqHORig",
+      "name": "経済、わからん。",
+      "url": "https://www.youtube.com/channel/UCxqFOSPFqLZQWMLiMqHORig",
+      "subs": 7,
+      "band": "0~1천",
+      "median": 6,
+      "mean": 36.666666666666664,
+      "over10k": 0,
+      "best": {
+        "id": "LKZtLqTep9o",
+        "t": "日本人の4人に1人の個人情報が漏れたかも。次はあなた？",
+        "v": 102
+      },
+      "outlier": 25.5,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        6,
+        12,
+        24
+      ],
+      "monthly": 36,
+      "longN": 3,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCFmfTiFKO4tEXrdSrJvsQ0w",
+      "name": "Real Economics",
+      "url": "https://www.youtube.com/channel/UCFmfTiFKO4tEXrdSrJvsQ0w",
+      "subs": 6,
+      "band": "0~1천",
+      "median": 15.5,
+      "mean": 32,
+      "over10k": 0,
+      "best": {
+        "id": "RCO5GsrNbRQ",
+        "t": "AI Has a Landlord — Here's Who's Getting Rich",
+        "v": 109
+      },
+      "outlier": 4.649289099526067,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        15.5,
+        31,
+        62
+      ],
+      "monthly": 31,
+      "longN": 10,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCmPo4-VYeeQKsNSuT5D5Lcg",
+      "name": "Economy In Sticks",
+      "url": "https://www.youtube.com/channel/UCmPo4-VYeeQKsNSuT5D5Lcg",
+      "subs": 4,
+      "band": "0~1천",
+      "median": 6,
+      "mean": 6,
+      "over10k": 0,
+      "best": {
+        "id": "5Kot7vV6IPc",
+        "t": "Why Economists Think Your Christmas Gifts Are a Waste",
+        "v": 9
+      },
+      "outlier": 3,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        6,
+        12,
+        24
+      ],
+      "monthly": 24,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCMWZzXNnSRtuqZ-7eC8XAuQ",
+      "name": "クレヨンでわかる社会とお金",
+      "url": "https://www.youtube.com/channel/UCMWZzXNnSRtuqZ-7eC8XAuQ",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 2,
+      "mean": 2,
+      "over10k": 0,
+      "best": {
+        "id": "jJWNkTWBk9g",
+        "t": "トヨタは4回つぶれかけた｜織機の会社から世界一の自動車メーカーへ",
+        "v": 3
+      },
+      "outlier": 3,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        2,
+        4,
+        8
+      ],
+      "monthly": 8,
+      "longN": 2,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCLsdNqXOEiug96ime_JPUEg",
+      "name": "숫자 너머",
+      "url": "https://www.youtube.com/channel/UCLsdNqXOEiug96ime_JPUEg",
+      "subs": 975,
+      "band": "0~1천",
+      "median": 7300,
+      "mean": 76172.16666666667,
+      "over10k": 2,
+      "best": {
+        "id": "FUufbMYdN3M",
+        "t": "형의 장례식에도 가지 않았다… 롯데 신격호와 농심 신춘호의 40년 갈등",
+        "v": 360000
+      },
+      "outlier": 18.55039007348016,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        7300,
+        14600,
+        29200
+      ],
+      "monthly": 0,
+      "longN": 6,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UClXecs3jVA48oXkkw1ZDTsA",
+      "name": "경제의 반전",
+      "url": "https://www.youtube.com/channel/UClXecs3jVA48oXkkw1ZDTsA",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 1000,
+      "mean": 1250.3333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "4kjA1f7INYQ",
+        "t": "하루 300잔 팔아도 월 70만 원… 퇴직금 1억 8천만 원 날린 50대의 현실",
+        "v": 2600
+      },
+      "outlier": 4.5178105994787146,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1000,
+        2000,
+        4000
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCe7ZpjqRMtT-VNyLZF2VZBQ",
+      "name": "Bright Macro",
+      "url": "https://www.youtube.com/channel/UCe7ZpjqRMtT-VNyLZF2VZBQ",
+      "subs": 23,
+      "band": "0~1천",
+      "median": 55,
+      "mean": 133.2,
+      "over10k": 0,
+      "best": {
+        "id": "aOM7rVdCDKk",
+        "t": "The Trade That Broke a Whole Country's Bank",
+        "v": 861
+      },
+      "outlier": 7.964593301435407,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        55,
+        110,
+        220
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCwOHXaq2QedYSF438bvGl2A",
+      "name": "はじめよう経済学",
+      "url": "https://www.youtube.com/channel/UCwOHXaq2QedYSF438bvGl2A",
+      "subs": 43300,
+      "band": "3만~10만",
+      "median": 22500,
+      "mean": 24803.333333333332,
+      "over10k": 25,
+      "best": {
+        "id": "_W1uTz1usIs",
+        "t": "はじめよう経済学＋(Plus)「第６講 AD-AS分析(1)」② 労働市場",
+        "v": 57000
+      },
+      "outlier": 2.4057633532236937,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        22500,
+        45000,
+        90000
+      ],
+      "monthly": 90000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCnk2d0LgBg4Ngm_TY1XSYJw",
+      "name": "アニメで世界経済",
+      "url": "https://www.youtube.com/channel/UCnk2d0LgBg4Ngm_TY1XSYJw",
+      "subs": 37800,
+      "band": "3만~10만",
+      "median": 23000,
+      "mean": 94706.66666666667,
+      "over10k": 24,
+      "best": {
+        "id": "EaWMHqhMfAE",
+        "t": "反米同盟は幻想だった。中国とロシアがイランを見捨てた理由",
+        "v": 821000
+      },
+      "outlier": 11.785466785466785,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        23000,
+        46000,
+        92000
+      ],
+      "monthly": 46000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UClo7H0Cf1pg4lv7RTWPwnaA",
+      "name": "경제나침반(economic compass)",
+      "url": "https://www.youtube.com/channel/UClo7H0Cf1pg4lv7RTWPwnaA",
+      "subs": 17600,
+      "band": "1만~3만",
+      "median": 58,
+      "mean": 133.53333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "4My-79V4l28",
+        "t": "진짜 고수들은 이렇게 투자 합니다! l 경제나침반",
+        "v": 1700
+      },
+      "outlier": 21.37901127493495,
+      "outlierConf": "OK",
+      "n30": 9,
+      "perVideo": [
+        58,
+        116,
+        232
+      ],
+      "monthly": 1044,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCULt7RWhrj1plkOTZ4ZoGlg",
+      "name": "경제 핫 이슈",
+      "url": "https://www.youtube.com/channel/UCULt7RWhrj1plkOTZ4ZoGlg",
+      "subs": 3790,
+      "band": "1천~1만",
+      "median": 119.5,
+      "mean": 375.76666666666665,
+      "over10k": 0,
+      "best": {
+        "id": "YfdaBL1IfA0",
+        "t": "인도네시아가 떠난 후, 필리핀이 KF-21을 선택하다",
+        "v": 3200
+      },
+      "outlier": 11.495107147281061,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        119.5,
+        239,
+        478
+      ],
+      "monthly": 239,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCVV9_4_KfkjPnfI3VD9xr_w",
+      "name": "経済ニュース 深読み",
+      "url": "https://www.youtube.com/channel/UCVV9_4_KfkjPnfI3VD9xr_w",
+      "subs": 77,
+      "band": "0~1천",
+      "median": 21,
+      "mean": 86.4,
+      "over10k": 0,
+      "best": {
+        "id": "cuv0rLaeFe8",
+        "t": "AIの脅威がついに日本に。なぜ今、日本ばかりが狙われるのか",
+        "v": 1100
+      },
+      "outlier": 21.380697050938338,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        21,
+        42,
+        84
+      ],
+      "monthly": 168,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC2LkKVMHIb9a9He2ll8hFyA",
+      "name": "머니호기심",
+      "url": "https://www.youtube.com/channel/UC2LkKVMHIb9a9He2ll8hFyA",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 16.5,
+      "mean": 42.833333333333336,
+      "over10k": 0,
+      "best": {
+        "id": "iXR8PSCLhOQ",
+        "t": "130년 된 한국 최고(最古) 기업이 무너지던 날, 끝까지 쥐고 있던 기계의 정체",
+        "v": 271
+      },
+      "outlier": 12.267489711934157,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        16.5,
+        33,
+        66
+      ],
+      "monthly": 165,
+      "longN": 12,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCusadLg1mbc-wMzlF6u9c8w",
+      "name": "Stick Figure Economics",
+      "url": "https://www.youtube.com/channel/UCusadLg1mbc-wMzlF6u9c8w",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 13,
+      "mean": 13,
+      "over10k": 0,
+      "best": {
+        "id": "M797y96QqTY",
+        "t": "POV: Your Life at Every Income Level in America ($0 to $100K)",
+        "v": 19
+      },
+      "outlier": 1.7272727272727273,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        13,
+        26,
+        52
+      ],
+      "monthly": 26,
+      "longN": 4,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCNWAKY1SCCJrsxrvN37IVDg",
+      "name": "【リアルなアメリカ】モニカちゃんねる　わかりやすく発信中",
+      "url": "https://www.youtube.com/channel/UCNWAKY1SCCJrsxrvN37IVDg",
+      "subs": 61700,
+      "band": "3만~10만",
+      "median": 40500,
+      "mean": 40533.333333333336,
+      "over10k": 30,
+      "best": {
+        "id": "v45dYLKBfsg",
+        "t": "【ここまで続く？過去最高レベル】　CEO辞任が続いています",
+        "v": 82000
+      },
+      "outlier": 2.09700176366843,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        40500,
+        81000,
+        162000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCaitNQ3t6w2ILKh8t0TGdtg",
+      "name": "スッキリ経済学",
+      "url": "https://www.youtube.com/channel/UCaitNQ3t6w2ILKh8t0TGdtg",
+      "subs": 74300,
+      "band": "3만~10만",
+      "median": 6900,
+      "mean": 12880,
+      "over10k": 8,
+      "best": {
+        "id": "r6lnQzc_N3Q",
+        "t": "スッキリ解説、中国を滅ぼした最大の過ち。“あの政策”が引いた崩壊の引き金",
+        "v": 112000
+      },
+      "outlier": 11.83673469387755,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        6900,
+        13800,
+        27600
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCRGL0QVKgM9KVkJBwBxeYyg",
+      "name": "マクロ経済研究所",
+      "url": "https://www.youtube.com/channel/UCRGL0QVKgM9KVkJBwBxeYyg",
+      "subs": 957,
+      "band": "0~1천",
+      "median": 975,
+      "mean": 1271.0666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "Hgn2kqzBZVY",
+        "t": "ジム・ロジャーズが指摘する円安の真実と、これからの世界経済・投資戦略",
+        "v": 8500
+      },
+      "outlier": 8.318709503239742,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        975,
+        1950,
+        3900
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCxsYYM5kxiFM6k1037hz4BA",
+      "name": "朝の10分 経済ニュース",
+      "url": "https://www.youtube.com/channel/UCxsYYM5kxiFM6k1037hz4BA",
+      "subs": 1470,
+      "band": "1천~1만",
+      "median": 959.5,
+      "mean": 1443.6666666666667,
+      "over10k": 1,
+      "best": {
+        "id": "1OEsNFnihPY",
+        "t": "【4/28】ヘッジファンドがテック株大量売却｜市場の裏で何が？経済ニュース5選",
+        "v": 12000
+      },
+      "outlier": 11.114659853082083,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        959.5,
+        1919,
+        3838
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCMIysYQUvpmOXO7pMN4yhJQ",
+      "name": "The Money Mechanic",
+      "url": "https://www.youtube.com/channel/UCMIysYQUvpmOXO7pMN4yhJQ",
+      "subs": 908,
+      "band": "0~1천",
+      "median": 915.5,
+      "mean": 1471.9,
+      "over10k": 0,
+      "best": {
+        "id": "kw7OmkStgWY",
+        "t": "\"정부가 당신의 돈을 잠급니다\" CBDC (디지털화폐) 감시감옥의 충격적 실체\"",
+        "v": 6800
+      },
+      "outlier": 5.278796477233183,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        915.5,
+        1831,
+        3662
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC-aPG09ikbmqOdxx-9XYQLg",
+      "name": "ずんだもんの米国経済ニュース",
+      "url": "https://www.youtube.com/channel/UC-aPG09ikbmqOdxx-9XYQLg",
+      "subs": 2640,
+      "band": "1천~1만",
+      "median": 537,
+      "mean": 992.5333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "94x_W2tL0O8",
+        "t": "【米の解雇20%減】AI人材に1億ドル 仕事の入口は狭い",
+        "v": 4500
+      },
+      "outlier": 5.163000474758665,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        537,
+        1074,
+        2148
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC8P47B54Kz08j2kPjO3ew8g",
+      "name": "돈의 흐름",
+      "url": "https://www.youtube.com/channel/UC8P47B54Kz08j2kPjO3ew8g",
+      "subs": 419,
+      "band": "0~1천",
+      "median": 481,
+      "mean": 1698.5882352941176,
+      "over10k": 0,
+      "best": {
+        "id": "evU86Ycl8aA",
+        "t": "제발 ETF 그만 좀 사세요. 은퇴 자금 반토막 나고 땅을 치며 후회하기 싫으면 당장 '이것' 확인하세요.",
+        "v": 9800
+      },
+      "outlier": 8.219752568672678,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        481,
+        962,
+        1924
+      ],
+      "monthly": 0,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCjeUdiZ9eCRXaJN6v5Lnjqg",
+      "name": "경제원리",
+      "url": "https://www.youtube.com/channel/UCjeUdiZ9eCRXaJN6v5Lnjqg",
+      "subs": 16,
+      "band": "0~1천",
+      "median": 469,
+      "mean": 523.2857142857143,
+      "over10k": 0,
+      "best": {
+        "id": "mlVW59Wyysw",
+        "t": "한일경제공동체되면 일어나는일",
+        "v": 1300
+      },
+      "outlier": 3.300888700804063,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        469,
+        938,
+        1876
+      ],
+      "monthly": 0,
+      "longN": 7,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCxoniYidvSgC_4HZjyBm-yg",
+      "name": "Nanaのアメリカ経済日記",
+      "url": "https://www.youtube.com/channel/UCxoniYidvSgC_4HZjyBm-yg",
+      "subs": 24,
+      "band": "0~1천",
+      "median": 401.5,
+      "mean": 401.5,
+      "over10k": 0,
+      "best": {
+        "id": "sjvHbk9ds8Y",
+        "t": "ドル暴落で世界の資産バブル再来!? 2025年アメリカ経済の裏側を“図で”読み解く",
+        "v": 562
+      },
+      "outlier": 2.33195020746888,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        401.5,
+        803,
+        1606
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCwUmXwTgbe6ElLvFzX5UTPg",
+      "name": "팝콘 경제학",
+      "url": "https://www.youtube.com/channel/UCwUmXwTgbe6ElLvFzX5UTPg",
+      "subs": 1790,
+      "band": "1천~1만",
+      "median": 325,
+      "mean": 4272.862068965517,
+      "over10k": 3,
+      "best": {
+        "id": "pmzKucOXH3k",
+        "t": "\"미국도 포기한 이란 미사일 132발, 한국 '천궁-2'가 사막에서 다 막아냈다!\" 전 세계 경악한 K-방산 10조 잭팟의 진실",
+        "v": 61000
+      },
+      "outlier": 27.148602037734648,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        325,
+        650,
+        1300
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC6kILSFad4qYSFA2807QP7w",
+      "name": "経済解説チャンネル",
+      "url": "https://www.youtube.com/channel/UC6kILSFad4qYSFA2807QP7w",
+      "subs": 58,
+      "band": "0~1천",
+      "median": 320.5,
+      "mean": 320.5,
+      "over10k": 0,
+      "best": {
+        "id": "PAPiBO3MtYs",
+        "t": "【前編】メディアで語られない日本が“財政破綻しない”理由",
+        "v": 553
+      },
+      "outlier": 6.284090909090909,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        320.5,
+        641,
+        1282
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCpTChcleugh5AM57jLJPXCg",
+      "name": "アニメ経済バフェット君",
+      "url": "https://www.youtube.com/channel/UCpTChcleugh5AM57jLJPXCg",
+      "subs": 671,
+      "band": "0~1천",
+      "median": 314.5,
+      "mean": 776.4,
+      "over10k": 0,
+      "best": {
+        "id": "s3RPZnsFdTM",
+        "t": "ナフサ不足で政府も現場も混乱している今 ホルムズ封鎖でも民間企業がすでに動かしていた日本の切り札を全部見せる",
+        "v": 4200
+      },
+      "outlier": 6.379635449402891,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        314.5,
+        629,
+        1258
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC-itBmPtsnFAxjMpu89mxAg",
+      "name": "경제학 부시기",
+      "url": "https://www.youtube.com/channel/UC-itBmPtsnFAxjMpu89mxAg",
+      "subs": 214,
+      "band": "0~1천",
+      "median": 296,
+      "mean": 563.7,
+      "over10k": 0,
+      "best": {
+        "id": "UVIVOAZHquA",
+        "t": "부동산에 미친 나라의 최후: 캐나다가 20년 만에 '선진국 탈락' 위기에 처한 진짜 내막",
+        "v": 3300
+      },
+      "outlier": 7.031077804716773,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        296,
+        592,
+        1184
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCvf6pRKllHiDWz0SOD757tQ",
+      "name": "경제의 이유",
+      "url": "https://www.youtube.com/channel/UCvf6pRKllHiDWz0SOD757tQ",
+      "subs": 2660,
+      "band": "1천~1만",
+      "median": 275.5,
+      "mean": 8867,
+      "over10k": 5,
+      "best": {
+        "id": "ggoP-g60Ijg",
+        "t": "만약 오늘 밤 한반도 전쟁이 터진다면? 대한민국 민간인 실전 생존 시나리오 칠십두 시간 행동요령과 지금 당장 준비해야 할 품절 예고템",
+        "v": 94000
+      },
+      "outlier": 17.210821578708384,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        275.5,
+        551,
+        1102
+      ],
+      "monthly": 0,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC5G4BiR4LE8OPtTGteL4fbQ",
+      "name": "経済時事",
+      "url": "https://www.youtube.com/channel/UC5G4BiR4LE8OPtTGteL4fbQ",
+      "subs": 47,
+      "band": "0~1천",
+      "median": 230.5,
+      "mean": 393.26666666666665,
+      "over10k": 0,
+      "best": {
+        "id": "z0-rF3gUOuw",
+        "t": "【警告】米9.2万人の雇用が消えた！NISAに来る本当の影響とは",
+        "v": 2000
+      },
+      "outlier": 5.919575423555827,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        230.5,
+        461,
+        922
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCcKuZQf7O1HaIGOYpmeLMtw",
+      "name": "늘보의시선 - 시사경제 팟캐스트",
+      "url": "https://www.youtube.com/channel/UCcKuZQf7O1HaIGOYpmeLMtw",
+      "subs": 81,
+      "band": "0~1천",
+      "median": 191,
+      "mean": 850.4444444444445,
+      "over10k": 0,
+      "best": {
+        "id": "KoKXKjRSJIs",
+        "t": "한일경제공동체 하자고? 불가능한 이유",
+        "v": 3400
+      },
+      "outlier": 6.393982134461683,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        191,
+        382,
+        764
+      ],
+      "monthly": 0,
+      "longN": 9,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCCB6BoKzB28seLuWbkcr4tg",
+      "name": "경제 쉽게 말해줘",
+      "url": "https://www.youtube.com/channel/UCCB6BoKzB28seLuWbkcr4tg",
+      "subs": 67,
+      "band": "0~1천",
+      "median": 164,
+      "mean": 385.1818181818182,
+      "over10k": 0,
+      "best": {
+        "id": "1waFsoYhMsY",
+        "t": "중국의 14시간 침묵, 이란이 무너지면 중국 경제는 멈춘다",
+        "v": 1900
+      },
+      "outlier": 8.130081300813009,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        164,
+        328,
+        656
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC0fFi6H3-CEla0F6boF0kaw",
+      "name": "面白い経済学",
+      "url": "https://www.youtube.com/channel/UC0fFi6H3-CEla0F6boF0kaw",
+      "subs": 226,
+      "band": "0~1천",
+      "median": 159,
+      "mean": 1633.4,
+      "over10k": 1,
+      "best": {
+        "id": "utv_L6mW9pU",
+        "t": "「もはや香港は死んだのか？」…中国が香港経済を「完全に殺す」衝撃の方法。アジアの真珠、最後の終焉",
+        "v": 18000
+      },
+      "outlier": 23.316062176165804,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        159,
+        318,
+        636
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCpK7Nqnv542g_mhJXaBc8pA",
+      "name": "経済ニュース解説チャンネル",
+      "url": "https://www.youtube.com/channel/UCpK7Nqnv542g_mhJXaBc8pA",
+      "subs": 1220,
+      "band": "1천~1만",
+      "median": 156,
+      "mean": 630.7333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "r23TCsqdB10",
+        "t": "パート１【永久保存版】まだ誰も気づいてない株高・円安・金利高の狂気を元三菱UFJが完全解説。朝倉慶『株はもう下がらない』を1ミリの妥協なく徹底検証し、大化け株の未来を100%見抜く。",
+        "v": 9100
+      },
+      "outlier": 26.868254937894523,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        156,
+        312,
+        624
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCyR_UXOlflhzXhkJCsOxXyQ",
+      "name": "어쩌다경제",
+      "url": "https://www.youtube.com/channel/UCyR_UXOlflhzXhkJCsOxXyQ",
+      "subs": 26,
+      "band": "0~1천",
+      "median": 127,
+      "mean": 183.72727272727272,
+      "over10k": 0,
+      "best": {
+        "id": "_DpUXFsMeeA",
+        "t": "'공매도 금지'가 대체 뭐길래... 선진국행을 막아선 진짜 이유",
+        "v": 627
+      },
+      "outlier": 4.497847919655667,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        127,
+        254,
+        508
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCuurS0zUkINLYGKN38uXggg",
+      "name": "경제파트너",
+      "url": "https://www.youtube.com/channel/UCuurS0zUkINLYGKN38uXggg",
+      "subs": 59,
+      "band": "0~1천",
+      "median": 90,
+      "mean": 227.48,
+      "over10k": 0,
+      "best": {
+        "id": "BMWyAeO6pdg",
+        "t": "편의점 사장님 필수시청 \"하루 3개씩 사라진다\" 편의점 폐업 러시의 충격적인 진실 | 퀵커머스가 바꾼 골목상권",
+        "v": 1300
+      },
+      "outlier": 7.111921586505585,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        90,
+        180,
+        360
+      ],
+      "monthly": 0,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCpyy8mGhYmCj4yrgjHymcrw",
+      "name": "EconomicsIllustrated",
+      "url": "https://www.youtube.com/channel/UCpyy8mGhYmCj4yrgjHymcrw",
+      "subs": 27,
+      "band": "0~1천",
+      "median": 80,
+      "mean": 159.3684210526316,
+      "over10k": 0,
+      "best": {
+        "id": "c5yUmAvVhho",
+        "t": "Net Worth By Age: Are You Actually Behind? (The Real Numbers)",
+        "v": 1500
+      },
+      "outlier": 17.670157068062828,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        80,
+        160,
+        320
+      ],
+      "monthly": 0,
+      "longN": 19,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UCkf4ANgzr0wvhOIdRAV-SOg",
+      "name": "経済チャンネル",
+      "url": "https://www.youtube.com/channel/UCkf4ANgzr0wvhOIdRAV-SOg",
+      "subs": 14,
+      "band": "0~1천",
+      "median": 77,
+      "mean": 177.3125,
+      "over10k": 0,
+      "best": {
+        "id": "QXgAGjr_aio",
+        "t": "【衝撃】日本郵政、ゆうちょ銀行を手放す！これから銀行はどうなるのか？徹底解説金融業界に大激震！知らないと損する最新情報",
+        "v": 1300
+      },
+      "outlier": 12.687052700065061,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        77,
+        154,
+        308
+      ],
+      "monthly": 0,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC45FS6VcouvW8Sm52IaW4mg",
+      "name": "お金の秘密【アニメ】",
+      "url": "https://www.youtube.com/channel/UC45FS6VcouvW8Sm52IaW4mg",
+      "subs": 20,
+      "band": "0~1천",
+      "median": 63,
+      "mean": 60.333333333333336,
+      "over10k": 0,
+      "best": {
+        "id": "Oh9lBjv-8LQ",
+        "t": "【お金の秘密】第1話「100円の秘密」｜なぜ、一生懸命働いても楽にならないのか？",
+        "v": 94
+      },
+      "outlier": 2.160919540229885,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        63,
+        126,
+        252
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "알간지 유사 (경제 뉴스·금융 애니)",
+      "gkey": "alg",
+      "id": "UC9SlOeEAeBz7GV-BsDDXZJQ",
+      "name": "알포인트",
+      "url": "https://www.youtube.com/channel/UC9SlOeEAeBz7GV-BsDDXZJQ",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 60.5,
+      "mean": 162,
+      "over10k": 0,
+      "best": {
+        "id": "PeSAGXNbY3w",
+        "t": "유가 200불시대가 오면 90년대 생활로 돌아간다. 어떻게 살까? 얘기한다.               유가 200달러, 오일쇼크, 경제위기, 인플레이션, 스태그플레이션",
+        "v": 499
+      },
+      "outlier": 5.274841437632135,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        60.5,
+        121,
+        242
+      ],
+      "monthly": 0,
+      "longN": 6,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -30286,12 +31686,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.006764374295377677
+        "pct": 0.0064034151547491995
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.004509582863585118
+        "pct": 0.004268943436499467
       },
       {
         "t": 5000000,
@@ -30328,37 +31728,37 @@
       {
         "t": 500000,
         "n": 28,
-        "pct": 0.041604754829123326
+        "pct": 0.03872752420470263
       },
       {
         "t": 1000000,
         "n": 18,
-        "pct": 0.02674591381872214
+        "pct": 0.024896265560165973
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.007429420505200594
+        "pct": 0.006915629322268326
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.005943536404160475
+        "pct": 0.005532503457814661
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.0014858841010401188
+        "pct": 0.0013831258644536654
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.0014858841010401188
+        "pct": 0.0013831258644536654
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.0014858841010401188
+        "pct": 0.0013831258644536654
       },
       {
         "t": 100000000,
@@ -30367,19 +31767,19 @@
       }
     ],
     "totals": {
-      "perKnown": 887,
-      "monthlyKnown": 673,
-      "all": 890
+      "perKnown": 937,
+      "monthlyKnown": 723,
+      "all": 940
     },
     "percentiles": {
       "perVideo": [
         {
           "top": 1,
-          "min": 382000
+          "min": 354000
         },
         {
           "top": 5,
-          "min": 29000
+          "min": 30000
         },
         {
           "top": 10,
@@ -30387,25 +31787,25 @@
         },
         {
           "top": 20,
-          "min": 3500
+          "min": 3200
         }
       ],
       "monthly": [
         {
           "top": 1,
-          "min": 2900000
+          "min": 2124000
         },
         {
           "top": 5,
-          "min": 440000
+          "min": 385000
         },
         {
           "top": 10,
-          "min": 122000
+          "min": 108000
         },
         {
           "top": 20,
-          "min": 20000
+          "min": 15720
         }
       ]
     }
@@ -30420,5 +31820,5 @@
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외. 2026-12-05 하승훈 추가분: 국내 주식 차트·매매 교육과 실전 시황 중심. 공개 구독자 10만 이하, Videos 최신순 첫 페이지 181초 이상 영상 2편 이상, 30일 경계 Watch 게시일 확인. About 개설 90일 이내가 우선이며 집단별 월 추정 내림차순. Shorts 표본은 별도 수집하고 롱폼 지표에서 제외."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외. 2026-12-05 하승훈 추가분: 국내 주식 차트·매매 교육과 실전 시황 중심. 공개 구독자 10만 이하, Videos 최신순 첫 페이지 181초 이상 영상 2편 이상, 30일 경계 Watch 게시일 확인. About 개설 90일 이내가 우선이며 집단별 월 추정 내림차순. Shorts 표본은 별도 수집하고 롱폼 지표에서 제외. 2026-12-05 알간지 추가분: 한·일·영 경제 뉴스 해설·금융 애니메이션 중심. 공개 표시 구독자 10만 이하, Videos 최신순 첫 페이지에서 재생 길이 181초 이상 공개 롱폼 2편 이상, 30일 경계는 Watch 실제 게시일 확인. About 개설 90일 이내 우선 후 집단별 월 추정 내림차순. Shorts 표본은 별도 보관하며 롱폼 수치에 미포함."
 }
