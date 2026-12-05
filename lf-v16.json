@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-05T00:06:32.518Z",
+  "asOf": "2026-12-05T00:21:31.594Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -27174,6 +27174,1574 @@
       "monthly": 0,
       "longN": 3,
       "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCREpTUv_OkNMfSI2qVYFO1A",
+      "name": "주전자 | 미국주식 전해주는 자",
+      "url": "https://www.youtube.com/channel/UCREpTUv_OkNMfSI2qVYFO1A",
+      "subs": 100,
+      "band": "0~1천",
+      "median": 384.5,
+      "mean": 414.25,
+      "over10k": 0,
+      "best": {
+        "id": "OteEsuy4iro",
+        "t": "20년 전 강남 대장 아파트 한 채 값으로 미국주식 TOP 5를 샀다면",
+        "v": 851
+      },
+      "outlier": 3.1674937965260543,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        384.5,
+        769,
+        1538
+      ],
+      "monthly": 2307,
+      "longN": 4,
+      "newcomer": true
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCnVdl3ki5yZWPSYKWmLXfIw",
+      "name": "朝イチ米国株 最新情報　ずんだもん解説",
+      "url": "https://www.youtube.com/channel/UCnVdl3ki5yZWPSYKWmLXfIw",
+      "subs": 21,
+      "band": "0~1천",
+      "median": 104,
+      "mean": 138.9090909090909,
+      "over10k": 0,
+      "best": {
+        "id": "PALUOQlWntE",
+        "t": "【米国株ニュース】ウォール街における2つの巨大なバブル崩壊の可能性 2026-11-29",
+        "v": 369
+      },
+      "outlier": 3.183779119930975,
+      "outlierConf": "LOW",
+      "n30": 11,
+      "perVideo": [
+        104,
+        208,
+        416
+      ],
+      "monthly": 2288,
+      "longN": 11,
+      "newcomer": true
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCyW5bzGfSovEw0OLyEWlyyQ",
+      "name": "US Stocks Technical Analysis",
+      "url": "https://www.youtube.com/channel/UCyW5bzGfSovEw0OLyEWlyyQ",
+      "subs": 439,
+      "band": "0~1천",
+      "median": 19.5,
+      "mean": 26.666666666666668,
+      "over10k": 0,
+      "best": {
+        "id": "XPqWbeuHEuA",
+        "t": "Dow Jones Technical Analysis Today |DJIA Forecast, Key Levels & What's Next for the Dow Jones Index?",
+        "v": 76
+      },
+      "outlier": 3.044198895027624,
+      "outlierConf": "OK",
+      "n30": 17,
+      "perVideo": [
+        19.5,
+        39,
+        78
+      ],
+      "monthly": 663,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCN4wvRNTyAQJdXqqIxJHgUQ",
+      "name": "미장 앵커 불리",
+      "url": "https://www.youtube.com/channel/UCN4wvRNTyAQJdXqqIxJHgUQ",
+      "subs": 185,
+      "band": "0~1천",
+      "median": 9,
+      "mean": 183.73333333333332,
+      "over10k": 0,
+      "best": {
+        "id": "MXtp8QiTSyQ",
+        "t": "SOXL -84%, 역대 최악 직전｜공포에 '자산의 1%만' 사는 사람들의 계산법 (바닥에서 샀다면 vs 0원이 됐다면)",
+        "v": 1400
+      },
+      "outlier": 9.873540856031127,
+      "outlierConf": "OK",
+      "n30": 23,
+      "perVideo": [
+        9,
+        18,
+        36
+      ],
+      "monthly": 414,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCNv63KcOmIglABNtjKNeVlA",
+      "name": "미국주식 랩",
+      "url": "https://www.youtube.com/channel/UCNv63KcOmIglABNtjKNeVlA",
+      "subs": 5,
+      "band": "0~1천",
+      "median": 5,
+      "mean": 73.51851851851852,
+      "over10k": 0,
+      "best": {
+        "id": "Jql4POHFjw8",
+        "t": "테슬라가 웨이모를 역전! 자율주행 판도와 우버의 미래",
+        "v": 862
+      },
+      "outlier": 19.95725734639359,
+      "outlierConf": "OK",
+      "n30": 27,
+      "perVideo": [
+        5,
+        10,
+        20
+      ],
+      "monthly": 270,
+      "longN": 27,
+      "newcomer": true
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC-jn_5BNteTejcvG8gSu3Xg",
+      "name": "S&P500最強伝説サブ",
+      "url": "https://www.youtube.com/channel/UC-jn_5BNteTejcvG8gSu3Xg",
+      "subs": 100000,
+      "band": "3만~10만",
+      "median": 132000,
+      "mean": 137500,
+      "over10k": 30,
+      "best": {
+        "id": "f0UoFL4Mfwc",
+        "t": "大幅急落、AI株が下げる、でも売るな！【S&P500, NASDAQ100】",
+        "v": 234000
+      },
+      "outlier": 1.7440246723207402,
+      "outlierConf": "OK",
+      "n30": 17,
+      "perVideo": [
+        132000,
+        264000,
+        528000
+      ],
+      "monthly": 4488000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCrHoJ5oQYxt17EL9BVREgAg",
+      "name": "株式投資でセミリタイアちゃんねる",
+      "url": "https://www.youtube.com/channel/UCrHoJ5oQYxt17EL9BVREgAg",
+      "subs": 58200,
+      "band": "3만~10만",
+      "median": 71500,
+      "mean": 77533.33333333333,
+      "over10k": 30,
+      "best": {
+        "id": "irS3c7DVJ0c",
+        "t": "今は仕込みの時だ！2027年に向けてNASDAQ100とFANG+を買っていこう！",
+        "v": 133000
+      },
+      "outlier": 1.7587779297765616,
+      "outlierConf": "OK",
+      "n30": 8,
+      "perVideo": [
+        71500,
+        143000,
+        286000
+      ],
+      "monthly": 1144000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCr5Y0Tecp-ddDz9Cgm6wp6g",
+      "name": "まなみんの株式投資の学校【投資初心者でも10分で学べる】",
+      "url": "https://www.youtube.com/channel/UCr5Y0Tecp-ddDz9Cgm6wp6g",
+      "subs": 9910,
+      "band": "1천~1만",
+      "median": 18000,
+      "mean": 23333.333333333332,
+      "over10k": 25,
+      "best": {
+        "id": "9zV78pvlDJ4",
+        "t": "S&P500とNASDAQ100は崩れない。プロ投資家が あの日 まで買わない理由【米国株最新】",
+        "v": 118000
+      },
+      "outlier": 5.8797250859106525,
+      "outlierConf": "OK",
+      "n30": 12,
+      "perVideo": [
+        18000,
+        36000,
+        72000
+      ],
+      "monthly": 432000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCQf1BAfy7Xn5AzHQPCeqQag",
+      "name": "오독의 미국주식",
+      "url": "https://www.youtube.com/channel/UCQf1BAfy7Xn5AzHQPCeqQag",
+      "subs": 23500,
+      "band": "1만~3만",
+      "median": 14500,
+      "mean": 14444.444444444445,
+      "over10k": 18,
+      "best": {
+        "id": "BQ5hOv2G5jE",
+        "t": "멘탈 터진분들 꼭 보고 가세요, 패닉에 빠지면 안됩니다",
+        "v": 19000
+      },
+      "outlier": 1.3402489626556018,
+      "outlierConf": "LOW",
+      "n30": 10,
+      "perVideo": [
+        14500,
+        29000,
+        58000
+      ],
+      "monthly": 290000,
+      "longN": 18,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCw2y3T4HjmmVown3WLQ2u7g",
+      "name": "트리마제 미국주식",
+      "url": "https://www.youtube.com/channel/UCw2y3T4HjmmVown3WLQ2u7g",
+      "subs": 22700,
+      "band": "1만~3만",
+      "median": 12000,
+      "mean": 12833.333333333334,
+      "over10k": 19,
+      "best": {
+        "id": "Qtr-ukHls28",
+        "t": "하락만 계속되진 않습니다. 이제 반등을 볼 때입니다",
+        "v": 21000
+      },
+      "outlier": 1.6901408450704225,
+      "outlierConf": "OK",
+      "n30": 11,
+      "perVideo": [
+        12000,
+        24000,
+        48000
+      ],
+      "monthly": 264000,
+      "longN": 21,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCZlqLOZ11nTyLiaJ4NIg5mg",
+      "name": "米国NASDAQと共に  半導体から読むハイテク株投資",
+      "url": "https://www.youtube.com/channel/UCZlqLOZ11nTyLiaJ4NIg5mg",
+      "subs": 3460,
+      "band": "1천~1만",
+      "median": 1050,
+      "mean": 1668.6666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "Mdk--P9Akh4",
+        "t": "【Zテック20】FANG+を超える？AI・半導体・SpaceXまで入る次世代テック投信を徹底分析！",
+        "v": 4900
+      },
+      "outlier": 3.146589902568645,
+      "outlierConf": "OK",
+      "n30": 13,
+      "perVideo": [
+        1050,
+        2100,
+        4200
+      ],
+      "monthly": 27300,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCdWfBSlw0eLaQT7D6L6WWJA",
+      "name": "てんぴ  #テンバガー米国株",
+      "url": "https://www.youtube.com/channel/UCdWfBSlw0eLaQT7D6L6WWJA",
+      "subs": 2130,
+      "band": "1천~1만",
+      "median": 2350,
+      "mean": 2635.4333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "iqQ1pSzPeeM",
+        "t": "【防衛宇宙】売上659%の1位は？米国株テンバガー銘柄5選 | ロケットラボRKLB, オンダスONDS, ファイアフライFLYほか",
+        "v": 7500
+      },
+      "outlier": 3.0392800748990396,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        2350,
+        4700,
+        9400
+      ],
+      "monthly": 23500,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCcMoyenUz2K2Lxci9TrxQ6Q",
+      "name": "ゼロから始める米国株生活",
+      "url": "https://www.youtube.com/channel/UCcMoyenUz2K2Lxci9TrxQ6Q",
+      "subs": 4780,
+      "band": "1천~1만",
+      "median": 401.5,
+      "mean": 489.1,
+      "over10k": 0,
+      "best": {
+        "id": "dURM4MqaIzg",
+        "t": "【1,000万→5,000万】S&P500・FANG+・レバナス最速到達ルートはどれ？過去データでガチ検証したら「圧倒的勝ち組」が判明、1,000万円から5,000万円をめざす爆速最短ルート！",
+        "v": 2200
+      },
+      "outlier": 5.115048504770304,
+      "outlierConf": "OK",
+      "n30": 26,
+      "perVideo": [
+        401.5,
+        803,
+        1606
+      ],
+      "monthly": 20878,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCCF4bp57Vr5cZ2hVL4mPfpQ",
+      "name": "川田重信のありがとうアメリカ株式",
+      "url": "https://www.youtube.com/channel/UCCF4bp57Vr5cZ2hVL4mPfpQ",
+      "subs": 13500,
+      "band": "1만~3만",
+      "median": 1850,
+      "mean": 2466.1666666666665,
+      "over10k": 0,
+      "best": {
+        "id": "_09W2KTVHD8",
+        "t": "①乱調相場峠を超えた？②エヌビディア騒動の意味③！金投資の事実！【アメリカ株】",
+        "v": 5500
+      },
+      "outlier": 2.328977148280645,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        1850,
+        3700,
+        7400
+      ],
+      "monthly": 14800,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC2FwSsuk0PhUDHa-qIDrccw",
+      "name": "30대 가장의 투자 일기",
+      "url": "https://www.youtube.com/channel/UC2FwSsuk0PhUDHa-qIDrccw",
+      "subs": 348,
+      "band": "0~1천",
+      "median": 1117,
+      "mean": 4511,
+      "over10k": 7,
+      "best": {
+        "id": "qPzCOdhJ4wU",
+        "t": "QQQ 100% 몰빵 vs QLD·SCHD 50:50 반반 포트폴리오 10년 백테스트 최종 결과 비교",
+        "v": 18000
+      },
+      "outlier": 4.487203161354655,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        1117,
+        2234,
+        4468
+      ],
+      "monthly": 11170,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCY1OWUncS_e9gTTuv2gjF6Q",
+      "name": "羊の米国株",
+      "url": "https://www.youtube.com/channel/UCY1OWUncS_e9gTTuv2gjF6Q",
+      "subs": 2480,
+      "band": "1천~1만",
+      "median": 1950,
+      "mean": 3120.95,
+      "over10k": 1,
+      "best": {
+        "id": "CB64rZ61cTU",
+        "t": "【SCHD】配当も成長も取れる最強ETF｜S&P500との組み合わせで下落に強いポートフォリオを作る方法",
+        "v": 15000
+      },
+      "outlier": 6.0102490562854545,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        1950,
+        3900,
+        7800
+      ],
+      "monthly": 7800,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCOF1WPlSHSl_zKiQjpzPWeQ",
+      "name": "オールデンの米国株オーディブルチャンネル",
+      "url": "https://www.youtube.com/channel/UCOF1WPlSHSl_zKiQjpzPWeQ",
+      "subs": 3220,
+      "band": "1천~1만",
+      "median": 593,
+      "mean": 892.7666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "BtmMdISrplw",
+        "t": "【LAES／SEALSQ】株価7割暴落の真実。次世代半導体の「モート」は巨大な「希薄化リスク」を乗り越えられるか？",
+        "v": 3100
+      },
+      "outlier": 3.795971794113921,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        593,
+        1186,
+        2372
+      ],
+      "monthly": 4744,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCuXOEBrTrsMZ64KWnC3jEOw",
+      "name": "방구석월가-미국주식 결을 읽다",
+      "url": "https://www.youtube.com/channel/UCuXOEBrTrsMZ64KWnC3jEOw",
+      "subs": 4240,
+      "band": "1천~1만",
+      "median": 1200,
+      "mean": 1966.9285714285713,
+      "over10k": 1,
+      "best": {
+        "id": "0qm2gQjDj5Q",
+        "t": "QQQM 팔고 IQQ 갈아탈까? 더 싼 나스닥100 ETF인데도 안 바꾸는 이유",
+        "v": 10000
+      },
+      "outlier": 5.990149531880907,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        1200,
+        2400,
+        4800
+      ],
+      "monthly": 2400,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCkEcwMCyVUjVrG0pINgUqpw",
+      "name": "투자노트",
+      "url": "https://www.youtube.com/channel/UCkEcwMCyVUjVrG0pINgUqpw",
+      "subs": 225,
+      "band": "0~1천",
+      "median": 93.5,
+      "mean": 183.03333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "PAEenx0uIDg",
+        "t": "코스피 월요일｜3일치 해외변수 한꺼번에 몰려온다…증시가 주목할 핵심 변수",
+        "v": 1200
+      },
+      "outlier": 8.1099976695409,
+      "outlierConf": "OK",
+      "n30": 9,
+      "perVideo": [
+        93.5,
+        187,
+        374
+      ],
+      "monthly": 1683,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UChC4riYBr0gVWo4uk-Ybu4Q",
+      "name": "【米国株】S&P500・NASDAQ100・FANG+速報投資リアル",
+      "url": "https://www.youtube.com/channel/UChC4riYBr0gVWo4uk-Ybu4Q",
+      "subs": 30,
+      "band": "0~1천",
+      "median": 190,
+      "mean": 306.96666666666664,
+      "over10k": 0,
+      "best": {
+        "id": "OU1yQQxVm0E",
+        "t": "【11月4日 米国株速報】ハイテク株が反発！FANG+急騰・半導体株に買い殺到！S&P500・NASDAQ100の上昇は続くのか！？",
+        "v": 1500
+      },
+      "outlier": 5.64275522117006,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        190,
+        380,
+        760
+      ],
+      "monthly": 1520,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCViz0RAQQ_fGQICReFXI1wA",
+      "name": "US Stocks Weekly & Daniel Yue",
+      "url": "https://www.youtube.com/channel/UCViz0RAQQ_fGQICReFXI1wA",
+      "subs": 796,
+      "band": "0~1천",
+      "median": 135.5,
+      "mean": 476.73333333333335,
+      "over10k": 0,
+      "best": {
+        "id": "wTRTp42VvGQ",
+        "t": "218) Elon Musk has 14 kids borne by 4 women, why no problems, but why Jenson Huang has to resign?",
+        "v": 1700
+      },
+      "outlier": 3.912077448024123,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        135.5,
+        271,
+        542
+      ],
+      "monthly": 1355,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCjlqFQUMi4AEYfY3plPC3gg",
+      "name": "Tiny Worker's US Stock Investing",
+      "url": "https://www.youtube.com/channel/UCjlqFQUMi4AEYfY3plPC3gg",
+      "subs": 41,
+      "band": "0~1천",
+      "median": 168,
+      "mean": 319.06666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "4aW3hVe8Nd4",
+        "t": "구글을 살지 말지 고민하는 당신에게 바치는 편지",
+        "v": 1400
+      },
+      "outlier": 5.788541051388068,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        168,
+        336,
+        672
+      ],
+      "monthly": 336,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCx9f3-usC6Wjqtt-pSvWUQA",
+      "name": "만화로 보는 미국주식",
+      "url": "https://www.youtube.com/channel/UCx9f3-usC6Wjqtt-pSvWUQA",
+      "subs": 122,
+      "band": "0~1천",
+      "median": 41.5,
+      "mean": 212.83333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "W4eCCwCR1so",
+        "t": "아이온큐 5% 급등! 지금도 매수할 수 있을까?｜IONQ 적정가치 $50 분석",
+        "v": 3200
+      },
+      "outlier": 29.13657770800628,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        41.5,
+        83,
+        166
+      ],
+      "monthly": 332,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCoR07b7alvGnO7zs9MBH-_g",
+      "name": "The Market Spectrum",
+      "url": "https://www.youtube.com/channel/UCoR07b7alvGnO7zs9MBH-_g",
+      "subs": 21,
+      "band": "0~1천",
+      "median": 40,
+      "mean": 72.27272727272727,
+      "over10k": 0,
+      "best": {
+        "id": "AsSHbHa40aQ",
+        "t": "Oil Hits $110 as Wall Street Tech Stocks Crash | Global Markets on Alert",
+        "v": 401
+      },
+      "outlier": 7.08242220353238,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        40,
+        80,
+        160
+      ],
+      "monthly": 160,
+      "longN": 22,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC9F3xwVCsQwzcrf0MNRoLPw",
+      "name": "AI株式時代　米国株投資チャンネル",
+      "url": "https://www.youtube.com/channel/UC9F3xwVCsQwzcrf0MNRoLPw",
+      "subs": 101,
+      "band": "0~1천",
+      "median": 33.5,
+      "mean": 69.73333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "eHoiUmLPDDU",
+        "t": "AIが起こす「市場の魔法」— 次に爆上げするのはどこだ？#AI #人工知能 #AI投資 #株式投資 #米国株 #日本株 #投資 #資産運用 #テクノロジー #成長株 #投資初心者 #株価 #AI革命",
+        "v": 476
+      },
+      "outlier": 8.542079207920791,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        33.5,
+        67,
+        134
+      ],
+      "monthly": 67,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCOATSAmmPTbd6vBivwNM3iQ",
+      "name": "미국주식일기TV-테올남-",
+      "url": "https://www.youtube.com/channel/UCOATSAmmPTbd6vBivwNM3iQ",
+      "subs": 43500,
+      "band": "3만~10만",
+      "median": 35000,
+      "mean": 36344.8275862069,
+      "over10k": 29,
+      "best": {
+        "id": "XtNwd2jpnuU",
+        "t": "어나니머스 vs 일런머스크",
+        "v": 69000
+      },
+      "outlier": 1.9614213197969543,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        35000,
+        70000,
+        140000
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCRmqpn4FwPalolw1hvH2eKw",
+      "name": "【米国株超速報】最新情報配信中",
+      "url": "https://www.youtube.com/channel/UCRmqpn4FwPalolw1hvH2eKw",
+      "subs": 32800,
+      "band": "3만~10만",
+      "median": 9600,
+      "mean": 10276.923076923076,
+      "over10k": 6,
+      "best": {
+        "id": "NQPz4gXDJR0",
+        "t": "【速報】ホルムズ海峡炎上でも崩れない米国株…暴騰銘柄の正体",
+        "v": 19000
+      },
+      "outlier": 1.9895287958115184,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        9600,
+        19200,
+        38400
+      ],
+      "monthly": 0,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCWdwDXHUwDSqQScx3jEERHA",
+      "name": "あずさ's investment in US stocks",
+      "url": "https://www.youtube.com/channel/UCWdwDXHUwDSqQScx3jEERHA",
+      "subs": 5340,
+      "band": "1천~1만",
+      "median": 8500,
+      "mean": 18486.666666666668,
+      "over10k": 10,
+      "best": {
+        "id": "20awK2O8MfE",
+        "t": "【2023年毎月配当金をいただけました/// 】夢の配当金生活｜損だし｜配当金 確定申告の準備も公開します！",
+        "v": 169000
+      },
+      "outlier": 12.7100622406639,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        8500,
+        17000,
+        34000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCinXXDFvbMrPGqtGBpKSmEg",
+      "name": "준수성가, 24살부터 미국주식하기",
+      "url": "https://www.youtube.com/channel/UCinXXDFvbMrPGqtGBpKSmEg",
+      "subs": 17200,
+      "band": "1만~3만",
+      "median": 6850,
+      "mean": 8232.142857142857,
+      "over10k": 7,
+      "best": {
+        "id": "62AhIYsZBpc",
+        "t": "QLD 장기투자, 언제 팔아야 하나요? 이렇게만 하세요",
+        "v": 29000
+      },
+      "outlier": 3.8858560794044665,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        6850,
+        13700,
+        27400
+      ],
+      "monthly": 0,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC7I28g7YvHrKdhSeuUnt5sw",
+      "name": "미주내집 - 미국주식으로 내집 마련하기",
+      "url": "https://www.youtube.com/channel/UC7I28g7YvHrKdhSeuUnt5sw",
+      "subs": 17800,
+      "band": "1만~3만",
+      "median": 3000,
+      "mean": 3648.2758620689656,
+      "over10k": 1,
+      "best": {
+        "id": "P9n667oBaDQ",
+        "t": "월 고배당ETF인 JEPI 투자매력 및 리스크 점검",
+        "v": 11000
+      },
+      "outlier": 3.2489451476793247,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3000,
+        6000,
+        12000
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCjOfwu9qIEP3xGtMa6Dr4yg",
+      "name": "米国株投資家「Y」[S&P500,NASDAQ]",
+      "url": "https://www.youtube.com/channel/UCjOfwu9qIEP3xGtMa6Dr4yg",
+      "subs": 2550,
+      "band": "1천~1만",
+      "median": 2100,
+      "mean": 2792.9333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "USrBZT8BtRE",
+        "t": "NASDAQ:⚠️時代は繰り返す。11月暴落が加速します。",
+        "v": 6100
+      },
+      "outlier": 2.2770569457316445,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        2100,
+        4200,
+        8400
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC96DyQhmxVr7fzYf0Srjc7Q",
+      "name": "sammat tv",
+      "url": "https://www.youtube.com/channel/UC96DyQhmxVr7fzYf0Srjc7Q",
+      "subs": 596,
+      "band": "0~1천",
+      "median": 1950,
+      "mean": 2736.8,
+      "over10k": 0,
+      "best": {
+        "id": "qg32IMb5Q34",
+        "t": "Reasons not to invest in Dividend Aristocrats in US stocks (SCHD ETF comparison)",
+        "v": 9100
+      },
+      "outlier": 3.788675606976948,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1950,
+        3900,
+        7800
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC4Zw3Yjw4XXAT1YbkoKlO1Q",
+      "name": "슈드수집가",
+      "url": "https://www.youtube.com/channel/UC4Zw3Yjw4XXAT1YbkoKlO1Q",
+      "subs": 1660,
+      "band": "1천~1만",
+      "median": 1550,
+      "mean": 5534.366666666667,
+      "over10k": 6,
+      "best": {
+        "id": "95lmdt7IXDM",
+        "t": "5년간 SCHD 4000주 모은 후 생긴 변화들",
+        "v": 57000
+      },
+      "outlier": 15.160825820179582,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1550,
+        3100,
+        6200
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC9iZVTuXUWL_qk2KbBckh3A",
+      "name": "미국주식 탐하다",
+      "url": "https://www.youtube.com/channel/UC9iZVTuXUWL_qk2KbBckh3A",
+      "subs": 4100,
+      "band": "1천~1만",
+      "median": 1500,
+      "mean": 1578.1,
+      "over10k": 0,
+      "best": {
+        "id": "_ZNsYDDzP7w",
+        "t": "Cashwood What stocks did Wood pay attention to? \"Palantir, Tesla, Crisper\"",
+        "v": 3300
+      },
+      "outlier": 2.1728765070499287,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1500,
+        3000,
+        6000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCyJFTMjzN7815qlCDcFa-gw",
+      "name": "花子のマインド 【#高校生でも分かる #米国株】《切り抜き》",
+      "url": "https://www.youtube.com/channel/UCyJFTMjzN7815qlCDcFa-gw",
+      "subs": 3490,
+      "band": "1천~1만",
+      "median": 1500,
+      "mean": 2706.6315789473683,
+      "over10k": 1,
+      "best": {
+        "id": "ikSC1yS-hj8",
+        "t": "【要チェック】テスラ株を買う前に知らないとヤバい！！【@高校生でも分かる米国株】【花子 | 2023/7/21配信の切り抜き】",
+        "v": 16000
+      },
+      "outlier": 8.129622311296787,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        1500,
+        3000,
+        6000
+      ],
+      "monthly": 0,
+      "longN": 19,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCj0Wi_yDEwS3looi7hcBwCg",
+      "name": "쎄프리",
+      "url": "https://www.youtube.com/channel/UCj0Wi_yDEwS3looi7hcBwCg",
+      "subs": 2610,
+      "band": "1천~1만",
+      "median": 1350,
+      "mean": 1712.6333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "Hd8OcXl2EaA",
+        "t": "[2022년1월 배당] 제주도에서 배당 받아서 쓰고 있어요. 세후 552만원 받았습니다!",
+        "v": 6500
+      },
+      "outlier": 4.200182713518572,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1350,
+        2700,
+        5400
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCjxPQ0EWG4JmLHoSuhHpoQw",
+      "name": "미주백 (미국 주식으로 100억 만들자)",
+      "url": "https://www.youtube.com/channel/UCjxPQ0EWG4JmLHoSuhHpoQw",
+      "subs": 5630,
+      "band": "1천~1만",
+      "median": 1011.5,
+      "mean": 1351.4,
+      "over10k": 0,
+      "best": {
+        "id": "jlZhQUuqEz4",
+        "t": "환율하락 TQQQ 하락  마이너스 6천만 / 단 SOXL 단기 수익실현 총 15억 1814만원  금리인상 유력 !!!  /계좌공개 /미주백(미국주식으로 100억)",
+        "v": 6400
+      },
+      "outlier": 5.8949001357378314,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1011.5,
+        2023,
+        4046
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC61PP8cthWKOudOr81HpS6w",
+      "name": "おかT米国株投資",
+      "url": "https://www.youtube.com/channel/UC61PP8cthWKOudOr81HpS6w",
+      "subs": 1620,
+      "band": "1천~1만",
+      "median": 998,
+      "mean": 1469.2,
+      "over10k": 0,
+      "best": {
+        "id": "JEEnMPcsYW0",
+        "t": "【米国株】知られざるリスクとチャンス？AT&Tを買うべき理由と売るべき理由！",
+        "v": 8100
+      },
+      "outlier": 6.529352901934623,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        998,
+        1996,
+        3992
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCr70_11PDKCK4ClfjCv_9kQ",
+      "name": "ねこの投資 / 長期投資とFIRE&配当金生活",
+      "url": "https://www.youtube.com/channel/UCr70_11PDKCK4ClfjCv_9kQ",
+      "subs": 1350,
+      "band": "1천~1만",
+      "median": 955,
+      "mean": 1465.1666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "jHm5gVKiik0",
+        "t": "【JEPQ vs JEPI】2025年5月：配当・リスク・リターン・投資シミュレーションで将来性を分析！",
+        "v": 6400
+      },
+      "outlier": 4.942084942084942,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        955,
+        1910,
+        3820
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC1O007EWYdRHEcYmqqMWv_Q",
+      "name": "매일 10만원 미국주식에 투자하는 남자",
+      "url": "https://www.youtube.com/channel/UC1O007EWYdRHEcYmqqMWv_Q",
+      "subs": 321,
+      "band": "0~1천",
+      "median": 921,
+      "mean": 1085.375,
+      "over10k": 0,
+      "best": {
+        "id": "k0NgG5rR2kY",
+        "t": "12월 600만원 추가매수 + 예상배당금 + 현재 계좌상태",
+        "v": 2700
+      },
+      "outlier": 3.158950359351496,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        921,
+        1842,
+        3684
+      ],
+      "monthly": 0,
+      "longN": 8,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCeupwfq1LJkPmR4OdYUPtjQ",
+      "name": "미주올- 미국주식 이야기",
+      "url": "https://www.youtube.com/channel/UCeupwfq1LJkPmR4OdYUPtjQ",
+      "subs": 28400,
+      "band": "1만~3만",
+      "median": 886,
+      "mean": 854.6551724137931,
+      "over10k": 0,
+      "best": {
+        "id": "mdH82OIsFlM",
+        "t": "미국증시 시황분석, S&P500 나스닥 급등? 애플 주식, 테슬라 주식, TQQQ ETF, SOXL ETF, SQQQ ETF, SOXS ETF, TMF ETF",
+        "v": 1300
+      },
+      "outlier": 1.5499254843517138,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        886,
+        1772,
+        3544
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCn2PS380g-zJGA5uOGPUnbA",
+      "name": "とまと(米国株・AI駆動投資)",
+      "url": "https://www.youtube.com/channel/UCn2PS380g-zJGA5uOGPUnbA",
+      "subs": 6020,
+      "band": "1천~1만",
+      "median": 760,
+      "mean": 1534.3,
+      "over10k": 0,
+      "best": {
+        "id": "AJvZRgxUBoY",
+        "t": "【緊急】24時間で3円の円高、これは始まりか。米財務長官「断固とした措置」の意味と、2024年8月の再来条件",
+        "v": 9300
+      },
+      "outlier": 7.342971493914891,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        760,
+        1520,
+        3040
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC7QwQGuhnlSwGRQBc4DrnTQ",
+      "name": "マタシローの米国株長期投資",
+      "url": "https://www.youtube.com/channel/UC7QwQGuhnlSwGRQBc4DrnTQ",
+      "subs": 2400,
+      "band": "1천~1만",
+      "median": 644.5,
+      "mean": 1158.7666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "fDL90NHAqE8",
+        "t": "長期投資でも株式100％が正解ー年齢は関係ない, 新NISAも同じー",
+        "v": 4200
+      },
+      "outlier": 3.985210875895691,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        644.5,
+        1289,
+        2578
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCvjhtWhqRu3g7kykxZIz1lQ",
+      "name": "나스닥분석",
+      "url": "https://www.youtube.com/channel/UCvjhtWhqRu3g7kykxZIz1lQ",
+      "subs": 255,
+      "band": "0~1천",
+      "median": 531.5,
+      "mean": 531.5,
+      "over10k": 0,
+      "best": {
+        "id": "u7lyxnkso1k",
+        "t": "평범한 30대 직장인이 나스닥 100 ETF로 3년만에 4억 이익",
+        "v": 866
+      },
+      "outlier": 4.395939086294416,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        531.5,
+        1063,
+        2126
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC9N8DGuBZcZ2HHp6vZBdE1w",
+      "name": "オプトレ侍【米国株オプ投資】",
+      "url": "https://www.youtube.com/channel/UC9N8DGuBZcZ2HHp6vZBdE1w",
+      "subs": 1480,
+      "band": "1천~1만",
+      "median": 406.5,
+      "mean": 584.3214285714286,
+      "over10k": 0,
+      "best": {
+        "id": "U7GXMQoD5NU",
+        "t": "【週間パフォーマンス報告】年初来76.6%、+532,293ドル（約7800万）増加中　#投資 #米国株",
+        "v": 2800
+      },
+      "outlier": 5.574810117247991,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        406.5,
+        813,
+        1626
+      ],
+      "monthly": 0,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC__lUfo3y6UvlShOSEXII6Q",
+      "name": "스컬드24 - 미국 증시 라이브",
+      "url": "https://www.youtube.com/channel/UC__lUfo3y6UvlShOSEXII6Q",
+      "subs": 10300,
+      "band": "1만~3만",
+      "median": 343,
+      "mean": 568.6666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "6pwgfe9rWbQ",
+        "t": "[퀀트매매] 2부. AI가 찾아낸 나스닥선물 매매법",
+        "v": 1100
+      },
+      "outlier": 3.6303630363036303,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        343,
+        686,
+        1372
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCTT6MzFT6N-6XUp_uo4g3lA",
+      "name": "미국주식 요약노트",
+      "url": "https://www.youtube.com/channel/UCTT6MzFT6N-6XUp_uo4g3lA",
+      "subs": 685,
+      "band": "0~1천",
+      "median": 275,
+      "mean": 392.6666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "L9UomqAFA2c",
+        "t": "페이팔, 블록(스퀘어) 어떤 주식을 사야하나",
+        "v": 1000
+      },
+      "outlier": 3.6873156342182893,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        275,
+        550,
+        1100
+      ],
+      "monthly": 0,
+      "longN": 6,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCbdDqwXw5PW7JrBOnAOoEdg",
+      "name": "돈이되는이야기_한국,미국주식,뉴스",
+      "url": "https://www.youtube.com/channel/UCbdDqwXw5PW7JrBOnAOoEdg",
+      "subs": 1950,
+      "band": "1천~1만",
+      "median": 186,
+      "mean": 833.1739130434783,
+      "over10k": 0,
+      "best": {
+        "id": "kuga5B75GA8",
+        "t": "카카오뱅크 공모주 청약 깔끔하게 정리하기 (Ft. 공모청약 방법, 일정, 청약 전략)",
+        "v": 7600
+      },
+      "outlier": 14.45991524690824,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        186,
+        372,
+        744
+      ],
+      "monthly": 0,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCvXUm6icX1EnIFOhrGpG44Q",
+      "name": "米国株にひたすら投資チャンネル",
+      "url": "https://www.youtube.com/channel/UCvXUm6icX1EnIFOhrGpG44Q",
+      "subs": 18,
+      "band": "0~1천",
+      "median": 97,
+      "mean": 254.1,
+      "over10k": 0,
+      "best": {
+        "id": "KJBfJEXZv4I",
+        "t": "【米国株】S&P500 vs NASDAQ100 (最適解は何か？)",
+        "v": 1200
+      },
+      "outlier": 8.053691275167786,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        97,
+        194,
+        388
+      ],
+      "monthly": 0,
+      "longN": 10,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCZ3zkPEauOlHRIeSb3Atxvw",
+      "name": "おとんの米国株式投資",
+      "url": "https://www.youtube.com/channel/UCZ3zkPEauOlHRIeSb3Atxvw",
+      "subs": 236,
+      "band": "0~1천",
+      "median": 93,
+      "mean": 174.03333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "l-CHrDj4Nmg",
+        "t": "マーベル・テクノロジー : MRVL決算分析｜2027年度Q2決算｜Google超大型契約とAIインフラの行方｜売上37%増でも株価急落のワケ",
+        "v": 1000
+      },
+      "outlier": 6.870409855484482,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        93,
+        186,
+        372
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCGlgIo6AorM5WcFM_qHmMeQ",
+      "name": "신혼부부 투자일기",
+      "url": "https://www.youtube.com/channel/UCGlgIo6AorM5WcFM_qHmMeQ",
+      "subs": 36,
+      "band": "0~1천",
+      "median": 75.5,
+      "mean": 97.25,
+      "over10k": 0,
+      "best": {
+        "id": "uKISz0RzD34",
+        "t": "저희 부부에게 찾아왔던 천사를 보내주었습니다 (감자야 우리 꼭 다시 만나자)",
+        "v": 182
+      },
+      "outlier": 2.13758389261745,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        75.5,
+        151,
+        302
+      ],
+      "monthly": 0,
+      "longN": 8,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC6fknyO_qrhC4m-0n2jQpUA",
+      "name": "Anywhere Invest (US stock)",
+      "url": "https://www.youtube.com/channel/UC6fknyO_qrhC4m-0n2jQpUA",
+      "subs": 9,
+      "band": "0~1천",
+      "median": 57,
+      "mean": 142.57142857142858,
+      "over10k": 0,
+      "best": {
+        "id": "GlcpRbz4lQU",
+        "t": "[US Stocks] Palantir Company Analysis and Investment Value Analysis / February 1, 2026",
+        "v": 592
+      },
+      "outlier": 8.748768472906404,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        57,
+        114,
+        228
+      ],
+      "monthly": 0,
+      "longN": 7,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCcr3tX8KlNjwzv806P3NZPg",
+      "name": "米国株Daily",
+      "url": "https://www.youtube.com/channel/UCcr3tX8KlNjwzv806P3NZPg",
+      "subs": 55,
+      "band": "0~1천",
+      "median": 46.5,
+      "mean": 97.23333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "bqw37tJ7UjE",
+        "t": "なぜ米国株は警戒局面？米国債務40兆ドル突破・長期金利急騰・ウォルマート決算ショック",
+        "v": 742
+      },
+      "outlier": 9.893333333333333,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        46.5,
+        93,
+        186
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC5poYXd9XhwoeWC5C1EAdJg",
+      "name": "새벽미국증시",
+      "url": "https://www.youtube.com/channel/UC5poYXd9XhwoeWC5C1EAdJg",
+      "subs": 2410,
+      "band": "1천~1만",
+      "median": 22,
+      "mean": 52.46153846153846,
+      "over10k": 0,
+      "best": {
+        "id": "2JUcbdZRddc",
+        "t": "미국 주식 섹터별 투자 가이드 — 11개 섹터 분석 + 섹터 로테이션 + ETF 실전 전략",
+        "v": 301
+      },
+      "outlier": 9.48031496062992,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        22,
+        44,
+        88
+      ],
+      "monthly": 0,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UC-ctnerLvWLHeuBZt11LwEw",
+      "name": "인벨로그 주식, 투자, ETF",
+      "url": "https://www.youtube.com/channel/UC-ctnerLvWLHeuBZt11LwEw",
+      "subs": 24,
+      "band": "0~1천",
+      "median": 21,
+      "mean": 229.66666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "mZ8U6ZhATkQ",
+        "t": "$46가 $608 될 동안 QQQ만 보셨나요? 똑똑한 개미는 QQQM으로 갈아탑니다 (누적 1200%의 비밀)",
+        "v": 652
+      },
+      "outlier": 35.24324324324324,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        21,
+        42,
+        84
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "소수몽키 유사 (미국주식·ETF)",
+      "gkey": "sosu",
+      "id": "UCglk4lc5i1m_3k-9EQ8Xmlg",
+      "name": "Smart Financial Investments",
+      "url": "https://www.youtube.com/channel/UCglk4lc5i1m_3k-9EQ8Xmlg",
+      "subs": 2,
+      "band": "0~1천",
+      "median": 17,
+      "mean": 17,
+      "over10k": 0,
+      "best": {
+        "id": "SrkXytb_Me0",
+        "t": "Trump’s Tariffs: Market Crash, Inflation & Job Risks 2025",
+        "v": 21
+      },
+      "outlier": 1.3404255319148937,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        17,
+        34,
+        68
+      ],
+      "monthly": 0,
+      "longN": 4,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -27206,12 +28774,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.007722007722007722
+        "pct": 0.007202881152460984
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.005148005148005148
+        "pct": 0.004801920768307323
       },
       {
         "t": 5000000,
@@ -27247,38 +28815,38 @@
     "monthly": [
       {
         "t": 500000,
-        "n": 25,
-        "pct": 0.04440497335701599
+        "n": 27,
+        "pct": 0.04361873990306947
       },
       {
         "t": 1000000,
-        "n": 16,
-        "pct": 0.028419182948490232
+        "n": 18,
+        "pct": 0.029079159935379646
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.008880994671403197
+        "pct": 0.008077544426494346
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.007104795737122558
+        "pct": 0.006462035541195477
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.0017761989342806395
+        "pct": 0.0016155088852988692
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.0017761989342806395
+        "pct": 0.0016155088852988692
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.0017761989342806395
+        "pct": 0.0016155088852988692
       },
       {
         "t": 100000000,
@@ -27287,27 +28855,27 @@
       }
     ],
     "totals": {
-      "perKnown": 777,
-      "monthlyKnown": 563,
-      "all": 780
+      "perKnown": 833,
+      "monthlyKnown": 619,
+      "all": 836
     },
     "percentiles": {
       "perVideo": [
         {
           "top": 1,
-          "min": 444613
+          "min": 354000
         },
         {
           "top": 5,
-          "min": 28000
+          "min": 29000
         },
         {
           "top": 10,
-          "min": 10800
+          "min": 11200
         },
         {
           "top": 20,
-          "min": 3400
+          "min": 3600
         }
       ],
       "monthly": [
@@ -27325,7 +28893,7 @@
         },
         {
           "top": 20,
-          "min": 25280
+          "min": 21000
         }
       ]
     }
@@ -27340,5 +28908,5 @@
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외."
 }
