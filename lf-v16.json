@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-04T23:47:21.208Z",
+  "asOf": "2026-12-05T00:06:32.518Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -25578,6 +25578,1602 @@
       "monthly": 0,
       "longN": 10,
       "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCz_9eNi7_ygjUxgd5oNK5KQ",
+      "name": "ケンティー投資ch【元NO.1証券マン】",
+      "url": "https://www.youtube.com/channel/UCz_9eNi7_ygjUxgd5oNK5KQ",
+      "subs": 7240,
+      "band": "1천~1만",
+      "median": 177000,
+      "mean": 239666.66666666666,
+      "over10k": 6,
+      "best": {
+        "id": "zH5V3LBmiOQ",
+        "t": "【悪材料出尽くし！】11月の株価急落は70年に1度の大事件⁉積立は続けて大丈夫？機関投資家のお金の流れを徹底解説！【日経平均/TOPIX/AI半導体株/オルカン/S＆P500/中間選挙】",
+        "v": 597000
+      },
+      "outlier": 3.549346016646849,
+      "outlierConf": "LOW",
+      "n30": 6,
+      "perVideo": [
+        177000,
+        354000,
+        708000
+      ],
+      "monthly": 2124000,
+      "longN": 6,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC0eUxsk-UtVZEvF2d0qVeBg",
+      "name": "Retire Simple Money",
+      "url": "https://www.youtube.com/channel/UC0eUxsk-UtVZEvF2d0qVeBg",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 17.5,
+      "mean": 21.166666666666668,
+      "over10k": 0,
+      "best": {
+        "id": "NmwngJv5XzI",
+        "t": "Roth IRA Explained: How Tax-Free Retirement Growth Works (2026)",
+        "v": 49
+      },
+      "outlier": 3.141025641025641,
+      "outlierConf": "LOW",
+      "n30": 3,
+      "perVideo": [
+        17,
+        35,
+        70
+      ],
+      "monthly": 105,
+      "longN": 6,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC4RgqZjGPq_tMKlf1iSQhLg",
+      "name": "연금, 보험 절세노트",
+      "url": "https://www.youtube.com/channel/UC4RgqZjGPq_tMKlf1iSQhLg",
+      "subs": 7,
+      "band": "0~1천",
+      "median": 10,
+      "mean": 12.6,
+      "over10k": 0,
+      "best": {
+        "id": "5VHxODhnZ24",
+        "t": "퇴직 후 건보료 줄이는 순서 3단계 (피부양자·임의계속가입·조정신청)",
+        "v": 29
+      },
+      "outlier": 3.411764705882353,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        10,
+        20,
+        40
+      ],
+      "monthly": 100,
+      "longN": 5,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCPttetLTdteHBlL8_VAETRQ",
+      "name": "会社員のNISAノート",
+      "url": "https://www.youtube.com/channel/UCPttetLTdteHBlL8_VAETRQ",
+      "subs": 2,
+      "band": "0~1천",
+      "median": 5,
+      "mean": 8.433333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "W0nUyBB_7hk",
+        "t": "第44回：新NISAの成長投資枠でJ-REIT、買う前に知りたいこと",
+        "v": 85
+      },
+      "outlier": 14.672619047619047,
+      "outlierConf": "OK",
+      "n30": 6,
+      "perVideo": [
+        5,
+        10,
+        20
+      ],
+      "monthly": 60,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCjet_BD9QvmI-C-NUAOvG_w",
+      "name": "TaxSmartRetirement",
+      "url": "https://www.youtube.com/channel/UCjet_BD9QvmI-C-NUAOvG_w",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 3,
+      "mean": 7.714285714285714,
+      "over10k": 0,
+      "best": {
+        "id": "3eVtgND-1_A",
+        "t": "Retirement Tax Planning: Which Account Leaves You Richer in Retirement?",
+        "v": 40
+      },
+      "outlier": 17.142857142857142,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        3,
+        6,
+        12
+      ],
+      "monthly": 12,
+      "longN": 7,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCsxxKF2nG7nL6-hwTVQt3uw",
+      "name": "똑똑한 노후머니",
+      "url": "https://www.youtube.com/channel/UCsxxKF2nG7nL6-hwTVQt3uw",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 0,
+      "mean": 1.6666666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "WlLOtISgO3Q",
+        "t": "주식으로 돈버는 50대가 반드시 지키는 6가지 원칙  50대 노후자금 안 잃는 원칙",
+        "v": 28
+      },
+      "outlier": 80,
+      "outlierConf": "OK",
+      "n30": 21,
+      "perVideo": [
+        0,
+        0,
+        0
+      ],
+      "monthly": 0,
+      "longN": 21,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCD_bsvAJwZ3SVDXXPT6q0qA",
+      "name": "은퇴생활백서",
+      "url": "https://www.youtube.com/channel/UCD_bsvAJwZ3SVDXXPT6q0qA",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 0,
+      "mean": 1.45,
+      "over10k": 0,
+      "best": {
+        "id": "HVVAdcqjiYc",
+        "t": "50대 노후준비 1억을 20억으로 만드는 가장 현실적인 3가지 전략  ISA 계좌 SP500",
+        "v": 12
+      },
+      "outlier": 13.411764705882353,
+      "outlierConf": "OK",
+      "n30": 20,
+      "perVideo": [
+        0,
+        0,
+        0
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": true
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCNsBcgSjpuvMUw7_sEYXl3g",
+      "name": "三好FAの資産運用チャンネル",
+      "url": "https://www.youtube.com/channel/UCNsBcgSjpuvMUw7_sEYXl3g",
+      "subs": 94900,
+      "band": "3만~10만",
+      "median": 72500,
+      "mean": 85510,
+      "over10k": 29,
+      "best": {
+        "id": "dZ6bye_UTkw",
+        "t": "【11月の個人向け国債】固定5年2.17％に低下｜50代以上は今買う？12月を待つ？",
+        "v": 339000
+      },
+      "outlier": 4.415846920900148,
+      "outlierConf": "OK",
+      "n30": 20,
+      "perVideo": [
+        72500,
+        145000,
+        290000
+      ],
+      "monthly": 2900000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCK2lZPLAD1f16EbZ9xzfc1Q",
+      "name": "Doug The Retirement Guy Monthly ETFS",
+      "url": "https://www.youtube.com/channel/UCK2lZPLAD1f16EbZ9xzfc1Q",
+      "subs": 22000,
+      "band": "1만~3만",
+      "median": 6100,
+      "mean": 7153.333333333333,
+      "over10k": 3,
+      "best": {
+        "id": "FkXARqJ8vhc",
+        "t": "QQQI vs TDAQ vs GPIQ — Which Nasdaq-100 ETF Is BEST for Retirement?",
+        "v": 19000
+      },
+      "outlier": 2.8169734151329244,
+      "outlierConf": "OK",
+      "n30": 28,
+      "perVideo": [
+        6100,
+        12200,
+        24400
+      ],
+      "monthly": 341600,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCymY-jbohwoFK_K80iwYVig",
+      "name": "初心者でも分かる40代50代のための資産形成塾 みく",
+      "url": "https://www.youtube.com/channel/UCymY-jbohwoFK_K80iwYVig",
+      "subs": 6060,
+      "band": "1천~1만",
+      "median": 37000,
+      "mean": 69617.64705882352,
+      "over10k": 14,
+      "best": {
+        "id": "xUd1VAs8t4U",
+        "t": "【50代60代必見！】時間が限られている人が資産を効率的に増やすなら、このやり方一択です！【nisa】",
+        "v": 261000
+      },
+      "outlier": 4.5268292682926825,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        37000,
+        74000,
+        148000
+      ],
+      "monthly": 296000,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC4qPv0TSRwNmwfzuzJtLWfw",
+      "name": "생각남 ETF",
+      "url": "https://www.youtube.com/channel/UC4qPv0TSRwNmwfzuzJtLWfw",
+      "subs": 37400,
+      "band": "3만~10만",
+      "median": 4900,
+      "mean": 5766.666666666667,
+      "over10k": 3,
+      "best": {
+        "id": "HkdblGjmQ7w",
+        "t": "연 14%대 분배금에 총수익 +120%, 미국배당다우존스(SCHD)보다 정말 더 나을까?🤔",
+        "v": 14000
+      },
+      "outlier": 2.5534591194968557,
+      "outlierConf": "OK",
+      "n30": 12,
+      "perVideo": [
+        4900,
+        9800,
+        19600
+      ],
+      "monthly": 117600,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC9rkwqJ-g8d-V4k6ug-eDXw",
+      "name": "40代50代からの新NISA教室・こまめ先生",
+      "url": "https://www.youtube.com/channel/UC9rkwqJ-g8d-V4k6ug-eDXw",
+      "subs": 5470,
+      "band": "1천~1만",
+      "median": 9500,
+      "mean": 14568.965517241379,
+      "over10k": 12,
+      "best": {
+        "id": "amcgzWY3P5E",
+        "t": "【50代60代必見】時間がない人が新NISAで資産を増やすなら、このやり方一択です",
+        "v": 80000
+      },
+      "outlier": 6.54014598540146,
+      "outlierConf": "OK",
+      "n30": 4,
+      "perVideo": [
+        9500,
+        19000,
+        38000
+      ],
+      "monthly": 76000,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCPMzG_0qK_GcxYkwlLfSaQA",
+      "name": "FPゆたか@50代から始める新NISAの教科書",
+      "url": "https://www.youtube.com/channel/UCPMzG_0qK_GcxYkwlLfSaQA",
+      "subs": 15500,
+      "band": "1만~3만",
+      "median": 10500,
+      "mean": 36150,
+      "over10k": 17,
+      "best": {
+        "id": "xSeyFbbZjkk",
+        "t": "【新NISA】50代は成長投資枠で何を買えばいい？ 結局これが一番増える",
+        "v": 198000
+      },
+      "outlier": 6.477157360406091,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        10500,
+        21000,
+        42000
+      ],
+      "monthly": 63000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCl2uxj2QvrXBeu0wMT3Wt5g",
+      "name": "Retirement Funda",
+      "url": "https://www.youtube.com/channel/UCl2uxj2QvrXBeu0wMT3Wt5g",
+      "subs": 7910,
+      "band": "1천~1만",
+      "median": 3400,
+      "mean": 5939.8,
+      "over10k": 5,
+      "best": {
+        "id": "YxFv4kGV6rM",
+        "t": "Every Investor Must HOLD this ETF in Portfolio ",
+        "v": 27000
+      },
+      "outlier": 5.1787769355926825,
+      "outlierConf": "OK",
+      "n30": 9,
+      "perVideo": [
+        3400,
+        6800,
+        13600
+      ],
+      "monthly": 61200,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCJnEwE47s9sF0VhEOXbT4HQ",
+      "name": "교보생명 퇴직연금",
+      "url": "https://www.youtube.com/channel/UCJnEwE47s9sF0VhEOXbT4HQ",
+      "subs": 91200,
+      "band": "3만~10만",
+      "median": 15000,
+      "mean": 20029.333333333332,
+      "over10k": 15,
+      "best": {
+        "id": "QGvqNB6FewE",
+        "t": "노후 준비 점검 나왔습니다! 내 옆 사람은 이미 ○○ 중? | 은퇴보장구역",
+        "v": 92000
+      },
+      "outlier": 5.443730962377542,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        15000,
+        30000,
+        60000
+      ],
+      "monthly": 60000,
+      "longN": 24,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCLZU90uuCwZgzcbHvHyB5ag",
+      "name": "doug the retirement guy",
+      "url": "https://www.youtube.com/channel/UCLZU90uuCwZgzcbHvHyB5ag",
+      "subs": 27500,
+      "band": "1만~3만",
+      "median": 2650,
+      "mean": 3301.5,
+      "over10k": 1,
+      "best": {
+        "id": "Zq-pCvVnHrM",
+        "t": "CHPY ETF CRASHES 30%! 🚨 HOLD, SELL, or BUY MORE? | YieldMax CHPY Update 2026",
+        "v": 11000
+      },
+      "outlier": 3.6231472542449885,
+      "outlierConf": "OK",
+      "n30": 11,
+      "perVideo": [
+        2650,
+        5300,
+        10600
+      ],
+      "monthly": 58300,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC4movTCg6glxKhizsu0MccQ",
+      "name": "ブルベ【40代インデックス投資家】",
+      "url": "https://www.youtube.com/channel/UC4movTCg6glxKhizsu0MccQ",
+      "subs": 12700,
+      "band": "1만~3만",
+      "median": 13500,
+      "mean": 13700,
+      "over10k": 20,
+      "best": {
+        "id": "4kknc4COVNo",
+        "t": "【複利の暴力】準富裕層への最短ルート│FANG⁺とナスダック100を使え！",
+        "v": 43000
+      },
+      "outlier": 3.3885869565217392,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        13500,
+        27000,
+        54000
+      ],
+      "monthly": 54000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC77ksrKd7P8uXslpuy6HAfQ",
+      "name": "Bogleheads",
+      "url": "https://www.youtube.com/channel/UC77ksrKd7P8uXslpuy6HAfQ",
+      "subs": 38300,
+      "band": "3만~10만",
+      "median": 7550,
+      "mean": 16000,
+      "over10k": 12,
+      "best": {
+        "id": "rywxlgFq-Ac",
+        "t": "The Power of Simplicity in Investing with Ben Felix",
+        "v": 112000
+      },
+      "outlier": 8.826086956521738,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        7550,
+        15100,
+        30200
+      ],
+      "monthly": 15100,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCCRUCB8LWuT3SJgfbEBtCuQ",
+      "name": "りさのゆるっと資産運用",
+      "url": "https://www.youtube.com/channel/UCCRUCB8LWuT3SJgfbEBtCuQ",
+      "subs": 7710,
+      "band": "1천~1만",
+      "median": 5000,
+      "mean": 10106.896551724138,
+      "over10k": 8,
+      "best": {
+        "id": "OsyEEOuL25w",
+        "t": "年率15%のカバコETF「563A」を500万円分買ってみました。購入理由、法人での資産運用について。563Aの注意点やリスクも。",
+        "v": 56000
+      },
+      "outlier": 6.613243357233235,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        5000,
+        10000,
+        20000
+      ],
+      "monthly": 10000,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCi9TJjBWL4VBA4Kqe_Z0yfw",
+      "name": "펀드메딕_ETF·펀드·퇴직연금 5분 진단",
+      "url": "https://www.youtube.com/channel/UCi9TJjBWL4VBA4Kqe_Z0yfw",
+      "subs": 4910,
+      "band": "1천~1만",
+      "median": 192.5,
+      "mean": 298.7,
+      "over10k": 0,
+      "best": {
+        "id": "1yDqFH3AIJs",
+        "t": "[배당랭킹] 연10%가 넘는 부동산리츠인프라ETF 괜찮을까",
+        "v": 1400
+      },
+      "outlier": 5.369660097870653,
+      "outlierConf": "OK",
+      "n30": 22,
+      "perVideo": [
+        192,
+        385,
+        770
+      ],
+      "monthly": 8470,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCTtPER4u8Zwyps2J9JKbLQw",
+      "name": "老後資産ラボ【50代・60代の為の資産の守り方】",
+      "url": "https://www.youtube.com/channel/UCTtPER4u8Zwyps2J9JKbLQw",
+      "subs": 326,
+      "band": "0~1천",
+      "median": 2600,
+      "mean": 4672.4,
+      "over10k": 4,
+      "best": {
+        "id": "Q6LQiKoTGMk",
+        "t": "【新NISA】50代60代からでも月10万円で老後人生が激変します【資産防衛】",
+        "v": 13000
+      },
+      "outlier": 3.005490800500915,
+      "outlierConf": "OK",
+      "n30": 1,
+      "perVideo": [
+        2600,
+        5200,
+        10400
+      ],
+      "monthly": 5200,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCbEJACbPnfXBx9yXIJhprzQ",
+      "name": "삼성생명 퇴직연금",
+      "url": "https://www.youtube.com/channel/UCbEJACbPnfXBx9yXIJhprzQ",
+      "subs": 5080,
+      "band": "1천~1만",
+      "median": 258,
+      "mean": 315.7142857142857,
+      "over10k": 0,
+      "best": {
+        "id": "gXtaEf6Nc54",
+        "t": "미국 배당주와 미국채로 성장성과 안정성을 한번에",
+        "v": 1000
+      },
+      "outlier": 4.958677685950414,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        258,
+        516,
+        1032
+      ],
+      "monthly": 1032,
+      "longN": 7,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCw6UGLpa0Fcua4nu-q5vkjg",
+      "name": "新NISA初心者Lab",
+      "url": "https://www.youtube.com/channel/UCw6UGLpa0Fcua4nu-q5vkjg",
+      "subs": 14,
+      "band": "0~1천",
+      "median": 25,
+      "mean": 108.8,
+      "over10k": 0,
+      "best": {
+        "id": "BCcd4siAim8",
+        "t": "新NISAはどこで開くべき？SBI・楽天・マネックス比較【2026年8月最新】銀行のまま始める失敗もここで回収",
+        "v": 1200
+      },
+      "outlier": 23.360655737704917,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        25,
+        50,
+        100
+      ],
+      "monthly": 150,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCeMbpbfdZE04Bcdim1ngqVA",
+      "name": "50代からの資産運用 | メダカの寺子屋",
+      "url": "https://www.youtube.com/channel/UCeMbpbfdZE04Bcdim1ngqVA",
+      "subs": 3,
+      "band": "0~1천",
+      "median": 8.5,
+      "mean": 39.266666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "W9OG1naJN2s",
+        "t": "65歳からの介護保険料はいくら？年金が少し増えると、夫婦で年9万円上がる【年金】",
+        "v": 477
+      },
+      "outlier": 19.73323823109843,
+      "outlierConf": "OK",
+      "n30": 8,
+      "perVideo": [
+        8,
+        17,
+        34
+      ],
+      "monthly": 136,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCDCxGKe5rPhOhvQAr3I2llA",
+      "name": "新NISA 2chお金の教養",
+      "url": "https://www.youtube.com/channel/UCDCxGKe5rPhOhvQAr3I2llA",
+      "subs": 674,
+      "band": "0~1천",
+      "median": 4,
+      "mean": 6.6,
+      "over10k": 0,
+      "best": {
+        "id": "mn_6QXIQfOA",
+        "t": "【新NISA】インド株インデックスの下落が止まらない…ネットでネタにされる驚きの真相と損切りの判断基準とは？",
+        "v": 46
+      },
+      "outlier": 9.277310924369749,
+      "outlierConf": "OK",
+      "n30": 15,
+      "perVideo": [
+        4,
+        8,
+        16
+      ],
+      "monthly": 120,
+      "longN": 25,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCJydQyFprAE7nUTFN_lppUQ",
+      "name": "개미는이런선택을해버려",
+      "url": "https://www.youtube.com/channel/UCJydQyFprAE7nUTFN_lppUQ",
+      "subs": 9,
+      "band": "0~1천",
+      "median": 9,
+      "mean": 9,
+      "over10k": 0,
+      "best": {
+        "id": "CsHi-LzGgV4",
+        "t": "연금저축,IRP 계좌에서 요즘 사람들은 어떤 ETF 살까? 30대 ETF 포트폴리오 추천",
+        "v": 11
+      },
+      "outlier": 1.5714285714285714,
+      "outlierConf": "LOW",
+      "n30": 2,
+      "perVideo": [
+        9,
+        18,
+        36
+      ],
+      "monthly": 36,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCxG-WFQqKbV49KIs5S9T0wA",
+      "name": "한국인의연금_한국투자증권",
+      "url": "https://www.youtube.com/channel/UCxG-WFQqKbV49KIs5S9T0wA",
+      "subs": 32700.000000000004,
+      "band": "3만~10만",
+      "median": 1950,
+      "mean": 2959.15,
+      "over10k": 1,
+      "best": {
+        "id": "zfsNQoLUcxE",
+        "t": "[문쌤의 머니클래스 1화~10화 총정리] 연금·자산관리 완전 정복!",
+        "v": 12000
+      },
+      "outlier": 4.832248903206663,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1950,
+        3900,
+        7800
+      ],
+      "monthly": 0,
+      "longN": 20,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC39ESP2tlCfa-VZYAWgLW8g",
+      "name": "연금학교",
+      "url": "https://www.youtube.com/channel/UC39ESP2tlCfa-VZYAWgLW8g",
+      "subs": 21900,
+      "band": "1만~3만",
+      "median": 6150,
+      "mean": 64326.666666666664,
+      "over10k": 9,
+      "best": {
+        "id": "dvlc9_qFJe0",
+        "t": "61, 65, 69년생 국민연금 수령나이 1년 늦게 | 국민연금 수령전략",
+        "v": 730000
+      },
+      "outlier": 17.64460743457243,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        6150,
+        12300,
+        24600
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCu_cXFYxv_XoRaillEejN8w",
+      "name": "Retire Wise",
+      "url": "https://www.youtube.com/channel/UCu_cXFYxv_XoRaillEejN8w",
+      "subs": 6000,
+      "band": "1천~1만",
+      "median": 267,
+      "mean": 565.9666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "ddknQkYDrOU",
+        "t": "This Is The Safest 10% Monthly Divided Fund… AND ALMOST NOBODY KNOWS IT",
+        "v": 2600
+      },
+      "outlier": 5.243758258571527,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        267,
+        534,
+        1068
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCQniiEGxUTORy11lYSW0pgQ",
+      "name": "아스리 _ 연금투자 이야기",
+      "url": "https://www.youtube.com/channel/UCQniiEGxUTORy11lYSW0pgQ",
+      "subs": 4610,
+      "band": "1천~1만",
+      "median": 2850,
+      "mean": 8799.233333333334,
+      "over10k": 10,
+      "best": {
+        "id": "KewIZHhkDN4",
+        "t": "[연금저축/퇴직연금]TDF 투자로 노후준비 하면 망합니다",
+        "v": 41000
+      },
+      "outlier": 5.332388542316024,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        2850,
+        5700,
+        11400
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCiLkEx3S69ddaJXoE8HlBlw",
+      "name": "Retirement Risk Lab",
+      "url": "https://www.youtube.com/channel/UCiLkEx3S69ddaJXoE8HlBlw",
+      "subs": 3370,
+      "band": "1천~1만",
+      "median": 15,
+      "mean": 47.241379310344826,
+      "over10k": 0,
+      "best": {
+        "id": "ibo09n568GU",
+        "t": "From Broke to FIRE: The Discipline Nobody Talks About",
+        "v": 428
+      },
+      "outlier": 12.721868365180466,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        15,
+        30,
+        60
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCUci_Y5Ke2VY0VqRqEcFqHQ",
+      "name": "프리즘-Frism",
+      "url": "https://www.youtube.com/channel/UCUci_Y5Ke2VY0VqRqEcFqHQ",
+      "subs": 2070,
+      "band": "1천~1만",
+      "median": 662.5,
+      "mean": 1910.625,
+      "over10k": 1,
+      "best": {
+        "id": "9hrh0ntki48",
+        "t": "홍춘욱 대표가 말해주는 프리즘(Frism)",
+        "v": 11000
+      },
+      "outlier": 17.96966161026838,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        662,
+        1325,
+        2650
+      ],
+      "monthly": 0,
+      "longN": 8,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCWLOB6VrnIHc1QBMpCXUi4A",
+      "name": "TheJourneymanInvestor",
+      "url": "https://www.youtube.com/channel/UCWLOB6VrnIHc1QBMpCXUi4A",
+      "subs": 1660,
+      "band": "1천~1만",
+      "median": 1700,
+      "mean": 3896.814814814815,
+      "over10k": 2,
+      "best": {
+        "id": "MfdFv2MCkos",
+        "t": "Core Four Portfolio vs Bogleheads Three Fund Portfolio",
+        "v": 34000
+      },
+      "outlier": 12.413289521723257,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1700,
+        3400,
+        6800
+      ],
+      "monthly": 0,
+      "longN": 27,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC8FJ9_XzoIwsGK5u1w-6vww",
+      "name": "쿼터백 연금투자",
+      "url": "https://www.youtube.com/channel/UC8FJ9_XzoIwsGK5u1w-6vww",
+      "subs": 1240,
+      "band": "1천~1만",
+      "median": 191,
+      "mean": 662.6666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "ItKEUsLZNU0",
+        "t": "퇴직금은 개인IRP와 퇴직IRP 어떤 계좌로 받는게 유리할까?",
+        "v": 3900
+      },
+      "outlier": 7.246998284734134,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        191,
+        382,
+        764
+      ],
+      "monthly": 0,
+      "longN": 27,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCsOkT6cDb4sYifQdsNKxXfQ",
+      "name": "60代からの新NISA・投資",
+      "url": "https://www.youtube.com/channel/UCsOkT6cDb4sYifQdsNKxXfQ",
+      "subs": 980,
+      "band": "0~1천",
+      "median": 1150,
+      "mean": 1051.590909090909,
+      "over10k": 0,
+      "best": {
+        "id": "FfqrR-OmTcQ",
+        "t": "【60代の新NISA】オルカンVS NASDAQ100、主役はどっち？",
+        "v": 5800
+      },
+      "outlier": 7.026247476204211,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1150,
+        2300,
+        4600
+      ],
+      "monthly": 0,
+      "longN": 22,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCMsQpqAGkqGWQOv5hDRuyhA",
+      "name": "Retire Early with Dividends",
+      "url": "https://www.youtube.com/channel/UCMsQpqAGkqGWQOv5hDRuyhA",
+      "subs": 966,
+      "band": "0~1천",
+      "median": 376.5,
+      "mean": 945.4333333333333,
+      "over10k": 0,
+      "best": {
+        "id": "OUoc_MQDTxk",
+        "t": "ULTY ETF Review - Did YieldMax Finally FIX This BROKEN Fund?! (Weekly Dividends)",
+        "v": 6300
+      },
+      "outlier": 8.280832162443911,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        376,
+        753,
+        1506
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCmNzIxZpxG5ZAus_2xvOwKQ",
+      "name": "インデックス爆益リーマン",
+      "url": "https://www.youtube.com/channel/UCmNzIxZpxG5ZAus_2xvOwKQ",
+      "subs": 674,
+      "band": "0~1천",
+      "median": 743,
+      "mean": 1111.7241379310344,
+      "over10k": 0,
+      "best": {
+        "id": "J-vV9HSD1Ws",
+        "t": "【10ヵ月目+670万】超爆益！投資500万から爆速で1億目指す ～建て方の研究編～【FIRE戦略 Part18】",
+        "v": 3100
+      },
+      "outlier": 2.978723404255319,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        743,
+        1486,
+        2972
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCNGx6uC0UMs3yxAXi06OaBg",
+      "name": "슨피",
+      "url": "https://www.youtube.com/channel/UCNGx6uC0UMs3yxAXi06OaBg",
+      "subs": 645,
+      "band": "0~1천",
+      "median": 879,
+      "mean": 1976.2,
+      "over10k": 0,
+      "best": {
+        "id": "zFp5tkYndus",
+        "t": "미국 S&P500에 1억6천만원 투자했습니다(30대 직장인 재테크)",
+        "v": 6800
+      },
+      "outlier": 8.828302499188576,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        879,
+        1758,
+        3516
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCLBJDF5sci7mk-Q-K4wC5bA",
+      "name": "平サラリーマンの資産運用",
+      "url": "https://www.youtube.com/channel/UCLBJDF5sci7mk-Q-K4wC5bA",
+      "subs": 596,
+      "band": "0~1천",
+      "median": 843,
+      "mean": 1225.25,
+      "over10k": 0,
+      "best": {
+        "id": "pgxwkB9lqTg",
+        "t": "コスパで選ぶ株主優待（2月権利確定）",
+        "v": 5600
+      },
+      "outlier": 5.26700804681785,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        843,
+        1686,
+        3372
+      ],
+      "monthly": 0,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCJHRluezU6TAl7BDg1fNApA",
+      "name": "Roth 2 Ritches",
+      "url": "https://www.youtube.com/channel/UCJHRluezU6TAl7BDg1fNApA",
+      "subs": 529,
+      "band": "0~1천",
+      "median": 435,
+      "mean": 787.0666666666667,
+      "over10k": 0,
+      "best": {
+        "id": "ard7RInEhjw",
+        "t": "My Roth IRA Portfolio at 44 — Every Stock & ETF I Own",
+        "v": 5700
+      },
+      "outlier": 9.22845020098258,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        435,
+        870,
+        1740
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC2TUz9oLbh9vS28_qBfG7Yg",
+      "name": "節約投資家リクと学ぶ お金の教室",
+      "url": "https://www.youtube.com/channel/UC2TUz9oLbh9vS28_qBfG7Yg",
+      "subs": 225,
+      "band": "0~1천",
+      "median": 2000,
+      "mean": 3107.6,
+      "over10k": 1,
+      "best": {
+        "id": "_5D5IT3oshM",
+        "t": "【完全版】月10万円の積立投資が“最強”な理由｜30年後の資産と自由をシミュレーションで証明",
+        "v": 10000
+      },
+      "outlier": 3.823674004479161,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        2000,
+        4000,
+        8000
+      ],
+      "monthly": 0,
+      "longN": 15,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC_TqZMhRFlYeAt8o5JrJ09w",
+      "name": "投資信託FIRE爺ちゃん",
+      "url": "https://www.youtube.com/channel/UC_TqZMhRFlYeAt8o5JrJ09w",
+      "subs": 217,
+      "band": "0~1천",
+      "median": 216,
+      "mean": 235.69230769230768,
+      "over10k": 0,
+      "best": {
+        "id": "Td8vs4zt114",
+        "t": "ソニーの株価が今日７％下がったから買おうかと思う、ナウ。2024年２月15日夜",
+        "v": 503
+      },
+      "outlier": 2.3568918391253417,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        216,
+        432,
+        864
+      ],
+      "monthly": 0,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCzHPmKHvjxUxXn421Mp87ig",
+      "name": "老後が不安だからとりあえず資産運用始めてみた",
+      "url": "https://www.youtube.com/channel/UCzHPmKHvjxUxXn421Mp87ig",
+      "subs": 203,
+      "band": "0~1천",
+      "median": 400,
+      "mean": 1598.1739130434783,
+      "over10k": 0,
+      "best": {
+        "id": "o0JvVvooYdc",
+        "t": "新NISA・2025年 つみたて投資枠で一括投資をやってみた！SBI証券のボーナス設定・新仕様で年初一括！120万円満額投資！",
+        "v": 9600
+      },
+      "outlier": 7.7767140437440165,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        400,
+        800,
+        1600
+      ],
+      "monthly": 0,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCmoWjfgvjwJsQ2FM8ImydIQ",
+      "name": "実践者・聡の2chお金や投資スレ【NISA・iDeCoのリアル】",
+      "url": "https://www.youtube.com/channel/UCmoWjfgvjwJsQ2FM8ImydIQ",
+      "subs": 118,
+      "band": "0~1천",
+      "median": 306,
+      "mean": 933.9565217391304,
+      "over10k": 0,
+      "best": {
+        "id": "1tp5DCx0kJ0",
+        "t": "貯金1000万円を持つ人はREALの自信を持っていいのか？| 貯金のコツ",
+        "v": 9900
+      },
+      "outlier": 18.80666609101114,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        306,
+        612,
+        1224
+      ],
+      "monthly": 0,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCO0PG6hhvJSpzr7oiz9ztaw",
+      "name": "よしきよー老後資金なんとかなるぞチャンネル",
+      "url": "https://www.youtube.com/channel/UCO0PG6hhvJSpzr7oiz9ztaw",
+      "subs": 108,
+      "band": "0~1천",
+      "median": 405,
+      "mean": 1253.1818181818182,
+      "over10k": 0,
+      "best": {
+        "id": "JtQyCb0gqq8",
+        "t": "【定年後の生活費】株に置くな、国債で守れ｜個人向け国債と新窓販、どっちを買う？",
+        "v": 9700
+      },
+      "outlier": 23.745410036719708,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        405,
+        810,
+        1620
+      ],
+      "monthly": 0,
+      "longN": 11,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCqhirooBUI2GotAWf_1weKQ",
+      "name": "연금투자 아카데미",
+      "url": "https://www.youtube.com/channel/UCqhirooBUI2GotAWf_1weKQ",
+      "subs": 85,
+      "band": "0~1천",
+      "median": 19,
+      "mean": 91.625,
+      "over10k": 0,
+      "best": {
+        "id": "nTfsp99Ywzg",
+        "t": "퇴직연금, 국채 ETF 사면 바보 되는 결정적 이유, 국채 직투는 \"원금+이자 100% 확정\"?",
+        "v": 998
+      },
+      "outlier": 31.98717948717949,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        19,
+        38,
+        76
+      ],
+      "monthly": 0,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCvF4tqKora64WtuckIC6BUQ",
+      "name": "Retirement Income Source",
+      "url": "https://www.youtube.com/channel/UCvF4tqKora64WtuckIC6BUQ",
+      "subs": 81,
+      "band": "0~1천",
+      "median": 65,
+      "mean": 152.07692307692307,
+      "over10k": 0,
+      "best": {
+        "id": "WtwKeFYW3UM",
+        "t": "Investment Grade Bonds Vs Junk Bonds",
+        "v": 961
+      },
+      "outlier": 11.3503937007874,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        65,
+        130,
+        260
+      ],
+      "monthly": 0,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCAeQ8RSU7yYPGk_PpGgzz1w",
+      "name": "퇴직연금 DC 운용 Pension Research Lab",
+      "url": "https://www.youtube.com/channel/UCAeQ8RSU7yYPGk_PpGgzz1w",
+      "subs": 70,
+      "band": "0~1천",
+      "median": 14,
+      "mean": 30.107142857142858,
+      "over10k": 0,
+      "best": {
+        "id": "-7ZyM2TF6Wc",
+        "t": "스위스 같은곳에서 썰 풀어보는 1억손실 주식실패담. 온몸 근육이 굳어갈 것 같은 스트레스.",
+        "v": 321
+      },
+      "outlier": 16.60344827586207,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        14,
+        28,
+        56
+      ],
+      "monthly": 0,
+      "longN": 28,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCcJtK7qfL4lLWxxqgSIwvww",
+      "name": "FastTracked Retirement",
+      "url": "https://www.youtube.com/channel/UCcJtK7qfL4lLWxxqgSIwvww",
+      "subs": 60,
+      "band": "0~1천",
+      "median": 118,
+      "mean": 183.16666666666666,
+      "over10k": 0,
+      "best": {
+        "id": "RdOOLODtfiY",
+        "t": "I RETIRED AT 55 by building a PORTFOLIO. So can you !",
+        "v": 508
+      },
+      "outlier": 3.3065088757396452,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        118,
+        236,
+        472
+      ],
+      "monthly": 0,
+      "longN": 12,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCw9bqGIAYYx07xH7niIrYrA",
+      "name": "연금 인출 전략",
+      "url": "https://www.youtube.com/channel/UCw9bqGIAYYx07xH7niIrYrA",
+      "subs": 50,
+      "band": "0~1천",
+      "median": 40,
+      "mean": 452.6470588235294,
+      "over10k": 0,
+      "best": {
+        "id": "qLoQR4VRXdw",
+        "t": "퇴직연금(DC/IRP) ETF 투자, 안전자산 채권혼합형 ETF 주식비중별 총정리",
+        "v": 4400
+      },
+      "outlier": 21.365705614567528,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        40,
+        80,
+        160
+      ],
+      "monthly": 0,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCNn841z1DuBGasPnxAA_N-w",
+      "name": "パンダ先生 | 50代60代向け新NISA始め方の教科書 【FP監修】",
+      "url": "https://www.youtube.com/channel/UCNn841z1DuBGasPnxAA_N-w",
+      "subs": 40,
+      "band": "0~1천",
+      "median": 208,
+      "mean": 3434,
+      "over10k": 1,
+      "best": {
+        "id": "QE49Z08qXXU",
+        "t": "【放置はもったいない】新NISA満額1,800万円達成したその後に差がつく次の一手と出口戦略を徹底解説します",
+        "v": 10000
+      },
+      "outlier": 66.2251655629139,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        208,
+        416,
+        832
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCKJH2VPD9Aby0j9cqGFar6w",
+      "name": "まっちゃん@新NISAリアル実績公開中",
+      "url": "https://www.youtube.com/channel/UCKJH2VPD9Aby0j9cqGFar6w",
+      "subs": 36,
+      "band": "0~1천",
+      "median": 20,
+      "mean": 20,
+      "over10k": 0,
+      "best": {
+        "id": "2i7Frlz6wdg",
+        "t": "【126週目 運用結果】新NISA開始から2年4ヶ月3週(126週目) 1億円目指して運用結果を公開中！",
+        "v": 22
+      },
+      "outlier": 1.2222222222222223,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        20,
+        40,
+        80
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCynNGVXDS8jpRNFpcHFagXg",
+      "name": "연금구조대",
+      "url": "https://www.youtube.com/channel/UCynNGVXDS8jpRNFpcHFagXg",
+      "subs": 31,
+      "band": "0~1천",
+      "median": 162,
+      "mean": 160.6,
+      "over10k": 0,
+      "best": {
+        "id": "AW5Sfwmacjk",
+        "t": "[연금구조대]파킹형 ETF, 이대로만 하면 이자 절대 안 까먹습니다! 계좌 선택부터 주문 팁까지 총정리 feat  호가 갭",
+        "v": 269
+      },
+      "outlier": 2.0149812734082397,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        162,
+        324,
+        648
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC9Il2pLtZzymDaPHBQo4Zcw",
+      "name": "Retire Rich Canada",
+      "url": "https://www.youtube.com/channel/UC9Il2pLtZzymDaPHBQo4Zcw",
+      "subs": 20,
+      "band": "0~1천",
+      "median": 164.5,
+      "mean": 150.5,
+      "over10k": 0,
+      "best": {
+        "id": "P1jp8jCQ1mU",
+        "t": "The Canadian Financial Formula: What CPP + TFSA + OAS+ NoMortgage Actually Equals Safety Retirement",
+        "v": 195
+      },
+      "outlier": 1.4373464373464375,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        164,
+        329,
+        658
+      ],
+      "monthly": 0,
+      "longN": 4,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UC04oXZAOnHdBB2bDG0AeRvg",
+      "name": "新NISA買い時ラボ",
+      "url": "https://www.youtube.com/channel/UC04oXZAOnHdBB2bDG0AeRvg",
+      "subs": 18,
+      "band": "0~1천",
+      "median": 47.5,
+      "mean": 112.5625,
+      "over10k": 0,
+      "best": {
+        "id": "-71j03KEfLc",
+        "t": "【SpaceX】180%上昇予想でも今買うな？NISA枠を無駄にする罠 #新NISA #高値掴み #SPACEX",
+        "v": 769
+      },
+      "outlier": 11.17732558139535,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        47,
+        95,
+        190
+      ],
+      "monthly": 0,
+      "longN": 16,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCu_P5u7t17iKPmSHR0A3pGg",
+      "name": "투자절세솔루션 김쌤",
+      "url": "https://www.youtube.com/channel/UCu_P5u7t17iKPmSHR0A3pGg",
+      "subs": 17,
+      "band": "0~1천",
+      "median": 41,
+      "mean": 324.8,
+      "over10k": 0,
+      "best": {
+        "id": "jRxcR1bqBZM",
+        "t": "연금저축·IRP 세액공제 한 번에 정리 | 직장인·개인사업자 필수 절세법!",
+        "v": 1000
+      },
+      "outlier": 6.410256410256411,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        41,
+        82,
+        164
+      ],
+      "monthly": 0,
+      "longN": 5,
+      "newcomer": false
+    },
+    {
+      "group": "박곰희TV 유사 (연금·ETF·절세)",
+      "gkey": "gomhee",
+      "id": "UCTX9Ytqx-IvkjI83rNL9V8A",
+      "name": "AIマネー塾【忙しい人のための資産形成】",
+      "url": "https://www.youtube.com/channel/UCTX9Ytqx-IvkjI83rNL9V8A",
+      "subs": 12,
+      "band": "0~1천",
+      "median": 109,
+      "mean": 130.33333333333334,
+      "over10k": 0,
+      "best": {
+        "id": "t69GiGdmSeo",
+        "t": "【完全論破】「新NISAやめとけ」の嘘を暴く。S&P500が大暴落しても売ってはいけない理由【AI検証】",
+        "v": 231
+      },
+      "outlier": 2.8875,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        109,
+        218,
+        436
+      ],
+      "monthly": 0,
+      "longN": 3,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -25610,12 +27206,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.008333333333333333
+        "pct": 0.007722007722007722
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.005555555555555556
+        "pct": 0.005148005148005148
       },
       {
         "t": 5000000,
@@ -25651,38 +27247,38 @@
     "monthly": [
       {
         "t": 500000,
-        "n": 23,
-        "pct": 0.045454545454545456
+        "n": 25,
+        "pct": 0.04440497335701599
       },
       {
         "t": 1000000,
-        "n": 14,
-        "pct": 0.02766798418972332
+        "n": 16,
+        "pct": 0.028419182948490232
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.009881422924901186
+        "pct": 0.008880994671403197
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.007905138339920948
+        "pct": 0.007104795737122558
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.001976284584980237
+        "pct": 0.0017761989342806395
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.001976284584980237
+        "pct": 0.0017761989342806395
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.001976284584980237
+        "pct": 0.0017761989342806395
       },
       {
         "t": 100000000,
@@ -25691,9 +27287,9 @@
       }
     ],
     "totals": {
-      "perKnown": 720,
-      "monthlyKnown": 506,
-      "all": 723
+      "perKnown": 777,
+      "monthlyKnown": 563,
+      "all": 780
     },
     "percentiles": {
       "perVideo": [
@@ -25707,25 +27303,25 @@
         },
         {
           "top": 10,
-          "min": 10300
+          "min": 10800
         },
         {
           "top": 20,
-          "min": 2800
+          "min": 3400
         }
       ],
       "monthly": [
         {
           "top": 1,
-          "min": 2040000
+          "min": 2900000
         },
         {
           "top": 5,
-          "min": 450000
+          "min": 444613
         },
         {
           "top": 10,
-          "min": 158000
+          "min": 152000
         },
         {
           "top": 20,
@@ -25744,5 +27340,5 @@
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함."
 }
