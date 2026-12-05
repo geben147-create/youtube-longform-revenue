@@ -1,6 +1,6 @@
 {
   "schema": "longform-v16-userpicked",
-  "asOf": "2026-12-05T04:49:12.326Z",
+  "asOf": "2026-12-05T04:57:33.944Z",
   "userUrls": [
     {
       "url": "https://youtu.be/xqBtSdJG5b8?si=VLF8IfWRxWiUt2ed",
@@ -31654,6 +31654,1098 @@
       "monthly": 0,
       "longN": 6,
       "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCIRnJkYakwX8W1tzL-YjKCA",
+      "name": "バフェットの投資哲学を読む",
+      "url": "https://www.youtube.com/channel/UCIRnJkYakwX8W1tzL-YjKCA",
+      "subs": 41,
+      "band": "0~1천",
+      "median": 383,
+      "mean": 570,
+      "over10k": 0,
+      "best": {
+        "id": "s9oX9G7SQR4",
+        "t": "バフェットとマンガーが語る、勝負する場所の選び方｜1998年株主総会・後編",
+        "v": 3100
+      },
+      "outlier": 8.633093525179856,
+      "outlierConf": "LOW",
+      "n30": 13,
+      "perVideo": [
+        383,
+        766,
+        1532
+      ],
+      "monthly": 9958,
+      "longN": 13,
+      "newcomer": true
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCvFOGDWLDD9BTA1s9sguj_Q",
+      "name": "Global History",
+      "url": "https://www.youtube.com/channel/UCvFOGDWLDD9BTA1s9sguj_Q",
+      "subs": 174,
+      "band": "0~1천",
+      "median": 56,
+      "mean": 92,
+      "over10k": 0,
+      "best": {
+        "id": "PYPPDZ-N9UY",
+        "t": "The Rise and Fall of the Arab Caliphates | Full History (632–1258 AD)",
+        "v": 433
+      },
+      "outlier": 5.400860215053764,
+      "outlierConf": "OK",
+      "n30": 25,
+      "perVideo": [
+        56,
+        112,
+        224
+      ],
+      "monthly": 2800,
+      "longN": 30,
+      "newcomer": true
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCPK5-Kl8i_X553ZXOzIDMZg",
+      "name": "WealthScope Documentary",
+      "url": "https://www.youtube.com/channel/UCPK5-Kl8i_X553ZXOzIDMZg",
+      "subs": 9,
+      "band": "0~1천",
+      "median": 67.5,
+      "mean": 78,
+      "over10k": 0,
+      "best": {
+        "id": "vJmwEreqATo",
+        "t": "The Federal Reserve Explained: Who Really Controls America's Money? | Full Documentary",
+        "v": 189
+      },
+      "outlier": 2.6192560175054704,
+      "outlierConf": "OK",
+      "n30": 15,
+      "perVideo": [
+        67.5,
+        135,
+        270
+      ],
+      "monthly": 2025,
+      "longN": 20,
+      "newcomer": true
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC-PIi9dPybd1rX3boJif3YQ",
+      "name": "歴史の裏地【日本史・世界史解説】",
+      "url": "https://www.youtube.com/channel/UC-PIi9dPybd1rX3boJif3YQ",
+      "subs": 8,
+      "band": "0~1천",
+      "median": 2,
+      "mean": 61,
+      "over10k": 0,
+      "best": {
+        "id": "whxgwo05u5A",
+        "t": "【忠臣蔵の真相】討ち入りのその後は想像以上に残酷だった｜吉良の首の行方・子ども19人に島流しの処分・ただ一人の生き残り",
+        "v": 177
+      },
+      "outlier": 5.488372093023256,
+      "outlierConf": "LOW",
+      "n30": 5,
+      "perVideo": [
+        2,
+        4,
+        8
+      ],
+      "monthly": 20,
+      "longN": 5,
+      "newcomer": true
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCgZurmfBIUw-oXHHyle8qvA",
+      "name": "ニア【投資家のお金と自由論】",
+      "url": "https://www.youtube.com/channel/UCgZurmfBIUw-oXHHyle8qvA",
+      "subs": 102,
+      "band": "0~1천",
+      "median": 247,
+      "mean": 798,
+      "over10k": 0,
+      "best": {
+        "id": "M8QS0YbViFo",
+        "t": "【先に知っておいて】株で儲かって会社を退職しようとしている人へ",
+        "v": 4400
+      },
+      "outlier": 6.616541353383458,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        247,
+        494,
+        988
+      ],
+      "monthly": 0,
+      "longN": 28,
+      "newcomer": true
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCC42PqEsllHLEKM-hui5qOw",
+      "name": "ほぼデイトレちゃんねる",
+      "url": "https://www.youtube.com/channel/UCC42PqEsllHLEKM-hui5qOw",
+      "subs": 5570,
+      "band": "1천~1만",
+      "median": 7000,
+      "mean": 7587,
+      "over10k": 2,
+      "best": {
+        "id": "ntfUTcBZF10",
+        "t": "デイトレ「株オワタ」",
+        "v": 18000
+      },
+      "outlier": 2.490458015267176,
+      "outlierConf": "OK",
+      "n30": 13,
+      "perVideo": [
+        7000,
+        14000,
+        28000
+      ],
+      "monthly": 182000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UClEJDXxbIxGi7dORKQ9bhAw",
+      "name": "ヤーマンの日本1学べるデイトレチャンネル",
+      "url": "https://www.youtube.com/channel/UClEJDXxbIxGi7dORKQ9bhAw",
+      "subs": 92200,
+      "band": "3만~10만",
+      "median": 27000,
+      "mean": 31541,
+      "over10k": 27,
+      "best": {
+        "id": "Xrcw-pOKleA",
+        "t": "【-222万円】コツコツドカン…資金500万円チャレンジ最大級の損失。何が起きた？【デイトレ37日目】",
+        "v": 75000
+      },
+      "outlier": 2.500893176134334,
+      "outlierConf": "OK",
+      "n30": 3,
+      "perVideo": [
+        27000,
+        54000,
+        108000
+      ],
+      "monthly": 162000,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCNGV9bnkVGmXiVsWpT1Fxfw",
+      "name": "「投資家しば」高配当株分析",
+      "url": "https://www.youtube.com/channel/UCNGV9bnkVGmXiVsWpT1Fxfw",
+      "subs": 11200,
+      "band": "1만~3만",
+      "median": 6550,
+      "mean": 7030,
+      "over10k": 5,
+      "best": {
+        "id": "vasCba9o-G0",
+        "t": "【国内シェアNo.1】缶も砂糖も段ボールも作っている高配当株12選！",
+        "v": 17000
+      },
+      "outlier": 2.542547705002579,
+      "outlierConf": "OK",
+      "n30": 8,
+      "perVideo": [
+        6550,
+        13100,
+        26200
+      ],
+      "monthly": 104800,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCYisSa4XZwlsuPLtn21An2A",
+      "name": "【デイトレ】ひつじさんのトコトコ旅🐏",
+      "url": "https://www.youtube.com/channel/UCYisSa4XZwlsuPLtn21An2A",
+      "subs": 5770,
+      "band": "1천~1만",
+      "median": 3400,
+      "mean": 3400,
+      "over10k": 0,
+      "best": {
+        "id": "bNQUILcqYA8",
+        "t": "【デイトレ】マイナス50万の翌日トレード　＠10/16＠ディスコ＠太陽誘電＠イビデン＠テラドローン＠キオクシア",
+        "v": 6300
+      },
+      "outlier": 1.9183922046285018,
+      "outlierConf": "OK",
+      "n30": 14,
+      "perVideo": [
+        3400,
+        6800,
+        13600
+      ],
+      "monthly": 95200,
+      "longN": 26,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCZyJb5zfYNMyFAqcTL6Q2Ng",
+      "name": "한국사인물관",
+      "url": "https://www.youtube.com/channel/UCZyJb5zfYNMyFAqcTL6Q2Ng",
+      "subs": 5760,
+      "band": "1천~1만",
+      "median": 4200,
+      "mean": 39724,
+      "over10k": 12,
+      "best": {
+        "id": "KGNklJiPzb8",
+        "t": "[한국사] 홍길동도 임꺽정도 잡혔다, 장길산은 어디로? | 역사인물 | 다큐 | 야사 | 비사",
+        "v": 395000
+      },
+      "outlier": 14.37764442597992,
+      "outlierConf": "OK",
+      "n30": 10,
+      "perVideo": [
+        4200,
+        8400,
+        16800
+      ],
+      "monthly": 84000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC008uQ7StLnWioqU86bv_uw",
+      "name": "ASDデイトレーダーみさき【株式投資】生のトレードから学んで活かせる",
+      "url": "https://www.youtube.com/channel/UC008uQ7StLnWioqU86bv_uw",
+      "subs": 2950,
+      "band": "1천~1만",
+      "median": 3000,
+      "mean": 3183,
+      "over10k": 0,
+      "best": {
+        "id": "Vb-ihUbE6q0",
+        "t": "【コツコツドカン改善】だからドカンを繰り返す！負け続ける人を救う「3つの脱出ルール+α」【デイトレ初心者】#みさきデイトレ",
+        "v": 8300
+      },
+      "outlier": 2.7662714850259484,
+      "outlierConf": "OK",
+      "n30": 10,
+      "perVideo": [
+        3000,
+        6000,
+        12000
+      ],
+      "monthly": 60000,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC520l20TH042-7wfy6cUThg",
+      "name": "カイリのデイトレ日記",
+      "url": "https://www.youtube.com/channel/UC520l20TH042-7wfy6cUThg",
+      "subs": 2360,
+      "band": "1천~1만",
+      "median": 944.5,
+      "mean": 1202,
+      "over10k": 0,
+      "best": {
+        "id": "avpf2x6ZkjA",
+        "t": "デイトレ・スキャルピング反省日記【2026/10/1（木）】181日目 ＋20,680円",
+        "v": 3800
+      },
+      "outlier": 3.414513230464151,
+      "outlierConf": "OK",
+      "n30": 11,
+      "perVideo": [
+        944.5,
+        1889,
+        3778
+      ],
+      "monthly": 20779,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCJzi4CUPbjeYmhNaf_R4xfQ",
+      "name": "Jesse Livermore Trading Insights",
+      "url": "https://www.youtube.com/channel/UCJzi4CUPbjeYmhNaf_R4xfQ",
+      "subs": 71000,
+      "band": "3만~10만",
+      "median": 1250,
+      "mean": 1736,
+      "over10k": 0,
+      "best": {
+        "id": "T90pMvpMu80",
+        "t": "The All-Time High Rule: Why Buying \"Too High\" Is the Safest Trade",
+        "v": 7000
+      },
+      "outlier": 4.504004792438597,
+      "outlierConf": "OK",
+      "n30": 8,
+      "perVideo": [
+        1250,
+        2500,
+        5000
+      ],
+      "monthly": 20000,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCoyDy0-5tKrvlCBdDLPpLDQ",
+      "name": "からあげ@兼業スマホトレーダー",
+      "url": "https://www.youtube.com/channel/UCoyDy0-5tKrvlCBdDLPpLDQ",
+      "subs": 10900,
+      "band": "1만~3만",
+      "median": 538,
+      "mean": 748,
+      "over10k": 0,
+      "best": {
+        "id": "8V5sRmFK8R4",
+        "t": "え、、、ちんだ？",
+        "v": 2300
+      },
+      "outlier": 3.3204434132508376,
+      "outlierConf": "OK",
+      "n30": 14,
+      "perVideo": [
+        538,
+        1076,
+        2152
+      ],
+      "monthly": 15064,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCyaFje0h2HQ-kQu6R1BH3EA",
+      "name": "富の哲学",
+      "url": "https://www.youtube.com/channel/UCyaFje0h2HQ-kQu6R1BH3EA",
+      "subs": 205,
+      "band": "0~1천",
+      "median": 493,
+      "mean": 787,
+      "over10k": 0,
+      "best": {
+        "id": "heDr9YBXHq8",
+        "t": "【2026年最新版】ウォーレン・バフェットが教える投資の本質｜銀行預金で資産が消える時代に知るべき真実",
+        "v": 3200
+      },
+      "outlier": 4.722296753420982,
+      "outlierConf": "OK",
+      "n30": 13,
+      "perVideo": [
+        493,
+        986,
+        1972
+      ],
+      "monthly": 12818,
+      "longN": 23,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCBiUrL_GEL2dJBGsuWk4ENQ",
+      "name": "The Profit Academy",
+      "url": "https://www.youtube.com/channel/UCBiUrL_GEL2dJBGsuWk4ENQ",
+      "subs": 36700,
+      "band": "3만~10만",
+      "median": 643,
+      "mean": 1680,
+      "over10k": 1,
+      "best": {
+        "id": "glTpJpPnhlY",
+        "t": "The 5-Stages of Trading Success | Trading Psychology",
+        "v": 10000
+      },
+      "outlier": 7.2338336734957505,
+      "outlierConf": "OK",
+      "n30": 7,
+      "perVideo": [
+        643,
+        1286,
+        2572
+      ],
+      "monthly": 9002,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCYfAo5bnY0O9W4FQdVgiEaA",
+      "name": "Windsor Trader",
+      "url": "https://www.youtube.com/channel/UCYfAo5bnY0O9W4FQdVgiEaA",
+      "subs": 166,
+      "band": "0~1천",
+      "median": 48,
+      "mean": 144,
+      "over10k": 0,
+      "best": {
+        "id": "2CqohKQKANU",
+        "t": "1929년 대공황에 1억 달러를 벌어들인 전설의 트레이더, 제시 리버모어의 비밀",
+        "v": 594
+      },
+      "outlier": 6.769230769230769,
+      "outlierConf": "LOW",
+      "n30": 6,
+      "perVideo": [
+        48,
+        96,
+        192
+      ],
+      "monthly": 576,
+      "longN": 9,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCEpzn8b9gQEw4Jb_Jw7nw9g",
+      "name": "Dr. Bryan Foltice - Behavioral Finance",
+      "url": "https://www.youtube.com/channel/UCEpzn8b9gQEw4Jb_Jw7nw9g",
+      "subs": 1200,
+      "band": "1천~1만",
+      "median": 31.5,
+      "mean": 50,
+      "over10k": 0,
+      "best": {
+        "id": "u04DE132VAQ",
+        "t": "It's Time to Reconsider the 4% Rule and Stop Even Discussing 6% or 8% Fixed Rules!!!",
+        "v": 208
+      },
+      "outlier": 4.675968992248062,
+      "outlierConf": "OK",
+      "n30": 5,
+      "perVideo": [
+        31.5,
+        63,
+        126
+      ],
+      "monthly": 315,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCFwj_OdHas4SafKKrQ1hcQA",
+      "name": "자유, 행복 가치투자",
+      "url": "https://www.youtube.com/channel/UCFwj_OdHas4SafKKrQ1hcQA",
+      "subs": 30,
+      "band": "0~1천",
+      "median": 30.5,
+      "mean": 52,
+      "over10k": 0,
+      "best": {
+        "id": "1RIQmhr-B7I",
+        "t": "조지 소로스가 평생 숨겨온 투자의 비밀 — 재귀성 이론 완전 정리  #가치투자",
+        "v": 302
+      },
+      "outlier": 6.934283452098179,
+      "outlierConf": "OK",
+      "n30": 2,
+      "perVideo": [
+        30.5,
+        61,
+        122
+      ],
+      "monthly": 122,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCCTlua45o0tBaSoq33a6HJA",
+      "name": "가치보기 ValueBogi",
+      "url": "https://www.youtube.com/channel/UCCTlua45o0tBaSoq33a6HJA",
+      "subs": 15,
+      "band": "0~1천",
+      "median": 15,
+      "mean": 135,
+      "over10k": 0,
+      "best": {
+        "id": "XmqrpQfYF04",
+        "t": "IREN 기업분석 | 1Q 실적 기준 밸류에이션 점검, 170% 상승 여력?",
+        "v": 493
+      },
+      "outlier": 7.751572327044025,
+      "outlierConf": "LOW",
+      "n30": 4,
+      "perVideo": [
+        15,
+        30,
+        60
+      ],
+      "monthly": 120,
+      "longN": 6,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC_CD8lSSQG7jub_Q0bfR8YA",
+      "name": "History Of Legends Investor",
+      "url": "https://www.youtube.com/channel/UC_CD8lSSQG7jub_Q0bfR8YA",
+      "subs": 52,
+      "band": "0~1천",
+      "median": 26,
+      "mean": 47,
+      "over10k": 0,
+      "best": {
+        "id": "kuAH441HuCU",
+        "t": "+246 Best Trading Day! Bounced Back | $10k to $17k Challenge",
+        "v": 127
+      },
+      "outlier": 3.110204081632653,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        26,
+        52,
+        104
+      ],
+      "monthly": 52,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC4GFWghz1Ny4BXQ4W0J1VWQ",
+      "name": "Investor Legends",
+      "url": "https://www.youtube.com/channel/UC4GFWghz1Ny4BXQ4W0J1VWQ",
+      "subs": 1,
+      "band": "0~1천",
+      "median": 16.5,
+      "mean": 17,
+      "over10k": 0,
+      "best": {
+        "id": "QDqRvo3wEYw",
+        "t": "Elon Musk’s Starlink Is Entering Global Banking (Here’s the Risk)",
+        "v": 23
+      },
+      "outlier": 2.3,
+      "outlierConf": "LOW",
+      "n30": 1,
+      "perVideo": [
+        16.5,
+        33,
+        66
+      ],
+      "monthly": 33,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCKiqiw16qAhVgxKZRXiRUvA",
+      "name": "역사아카이브 - History Archive KR",
+      "url": "https://www.youtube.com/channel/UCKiqiw16qAhVgxKZRXiRUvA",
+      "subs": 25900,
+      "band": "1만~3만",
+      "median": 46500,
+      "mean": 55150,
+      "over10k": 27,
+      "best": {
+        "id": "Tq2dRv5ICiw",
+        "t": "의적이 아니었다 | 조선왕조실록이 기록한 임꺽정의 진짜 얼굴",
+        "v": 170000
+      },
+      "outlier": 3.320983496126642,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        46500,
+        93000,
+        186000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCMDxKmhLp833It3DyZvHmWQ",
+      "name": "Trading Psychology Stick",
+      "url": "https://www.youtube.com/channel/UCMDxKmhLp833It3DyZvHmWQ",
+      "subs": 64600,
+      "band": "3만~10만",
+      "median": 9500,
+      "mean": 11537,
+      "over10k": 15,
+      "best": {
+        "id": "bDCKn7yY90E",
+        "t": "The Monk-Like Discipline That Made a Millionaire Trader",
+        "v": 56000
+      },
+      "outlier": 5.5980696311616684,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        9500,
+        19000,
+        38000
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCRyPVG_fIoD0KAy8omijieA",
+      "name": "역사노트",
+      "url": "https://www.youtube.com/channel/UCRyPVG_fIoD0KAy8omijieA",
+      "subs": 54900,
+      "band": "3만~10만",
+      "median": 3850,
+      "mean": 59021,
+      "over10k": 9,
+      "best": {
+        "id": "7rPnDxkyHCI",
+        "t": "유럽역사 한번에 몰아보기 총정리 | 1편 | 자면서 듣기 좋은 오디오북 | 세계사 | 한국사 | 자면서 듣는 역사이야기",
+        "v": 590000
+      },
+      "outlier": 14.49212758154257,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3850,
+        7700,
+        15400
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC3GIh1bwXMPG-YISVNm5xrA",
+      "name": "Value Investors Archive",
+      "url": "https://www.youtube.com/channel/UC3GIh1bwXMPG-YISVNm5xrA",
+      "subs": 10600,
+      "band": "1만~3만",
+      "median": 3200,
+      "mean": 9028,
+      "over10k": 6,
+      "best": {
+        "id": "Z1rN3pqCUjM",
+        "t": "How To Value A Business - Warren Buffett",
+        "v": 91000
+      },
+      "outlier": 14.918032786885245,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        3200,
+        6400,
+        12800
+      ],
+      "monthly": 0,
+      "longN": 29,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCp-YQGgozCYKd7LiwfqVCkw",
+      "name": "Trades By Matt Recaps",
+      "url": "https://www.youtube.com/channel/UCp-YQGgozCYKd7LiwfqVCkw",
+      "subs": 14100,
+      "band": "1만~3만",
+      "median": 1700,
+      "mean": 1710,
+      "over10k": 0,
+      "best": {
+        "id": "YTLOdb3F7yI",
+        "t": "Day Trading Session Recap | December 11 | Copy Trading 20 $50k Apex PA Accounts (Nasdaq)",
+        "v": 2900
+      },
+      "outlier": 1.737603305785124,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1700,
+        3400,
+        6800
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCTfa5NSGeVLmcHYPRu9qh_g",
+      "name": "Value Investing",
+      "url": "https://www.youtube.com/channel/UCTfa5NSGeVLmcHYPRu9qh_g",
+      "subs": 1410,
+      "band": "1천~1만",
+      "median": 1200,
+      "mean": 1687,
+      "over10k": 0,
+      "best": {
+        "id": "FyIDUnf21Jk",
+        "t": "Mohnish Pabrai: 4 ways of long-term investing",
+        "v": 6300
+      },
+      "outlier": 4.327220276117865,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        1200,
+        2400,
+        4800
+      ],
+      "monthly": 0,
+      "longN": 21,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCYG_UagmbjmBAykXK5ILnoA",
+      "name": "Trading Source",
+      "url": "https://www.youtube.com/channel/UCYG_UagmbjmBAykXK5ILnoA",
+      "subs": 178,
+      "band": "0~1천",
+      "median": 970.5,
+      "mean": 1335,
+      "over10k": 0,
+      "best": {
+        "id": "mgKyfrVdbzk",
+        "t": "Jesse Livermore || Reminiscences of a Stock Operator - Chapter 01",
+        "v": 8300
+      },
+      "outlier": 8.042974510216979,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        970.5,
+        1941,
+        3882
+      ],
+      "monthly": 0,
+      "longN": 24,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCdCKulnGzETF-NZwAP2fqtA",
+      "name": "Financial History by Nelson",
+      "url": "https://www.youtube.com/channel/UCdCKulnGzETF-NZwAP2fqtA",
+      "subs": 2720,
+      "band": "1천~1만",
+      "median": 967,
+      "mean": 4306,
+      "over10k": 2,
+      "best": {
+        "id": "mqgUNRvqf_o",
+        "t": "What Happens If America Leaves Europe?",
+        "v": 76000
+      },
+      "outlier": 41.450387421951405,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        967,
+        1934,
+        3868
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCKhuM6VzGoOhsp9VeZJQnSQ",
+      "name": "숨겨진역사이야기",
+      "url": "https://www.youtube.com/channel/UCKhuM6VzGoOhsp9VeZJQnSQ",
+      "subs": 1250,
+      "band": "1천~1만",
+      "median": 737,
+      "mean": 12953,
+      "over10k": 1,
+      "best": {
+        "id": "4XrBY1sKX9U",
+        "t": "13살에 세조를 업어 키운 여인, 피의 군주는 왜 그녀만 지켰을까? | 조선실록 | 야사",
+        "v": 150000
+      },
+      "outlier": 97.87928221859707,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        737,
+        1474,
+        2948
+      ],
+      "monthly": 0,
+      "longN": 13,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCRdGu_MLxQ9Kkgwv0Ce0g9Q",
+      "name": "Value Investing",
+      "url": "https://www.youtube.com/channel/UCRdGu_MLxQ9Kkgwv0Ce0g9Q",
+      "subs": 286,
+      "band": "0~1천",
+      "median": 737,
+      "mean": 840,
+      "over10k": 0,
+      "best": {
+        "id": "mbY2aFsnaRs",
+        "t": "Crown Castle Inc. (CCI) Stock Analysis | Intrinsic Value",
+        "v": 1700
+      },
+      "outlier": 2.161990302837612,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        737,
+        1474,
+        2948
+      ],
+      "monthly": 0,
+      "longN": 17,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCbJd3ASf7gfDBmNTG0sVPjA",
+      "name": "버핏의 공식",
+      "url": "https://www.youtube.com/channel/UCbJd3ASf7gfDBmNTG0sVPjA",
+      "subs": 12,
+      "band": "0~1천",
+      "median": 492,
+      "mean": 492,
+      "over10k": 0,
+      "best": {
+        "id": "wMRHkbzmMr4",
+        "t": "워렌 버핏의 투자 철학 - 초보자를 위한 3가지 원칙",
+        "v": 973
+      },
+      "outlier": 88.45454545454545,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        492,
+        984,
+        1968
+      ],
+      "monthly": 0,
+      "longN": 2,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCSITFeiRwQ_fMyH_DY7ZOng",
+      "name": "한국사 채널",
+      "url": "https://www.youtube.com/channel/UCSITFeiRwQ_fMyH_DY7ZOng",
+      "subs": 1540,
+      "band": "1천~1만",
+      "median": 463.5,
+      "mean": 6279,
+      "over10k": 3,
+      "best": {
+        "id": "g_dn5mwPKwU",
+        "t": "겨울 궁궐은 지옥이었다, 조선 왕도 피할 수 없던 추위",
+        "v": 58000
+      },
+      "outlier": 12.901543276163594,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        463.5,
+        927,
+        1854
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCzIBdbesIbBeWKR6rwOFKwg",
+      "name": "한국역사 이야기",
+      "url": "https://www.youtube.com/channel/UCzIBdbesIbBeWKR6rwOFKwg",
+      "subs": 302,
+      "band": "0~1천",
+      "median": 267.5,
+      "mean": 2598,
+      "over10k": 1,
+      "best": {
+        "id": "ANztbiQyLK0",
+        "t": "[한국역사 이야기] 왕을 만든 남자..여동생을 후궁으로 만든 권력자 #조선역사 #조선권력 #한국사이야기 #조선왕조 #역사이야기#한국역사 이야기#단종 #홍국영 #정조 #사도세자",
+        "v": 59000
+      },
+      "outlier": 90.28070915998312,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        267.5,
+        535,
+        1070
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC4Y_vq913mJKtBxDP6VbvWg",
+      "name": "鉄壁の財務バリュー株投資",
+      "url": "https://www.youtube.com/channel/UC4Y_vq913mJKtBxDP6VbvWg",
+      "subs": 51,
+      "band": "0~1천",
+      "median": 258,
+      "mean": 334,
+      "over10k": 0,
+      "best": {
+        "id": "zR5Ekkt3Q8o",
+        "t": "【2026年6月版】半導体関連銘柄5選（割安小型×無借金×世界シェアトップ）",
+        "v": 610
+      },
+      "outlier": 2.1180555555555554,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        258,
+        516,
+        1032
+      ],
+      "monthly": 0,
+      "longN": 7,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCLGS34_t5tBxC5bdF94TrIA",
+      "name": "포카라의 실전투자",
+      "url": "https://www.youtube.com/channel/UCLGS34_t5tBxC5bdF94TrIA",
+      "subs": 2390,
+      "band": "1천~1만",
+      "median": 212.5,
+      "mean": 267,
+      "over10k": 0,
+      "best": {
+        "id": "nDWlMOQgEi4",
+        "t": "중동 전쟁으로 담수화시설이 파괴될 경우 : 물 전쟁  최대 수혜주는 시노펙스!",
+        "v": 821
+      },
+      "outlier": 3.307724367879967,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        212.5,
+        425,
+        850
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UCGjuTsA0do_R_8RQETlRqrw",
+      "name": "中学歴史解説",
+      "url": "https://www.youtube.com/channel/UCGjuTsA0do_R_8RQETlRqrw",
+      "subs": 4470,
+      "band": "1천~1만",
+      "median": 182.5,
+      "mean": 395,
+      "over10k": 0,
+      "best": {
+        "id": "wpdW4vssA2o",
+        "t": "【完全版】中学歴史総集編",
+        "v": 6200
+      },
+      "outlier": 31.77801343230824,
+      "outlierConf": "OK",
+      "n30": 0,
+      "perVideo": [
+        182.5,
+        365,
+        730
+      ],
+      "monthly": 0,
+      "longN": 30,
+      "newcomer": false
+    },
+    {
+      "group": "사용자 URL 기반 기타 (투자 대가·단타·역사)",
+      "gkey": "etc",
+      "id": "UC8OvZGawbA8F4LjCUsaaasQ",
+      "name": "圧倒的バリュー株投資",
+      "url": "https://www.youtube.com/channel/UC8OvZGawbA8F4LjCUsaaasQ",
+      "subs": 1130,
+      "band": "1천~1만",
+      "median": 161.5,
+      "mean": 278,
+      "over10k": 0,
+      "best": {
+        "id": "r4OuC6gncMs",
+        "t": "【企業分析要点まとめ】30分で塩野義製薬を完全解説",
+        "v": 585
+      },
+      "outlier": 2.6983394833948338,
+      "outlierConf": "LOW",
+      "n30": 0,
+      "perVideo": [
+        161.5,
+        323,
+        646
+      ],
+      "monthly": 0,
+      "longN": 6,
+      "newcomer": false
     }
   ],
   "groups": {
@@ -31686,12 +32778,12 @@
       {
         "t": 500000,
         "n": 6,
-        "pct": 0.0064034151547491995
+        "pct": 0.006147540983606557
       },
       {
         "t": 1000000,
         "n": 4,
-        "pct": 0.004268943436499467
+        "pct": 0.004098360655737705
       },
       {
         "t": 5000000,
@@ -31728,37 +32820,37 @@
       {
         "t": 500000,
         "n": 28,
-        "pct": 0.03872752420470263
+        "pct": 0.03674540682414698
       },
       {
         "t": 1000000,
         "n": 18,
-        "pct": 0.024896265560165973
+        "pct": 0.023622047244094488
       },
       {
         "t": 5000000,
         "n": 5,
-        "pct": 0.006915629322268326
+        "pct": 0.006561679790026247
       },
       {
         "t": 10000000,
         "n": 4,
-        "pct": 0.005532503457814661
+        "pct": 0.005249343832020997
       },
       {
         "t": 20000000,
         "n": 1,
-        "pct": 0.0013831258644536654
+        "pct": 0.0013123359580052493
       },
       {
         "t": 30000000,
         "n": 1,
-        "pct": 0.0013831258644536654
+        "pct": 0.0013123359580052493
       },
       {
         "t": 50000000,
         "n": 1,
-        "pct": 0.0013831258644536654
+        "pct": 0.0013123359580052493
       },
       {
         "t": 100000000,
@@ -31767,9 +32859,9 @@
       }
     ],
     "totals": {
-      "perKnown": 937,
-      "monthlyKnown": 723,
-      "all": 940
+      "perKnown": 976,
+      "monthlyKnown": 762,
+      "all": 979
     },
     "percentiles": {
       "perVideo": [
@@ -31783,11 +32875,11 @@
         },
         {
           "top": 10,
-          "min": 11200
+          "min": 11500
         },
         {
           "top": 20,
-          "min": 3200
+          "min": 3400
         }
       ],
       "monthly": [
@@ -31797,11 +32889,11 @@
         },
         {
           "top": 5,
-          "min": 385000
+          "min": 346000
         },
         {
           "top": 10,
-          "min": 108000
+          "min": 104800
         },
         {
           "top": 20,
@@ -31820,5 +32912,5 @@
     "first": 30,
     "second": 100
   },
-  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외. 2026-12-05 하승훈 추가분: 국내 주식 차트·매매 교육과 실전 시황 중심. 공개 구독자 10만 이하, Videos 최신순 첫 페이지 181초 이상 영상 2편 이상, 30일 경계 Watch 게시일 확인. About 개설 90일 이내가 우선이며 집단별 월 추정 내림차순. Shorts 표본은 별도 수집하고 롱폼 지표에서 제외. 2026-12-05 알간지 추가분: 한·일·영 경제 뉴스 해설·금융 애니메이션 중심. 공개 표시 구독자 10만 이하, Videos 최신순 첫 페이지에서 재생 길이 181초 이상 공개 롱폼 2편 이상, 30일 경계는 Watch 실제 게시일 확인. About 개설 90일 이내 우선 후 집단별 월 추정 내림차순. Shorts 표본은 별도 보관하며 롱폼 수치에 미포함."
+  "limits": "롱폼 위주 수집(채널 영상 탭 첫 페이지 약 30편). 쇼츠·라이브는 기준 채널에서만 상위 일부 확인, 유사 채널은 쇼츠 미수집. 개설일은 기준 채널만 수집, 유사 채널은 미수집(신생 구분 불가). 월 추정=롱폼 조회 중앙값×최근 30일 롱폼 업로드×2,000원/1,000회(쇼츠 별도 RPM 미적용). 조회수 시계열이 없어 최근 3개월 추세는 첫 페이지 게시일 기준 근사. 2026-12-04 지식한입 추가분: YouTube 공개 Videos 최신순 첫 페이지의 181초 이상 표본(확인된 라이브 제외), 공개 반올림 조회·구독자 표시 기반. 30일 업로드는 30일 경계 검증 가능 표본만 집계하며 0건이면 추정 0원. About 기준 개설 90일 이내=true, 초과=false, 확인 불가=null. 공개 RPM 가정에 따른 계산이며 실제 수익 아님. 신규 유사 채널 쇼츠는 수치 미확인. 2026-12-04 너진똑 추가분: 첫 Videos 페이지에서 181초 이상 공개 영상 2편 이상 확인, 공개 표시 구독자 10만 이하, 30일 경계 확인 가능한 채널만 포함. About 공개 개설일로 90일 신생 여부 구분. 쇼츠 표본 별도 보관, 롱폼 지표 미포함. 최근 30일 업로드 0건이면 동일 산식으로 추정 0원. 2026-12-04 크랩 추가분: 경제·기업·산업·도시 경제의 다큐·사례 스토리 채널을 공개 구독자 10만 이하에서 선별. Videos 최신순 첫 페이지의 181초 이상 공개 영상 2편 이상을 집계하고 30일 경계는 Watch 실제 게시일, 신생은 About 개설 90일 이내로 확인. 쇼츠는 표본 별도 보관하고 롱폼 지표 미포함. 2026-12-05 부자회사원 추가분: 직장인·개인 투자일지, 계좌 공개·실전 복기 중심. 공개 구독자 10만 이하, Videos 첫 페이지 181초 이상 공개 비라이브 2편 이상, 30일 경계 검증·개설일 확인. 신생(90일 이내) 우선, 각 집단은 월 추정 내림차순. 쇼츠 표본 별도 보관. 2026-12-05 박곰희TV 추가분: 연금·ETF·장기 자산배분·절세 채널, 공개 구독자 10만 이하. Videos 최신순 첫 페이지의 181초 이상 공개 롱폼 2편 이상 및 검증 가능한 30일 게시 건수를 사용. 개설 90일 이내를 우선하며, 집단별 월 추정 내림차순. 쇼츠는 별도 표본으로 롱폼 기준에 미포함. 2026-12-05 소수몽키 추가분: 미국주식·미국 ETF 중심, 공개 구독자 10만 이하, Videos 최신순 첫 페이지의 181초 이상 비라이브 롱폼 2편 이상. 30일 경계는 Watch 게시일 검증, 개설 90일 이내 신생 우선 후 월 추정 내림차순. 쇼츠 첫 페이지 일부는 별도 보관하고 롱폼 수치에서는 제외. 2026-12-05 하승훈 추가분: 국내 주식 차트·매매 교육과 실전 시황 중심. 공개 구독자 10만 이하, Videos 최신순 첫 페이지 181초 이상 영상 2편 이상, 30일 경계 Watch 게시일 확인. About 개설 90일 이내가 우선이며 집단별 월 추정 내림차순. Shorts 표본은 별도 수집하고 롱폼 지표에서 제외. 2026-12-05 알간지 추가분: 한·일·영 경제 뉴스 해설·금융 애니메이션 중심. 공개 표시 구독자 10만 이하, Videos 최신순 첫 페이지에서 재생 길이 181초 이상 공개 롱폼 2편 이상, 30일 경계는 Watch 실제 게시일 확인. About 개설 90일 이내 우선 후 집단별 월 추정 내림차순. Shorts 표본은 별도 보관하며 롱폼 수치에 미포함. 2026-12-05 기타 추가분: 투자 대가·투자심리·실전 단타 복기·역사 해설 채널. 공개 구독자 10만 이하, Videos 최신순 첫 페이지에서 181초 이상 공개 비라이브 롱폼 2편 이상과 검증 가능한 30일 게시일 집계. About 개설 90일 이내 신생 우선 후 집단별 월 추정 내림차순. Shorts 표본은 별도 보관하며 롱폼 지표에 미포함."
 }
